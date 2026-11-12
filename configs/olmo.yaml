@@ -1,0 +1,10 @@
+# Main experiment. Runs on a rented CUDA GPU (see D-6).
+family: olmo
+base: allenai/Olmo-3-1025-7B
+instruct: allenai/Olmo-3-7B-Instruct
+alphas: [1.0, 0.8, 0.6, 0.4]
+stages:
+  sft: allenai/Olmo-3-7B-Instruct-SFT
+  dpo: allenai/Olmo-3-7B-Instruct-DPO
+include_base: true
+rating_models: [a1.0, a0.8, a0.6, a0.4, sft, dpo]

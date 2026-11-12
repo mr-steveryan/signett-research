@@ -1,0 +1,9 @@
+# Replication. Alphas: 1.0 plus the best two from OLMo.
+# The two placeholders below MUST be replaced after the OLMo results are in.
+family: llama
+base: meta-llama/Llama-3.1-8B
+instruct: meta-llama/Llama-3.1-8B-Instruct
+alphas: [1.0]         # TODO after OLMo: add the best two OLMo alphas
+stages: {}
+include_base: false
+rating_models: [a1.0]

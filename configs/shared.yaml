@@ -1,0 +1,35 @@
+generation:
+  temperature: 0.7
+  top_p: 0.9
+  max_new_tokens: 300
+  samples_per_email: 3
+  base_seed: 20261111
+  user_suffix: "Reply in under 150 words with a greeting and sign-off."
+gsm8k:
+  n_problems: 100
+  subset_seed: 20261111
+  num_fewshot: 5
+judge:
+  model: claude-sonnet-5-5
+  human_check_fraction: 0.10
+  human_check_seed: 20261111
+rating:
+  sample_id: 0          # which of the 3 samples raters see
+  emails_per_form: 20
+  seed: 20261111
+stock_phrases:
+  - "i understand your frustration"
+  - "i apologize for any inconvenience"
+  - "we apologize for any inconvenience"
+  - "rest assured"
+  - "i hope this email finds you well"
+  - "thank you for reaching out"
+  - "thank you for contacting"
+  - "please don't hesitate to"
+  - "please do not hesitate to"
+  - "we value your"
+  - "i completely understand"
+  - "we appreciate your patience"
+  - "thank you for your patience"
+  - "i'm sorry to hear"
+  - "i am sorry to hear"

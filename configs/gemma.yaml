@@ -1,0 +1,8 @@
+# Pipeline test on the laptop.
+family: gemma
+base: google/gemma-3-1b-pt
+instruct: google/gemma-3-1b-it
+alphas: [1.0, 0.8, 0.6, 0.4]
+stages: {}            # no public stage checkpoints for Gemma
+include_base: true    # generate from base with a plain-text prompt (see D-1)
+rating_models: [a1.0, a0.8, a0.6, a0.4]
