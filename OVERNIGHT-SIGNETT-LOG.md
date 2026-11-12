@@ -39,3 +39,6 @@ Core is the Gemma 3 1B full pipeline. Stretch is the OLMo cloud script with a qu
 6. Follow the spending and approval rules in OVERNIGHT-PLAN.md exactly. No rented GPU, no OLMo download, judge only under its rule.
 7. Before starting a wave, append a "starting wave" line here. After each wave, update the table and add a status line, then commit and push.
 8. In the morning, write a final summary section here and update the status section of CLAUDE.md.
+- 23:59 Anthropic API key added by Vj in .env and verified (models endpoint plus one tiny Haiku call). Judge may run under the $5 cap. Judge model: claude-opus-5-5 via the Batches API, with claude-sonnet-5-5 as the fallback only if the estimate is over the cap.
+- 23:59 Starting W1 to W3 together while the download runs. All scripts are written and compile: merge.py, generate.py, auto_metrics.py, judge.py, gsm8k.py, make_rating.py, analyze.py, summarize.py. None has run on a model yet. Entry criteria for W1: Gemma weights present. Done looks like: shape check ok, 3 blends verified, 2-email smoke generation for all 5 runs.
+- 23:59 Gemma download: xet backend stalled twice. Now running through snapshot_download with HF_HUB_DISABLE_XET=1, about 1 to 2 MB/s, first 2 GB file about 75% done. Codex review of the uncommitted scripts is running in the background.
