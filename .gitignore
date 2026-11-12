@@ -1,0 +1,30 @@
+# Secrets and environments
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Model weights and merged checkpoints
+models/
+merged/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.ckpt
+
+# Caches
+.cache/
+hf_cache/
+lm_cache/
+.pytest_cache/
+
+# Outputs: small JSONL and CSV files are tracked, anything over 10MB is not.
+# scripts/check_sizes.sh (run by the pre-commit hook) blocks files over 10MB.
+outputs/merged/
+outputs/**/*.safetensors
+outputs/tmp/
+
+# Human rating answer keys stay in the repo (private), but never next to the page

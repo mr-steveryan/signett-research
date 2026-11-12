@@ -1,0 +1,20 @@
+[project]
+name = "signett"
+version = "0.1.0"
+description = "Does blending instruct weights back toward base restore natural voice in support replies?"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "accelerate==1.15.0",
+    "anthropic==2.8.0",
+    "datasets==5.2.0",
+    "huggingface-hub==2.4.0",
+    "lm-eval==0.4.13",
+    "matplotlib==3.11.2",
+    "mergekit==0.1.5",
+    "pandas==3.1.1",
+    "python-dotenv==1.2.4",
+    "safetensors==0.8.0",
+    "scipy==1.17.1",
+    "torch==2.15.0",
+    "transformers==5.22.2",
+]
