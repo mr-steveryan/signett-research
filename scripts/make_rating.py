@@ -16,7 +16,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
-import html
+import hashlib
 import json
 import random
 import string
@@ -59,7 +59,7 @@ PAGE = r"""<!DOCTYPE html>
 <div class="bar"><span id="status"></span><button id="export">Export CSV</button></div>
 <script>
 const DATA = __DATA__;
-const KEY = "rating-" + DATA.family + "-" + DATA.build;
+const KEY = "rating-" + DATA.study + "-" + DATA.build;
 let state = JSON.parse(localStorage.getItem(KEY) || '{"rater":"","form":0,"ranks":{},"comments":{}}');
 const $ = s => document.querySelector(s);
 const save = () => localStorage.setItem(KEY, JSON.stringify(state));
@@ -112,12 +112,12 @@ $("#export").onclick = () => {
   if (!state.rater) { alert("Please enter your name or initials first."); return; }
   const ids = DATA.forms[state.form], missing = ids.filter(id => !emailDone(id)).length;
   if (missing && !confirm(missing + " emails are not fully ranked. Export anyway?")) return;
-  const rows = [["rater", "family", "build", "form", "email_id", "label", "rank", "comment"]];
+  const rows = [["rater", "study", "build", "form", "email_id", "label", "rank", "comment"]];
   ids.forEach(id => DATA.items[id].replies.forEach(rep =>
-    rows.push([state.rater, DATA.family, DATA.build, state.form + 1, id, rep.label, (state.ranks[id] || {})[rep.label] || "", state.comments[id] || ""])));
+    rows.push([state.rater, DATA.study, DATA.build, state.form + 1, id, rep.label, (state.ranks[id] || {})[rep.label] || "", state.comments[id] || ""])));
   const blob = new Blob([rows.map(r => r.map(q).join(",")).join("\n")], {type: "text/csv"});
   const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
-  a.download = "ratings_" + DATA.family + "_form" + (state.form + 1) + "_" + state.rater.replace(/\W+/g, "_") + ".csv"; a.click();
+  a.download = "ratings_" + DATA.study + "_form" + (state.form + 1) + "_" + state.rater.replace(/\W+/g, "_") + ".csv"; a.click();
 };
 render();
 </script>
@@ -164,12 +164,23 @@ def main() -> None:
     for f in forms:
         rng.shuffle(f)
 
-    build = f"{rcfg['seed']}-s{rcfg['sample_id']}-{len(wanted)}m"
-    data = {"family": fam, "build": build, "forms": forms, "items": items}
+    # The page must not reveal which model family is being rated, so it carries a
+    # neutral study code. The build id is a hash of the key and the reply texts, so
+    # CSVs from an older page can never be joined against a newer key.
+    digest = hashlib.sha1(json.dumps({"key": key, "items": items, "forms": forms}, sort_keys=True).encode()).hexdigest()
+    study = "study-" + hashlib.sha1(f"{fam}-{rcfg['seed']}".encode()).hexdigest()[:6]
+    build = digest[:10]
+    meta = {"study": study, "build": build, "forms": forms}
+    data = {**meta, "items": items}
     payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     page = PAGE.replace("__DATA__", payload).replace("__N__", str(len(wanted)))
-    for m in wanted:  # hard guarantee: no model name anywhere in the page
-        assert m not in page and html.escape(m) not in page, f"model name {m} leaked into the page"
+    # Hard guarantee: no model or family name in the page outside the reply texts themselves.
+    shell = (PAGE + json.dumps(meta)).lower()
+    for secret in [fam, cfg["base"], cfg["instruct"], *wanted, *(cfg.get("stages") or {}).values()]:
+        assert secret.lower() not in shell, f"model identity '{secret}' leaked into the rating page"
+    leaks = [eid for eid, it in items.items() for r in it["replies"] if fam.lower() in r["text"].lower()]
+    if leaks:
+        print(f"WARNING: {len(leaks)} reply texts mention the word '{fam}' (emails {sorted(set(leaks))[:5]}). Check them before sending the page out.")
 
     rating_dir = out_dir(fam) / "rating"
     key_dir = out_dir(fam) / "rating_key"
@@ -177,7 +188,7 @@ def main() -> None:
     key_dir.mkdir(exist_ok=True)
     (out_dir(fam) / "ratings").mkdir(exist_ok=True)
     (rating_dir / "index.html").write_text(page)
-    (key_dir / "key.json").write_text(json.dumps({"family": fam, "build": build, "models": wanted, "forms": forms, "key": key}, indent=2))
+    (key_dir / "key.json").write_text(json.dumps({"family": fam, "study": study, "build": build, "models": wanted, "forms": forms, "key": key}, indent=2))
     print(f"Page: {rating_dir / 'index.html'}  ({len(emails)} emails, {len(wanted)} replies each, {n_forms} forms)")
     print(f"Key:  {key_dir / 'key.json'}  (do not send this to raters)")
 

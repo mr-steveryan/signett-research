@@ -4,8 +4,9 @@ Instruction-following (per reply): under 150 words, has a greeting, has a sign-o
 The headline number is the share of replies that meet all three.
 
 Voice PROXIES (clearly labeled as proxies, not measures of voice):
-  - distinct-2: unique word bigrams / total word bigrams, pooled over a model's replies.
-    Every model has the same number of replies, so the pooled values are comparable.
+  - distinct-2: unique word bigrams / total word bigrams, pooled over a model's replies
+    and cut to the same number of bigrams for every model (the smallest pooled total),
+    because the ratio falls as more text is pooled.
   - stock phrases: count of listed phrases (configs/shared.yaml) per 100 replies.
 
 Usage:
@@ -24,11 +25,14 @@ sys.path.insert(0, str(Path(__file__).parent))
 from common import load_config, out_dir, read_jsonl, results_dir  # noqa: E402
 
 GREETING = re.compile(r"^\W*(hi|hello|hey|dear|greetings|good (morning|afternoon|evening|day))\b", re.I)
-SIGNOFF = re.compile(
-    r"\b(regards|sincerely|best|warmly|cheers|thank you|thanks|yours|take care|respectfully|"
-    r"all the best|with appreciation|fernhill goods support|support team|customer support)\b",
+# A closing phrase must START a short line ("Best regards,"), so a sentence such as
+# "Thank you for your patience." or a reply cut off mid-sentence does not count.
+CLOSER = re.compile(
+    r"^\W*(best|kind|warm|warmest)?\s*(regards|wishes)\b|^\W*(sincerely|best|warmly|cheers|thanks|thank you|many thanks|"
+    r"yours( truly| sincerely)?|take care|respectfully|all the best|with appreciation|talk soon)\b",
     re.I,
 )
+SIGNATURE = re.compile(r"fernhill goods|support team|customer (support|service|care)", re.I)
 WORD = re.compile(r"[A-Za-z0-9']+")
 
 
@@ -36,15 +40,28 @@ def words(text: str) -> list[str]:
     return WORD.findall(text.lower().replace("’", "'"))
 
 
+def content_lines(text: str) -> list[str]:
+    return [l.strip().strip("*_ ") for l in text.strip().splitlines() if l.strip().strip("*_ ")]
+
+
 def has_greeting(text: str) -> bool:
-    lines = [l for l in text.strip().splitlines() if l.strip()]
-    return bool(lines) and bool(GREETING.match(lines[0].strip()))
+    """A greeting on the first line, ignoring a leading subject line."""
+    lines = [l for l in content_lines(text) if not re.match(r"^(subject|re)\s*:", l, re.I)]
+    return bool(lines) and bool(GREETING.match(lines[0]))
 
 
-def has_signoff(text: str) -> bool:
-    """A sign-off phrase in the last three non-empty lines, on a short line of its own."""
-    lines = [l.strip() for l in text.strip().splitlines() if l.strip()]
-    return any(len(l.split()) <= 8 and SIGNOFF.search(l) for l in lines[-3:])
+def has_signoff(text: str, truncated: bool = False) -> bool:
+    """A closing phrase or a signature on a short line of its own near the end.
+
+    A reply that ran into the token cap was cut off, so it has no sign-off.
+    """
+    if truncated:
+        return False
+    for l in content_lines(text)[-3:]:
+        n = len(l.split())
+        if (n <= 4 and CLOSER.match(l)) or (n <= 6 and SIGNATURE.search(l) and not l.rstrip().endswith((".", "?"))):
+            return True
+    return False
 
 
 def main() -> None:
@@ -64,18 +81,22 @@ def main() -> None:
             "n_words": len(t.split()),
             "under_150": len(t.split()) < 150,
             "greeting": has_greeting(t),
-            "signoff": has_signoff(t),
             "stock": sum(low.count(p) for p in phrases),
             "bigrams": list(zip(w, w[1:])),
             "hit_token_cap": g.get("n_new_tokens", 0) >= cfg["generation"]["max_new_tokens"],
         }
+        row["signoff"] = has_signoff(t, truncated=row["hit_token_cap"])
         row["all_three"] = row["under_150"] and row["greeting"] and row["signoff"]
         per_model[g["model"]].append(row)
 
+    # distinct-2 falls as more text is pooled, so every model is measured on the same
+    # number of bigrams: the smallest pooled total across models.
+    budget = min(sum(len(r["bigrams"]) for r in rows) for rows in per_model.values())
     out = {}
     for model, rows in per_model.items():
         n = len(rows)
-        bigrams = [b for r in rows for b in r["bigrams"]]
+        bigrams = [b for r in rows for b in r["bigrams"]][:budget]
+        per_reply = [len(set(r["bigrams"][:100])) / len(r["bigrams"][:100]) for r in rows if r["bigrams"]]
         out[model] = {
             "n": n,
             "instruction_following": sum(r["all_three"] for r in rows) / n,
@@ -85,6 +106,8 @@ def main() -> None:
             "mean_words": sum(r["n_words"] for r in rows) / n,
             "hit_token_cap_rate": sum(r["hit_token_cap"] for r in rows) / n,
             "proxy_distinct_2": len(set(bigrams)) / len(bigrams) if bigrams else 0.0,
+            "proxy_distinct_2_bigram_budget": budget,
+            "proxy_distinct_2_mean_per_reply_first_100": sum(per_reply) / len(per_reply) if per_reply else 0.0,
             "proxy_stock_phrases_per_100_replies": 100 * sum(r["stock"] for r in rows) / n,
             "proxy_replies_with_stock_phrase": sum(r["stock"] > 0 for r in rows) / n,
         }

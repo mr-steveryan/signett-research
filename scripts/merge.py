@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import shutil
 import subprocess
 import sys
@@ -79,11 +80,19 @@ def blend(b: torch.Tensor, i: torch.Tensor, alpha: float) -> torch.Tensor:
     return out.to(i.dtype)
 
 
-def copy_instruct_side_files(inst_dir: Path, out: Path) -> None:
-    """Config, tokenizer and chat template always come from the instruct model."""
+def copy_instruct_side_files(inst_dir: Path, out: Path, keep_weight_index: bool) -> None:
+    """Config, tokenizer and chat template always come from the instruct model.
+
+    The shard index (model.safetensors.index.json) is copied only when the merged
+    shards have the same names as the instruct shards (the PyTorch path). mergekit
+    writes its own shards and its own index, which must not be overwritten.
+    """
     for f in inst_dir.iterdir():
-        if f.is_file() and f.suffix != ".safetensors":
-            shutil.copy(f, out / f.name)
+        if not f.is_file() or f.suffix == ".safetensors":
+            continue
+        if f.name.endswith(".safetensors.index.json") and not keep_weight_index:
+            continue
+        shutil.copy(f, out / f.name)
 
 
 def merge_torch(base_idx: dict, inst_dir: Path, alpha: float, out: Path) -> None:
@@ -97,7 +106,7 @@ def merge_torch(base_idx: dict, inst_dir: Path, alpha: float, out: Path) -> None
                     merged[name] = blend(fb.get_tensor(name), fi.get_tensor(name), alpha)
         save_file(merged, out / shard.name, metadata=meta)
         del merged
-    copy_instruct_side_files(inst_dir, out)
+    copy_instruct_side_files(inst_dir, out, keep_weight_index=True)
 
 
 def merge_mergekit(base_dir: Path, inst_dir: Path, alpha: float, out: Path) -> None:
@@ -111,30 +120,48 @@ def merge_mergekit(base_dir: Path, inst_dir: Path, alpha: float, out: Path) -> N
         "parameters": {"normalize": False},
         "dtype": "float32",
         "out_dtype": "bfloat16",
-        "tokenizer_source": str(inst_dir),
+        # No tokenizer_source: it makes mergekit resize the embedding matrix to the
+        # tokenizer's token count. The instruct tokenizer files are copied below instead.
     }
     out.mkdir(parents=True, exist_ok=True)
     cfg_path = out.parent / f"{out.name}.mergekit.yaml"
     cfg_path.write_text(yaml.safe_dump(cfg))
     exe = Path(sys.executable).parent / "mergekit-yaml"
     subprocess.run([str(exe), str(cfg_path), str(out), "--allow-crimes"], check=True)
-    copy_instruct_side_files(inst_dir, out)
+    copy_instruct_side_files(inst_dir, out, keep_weight_index=False)
 
 
-def verify(base_idx: dict, inst_idx: dict, out: Path, alpha: float, n: int = 12) -> float:
-    """Largest absolute difference between merged tensors and the formula, on a sample."""
+VERIFY_TOL = 1e-2  # allowed difference, relative to the largest value in the tensor
+
+
+def verify(base_idx: dict, inst_idx: dict, out: Path, alpha: float, n: int = 24) -> float:
+    """Check the merged checkpoint against the formula.
+
+    Every tensor must exist with the right shape. A sample of tensors (always
+    including the largest one, normally the embeddings) is compared value by value.
+    Returns the worst relative difference and raises if it is above VERIFY_TOL.
+    """
     out_idx = tensor_index(out)
     missing = set(inst_idx) - set(out_idx)
-    if missing:
-        raise RuntimeError(f"merged checkpoint is missing {len(missing)} tensors, e.g. {sorted(missing)[:3]}")
+    extra = set(out_idx) - set(inst_idx)
+    if missing or extra:
+        raise RuntimeError(f"merged checkpoint tensor names differ: {len(missing)} missing, {len(extra)} extra, e.g. {sorted(missing | extra)[:3]}")
+    bad_shape = [k for k in inst_idx if out_idx[k][1] != inst_idx[k][1]]
+    if bad_shape:
+        k = bad_shape[0]
+        raise RuntimeError(f"{len(bad_shape)} merged tensors have the wrong shape, e.g. {k}: {out_idx[k][1]} vs {inst_idx[k][1]}")
     names = sorted(inst_idx)
-    step = max(1, len(names) // n)
+    largest = max(names, key=lambda k: math.prod(inst_idx[k][1]))
+    sample = sorted(set(names[:: max(1, len(names) // n)]) | {largest})
     worst = 0.0
-    for name in names[::step]:
+    for name in sample:
         with safe_open(base_idx[name][0], framework="pt") as fb, safe_open(inst_idx[name][0], framework="pt") as fi, safe_open(out_idx[name][0], framework="pt") as fo:
-            want = blend(fb.get_tensor(name), fi.get_tensor(name), alpha)
-            got = fo.get_tensor(name)
-            worst = max(worst, (want.float() - got.float()).abs().max().item())
+            want = blend(fb.get_tensor(name), fi.get_tensor(name), alpha).float()
+            got = fo.get_tensor(name).float()
+            rel = (want - got).abs().max().item() / (want.abs().max().item() + 1e-8)
+            worst = max(worst, rel)
+            if rel > VERIFY_TOL:
+                raise RuntimeError(f"merged tensor {name} differs from the formula by {rel:.3g} (relative), above {VERIFY_TOL}")
     return worst
 
 
@@ -177,28 +204,35 @@ def main() -> None:
             if alpha == 1.0:
                 continue
             out = merged_dir(args.family, alpha)
+            diff = None
             if out.exists() and any(out.glob("*.safetensors")) and not args.force:
-                print(f"alpha {alpha}: already merged at {out.relative_to(ROOT)}")
-                method = "existing"
-            else:
+                # An existing checkpoint is only reused if it still passes verification.
+                try:
+                    diff = verify(base_idx, inst_idx, out, alpha)
+                    method = "existing"
+                    print(f"alpha {alpha}: already merged at {out.relative_to(ROOT)}")
+                except RuntimeError as e:
+                    print(f"alpha {alpha}: existing checkpoint failed verification ({e}). Rebuilding.")
+            if diff is None:
                 shutil.rmtree(out, ignore_errors=True)
-                method = args.method
-                if method in ("auto", "mergekit"):
+                method = None
+                if args.method in ("auto", "mergekit"):
                     try:
                         merge_mergekit(base_dir, inst_dir, alpha, out)
+                        diff = verify(base_idx, inst_idx, out, alpha)
                         method = "mergekit"
                     except Exception as e:  # noqa: BLE001
                         if args.method == "mergekit":
                             raise
-                        print(f"alpha {alpha}: mergekit failed ({type(e).__name__}: {e}). Falling back to the PyTorch merge.")
+                        print(f"alpha {alpha}: mergekit failed or produced a wrong result ({type(e).__name__}: {e}). Falling back to the PyTorch merge.")
                         shutil.rmtree(out, ignore_errors=True)
-                        method = "torch (mergekit failed)"
-                        merge_torch(base_idx, inst_dir, alpha, out)
-                else:
+                        method = f"torch (mergekit failed: {type(e).__name__}: {str(e)[:200]})"
+                if method is None or method.startswith("torch ("):
+                    method = method or "torch"
                     merge_torch(base_idx, inst_dir, alpha, out)
-            diff = verify(base_idx, inst_idx, out, alpha)
-            print(f"alpha {alpha}: method={method}, max abs difference from formula on sampled tensors = {diff:.3g}")
-            report["merges"].append({"alpha": alpha, "method": method, "max_abs_diff_vs_formula": diff, "path": str(out.relative_to(ROOT))})
+                    diff = verify(base_idx, inst_idx, out, alpha)
+            print(f"alpha {alpha}: method={method}, worst relative difference from formula on sampled tensors = {diff:.3g}")
+            report["merges"].append({"alpha": alpha, "method": method, "max_rel_diff_vs_formula": diff, "path": str(out.relative_to(ROOT))})
 
     (rdir / "shape_check.json").write_text(json.dumps(report, indent=2))
     print(f"Wrote {(rdir / 'shape_check.json').relative_to(ROOT)}")

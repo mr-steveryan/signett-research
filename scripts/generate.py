@@ -18,6 +18,8 @@ from __future__ import annotations
 
 import argparse
 import gc
+import hashlib
+import json
 import sys
 import time
 from pathlib import Path
@@ -72,7 +74,14 @@ def main() -> None:
     if args.limit:
         emails = emails[: args.limit]
     out_path = Path(args.out) if args.out else out_dir(args.family) / "generations.jsonl"
-    done = {(r["model"], r["email_id"], r["sample_id"]) for r in read_jsonl(out_path)}
+    # Fingerprint of everything that shapes a reply. Rows made under different
+    # settings must never be mixed into one file.
+    cfg_hash = hashlib.sha1(json.dumps([g, policy, PLAIN_TEMPLATE, [(e["id"], e["subject"], e["email"]) for e in read_jsonl(ROOT / "data" / "emails.jsonl")]], sort_keys=True).encode()).hexdigest()[:12]
+    existing = read_jsonl(out_path)
+    stale = {r["model"] for r in existing if r.get("cfg_hash") != cfg_hash}
+    if stale:
+        sys.exit(f"{out_path} holds rows made with different settings, policy or emails (models: {sorted(stale)}). Move that file aside before generating again.")
+    done = {(r["model"], r["email_id"], r["sample_id"]) for r in existing}
     device = pick_device()
     dtype = torch.bfloat16 if device != "cpu" else torch.float32
     all_emails = read_jsonl(ROOT / "data" / "emails.jsonl")
@@ -107,7 +116,7 @@ def main() -> None:
             n_tokens += len(new)
             append_jsonl(out_path, {
                 "model": run.model, "stage": run.stage, "alpha": run.alpha,
-                "email_id": e["id"], "sample_id": s, "seed": seed,
+                "email_id": e["id"], "sample_id": s, "seed": seed, "cfg_hash": cfg_hash,
                 "n_new_tokens": len(new),
                 "text": tok.decode(new, skip_special_tokens=True).strip(),
             })

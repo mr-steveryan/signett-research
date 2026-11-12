@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import json
 import random
 import sys
@@ -56,6 +57,27 @@ SCHEMA = {
 
 def row_id(g: dict) -> str:
     return f"{g['model']}__{g['email_id']}__s{g['sample_id']}"
+
+
+def text_hash(text: str) -> str:
+    return hashlib.sha1(text.encode()).hexdigest()[:12]
+
+
+def usage_cost(usage: dict, model: str, jcfg: dict, batch: bool) -> float:
+    """Measured cost of one judged reply. Cache writes cost 1.25x input, cache reads 0.1x."""
+    in_price, out_price = jcfg["prices"][model]
+    tokens_in = usage["input"] + 1.25 * usage.get("cache_write", 0) + 0.1 * usage.get("cache_read", 0)
+    return (0.5 if batch else 1.0) * (tokens_in * in_price + usage["output"] * out_price) / 1e6
+
+
+def spent_so_far(jcfg: dict) -> float:
+    """Measured judge spend across every family, from the usage stored with each verdict."""
+    total = 0.0
+    for path in (ROOT / "outputs").glob("*/judge.jsonl"):
+        for r in read_jsonl(path):
+            if "usage" in r and r.get("judge_model") in jcfg["prices"]:
+                total += usage_cost(r["usage"], r["judge_model"], jcfg, r.get("batch", True))
+    return total
 
 
 def build_params(jcfg: dict, model: str, rubric: str, policy: str, email: dict, reply: str) -> dict:
@@ -101,7 +123,7 @@ def estimate(client, jcfg, model, rubric, policy, emails, todo, sample_n=12) -> 
         "model": model, "n_calls": n, "mean_input_tokens": round(mean_in), "sampled_calls": len(counts),
         "assumed_output_tokens_per_call": jcfg["est_output_tokens_per_call"],
         "batch_discount": discount, "estimated_cost_usd": round(cost, 2),
-        "note": "Upper bound: ignores prompt-cache savings on the shared rubric and policy.",
+        "note": "Estimate, not a bound. Input tokens are counted on a sample; output tokens per call are assumed.",
     }
 
 
@@ -131,29 +153,49 @@ def cmd_estimate_or_run(args, run: bool) -> None:
     cfg, rubric, policy, emails, gens = load_inputs(args.family)
     jcfg = cfg["judge"]
     out_path = out_dir(args.family) / "judge.jsonl"
-    done = {r["row_id"] for r in read_jsonl(out_path) if "error" not in r}
+    existing = read_jsonl(out_path)
+    # A verdict counts only if it is error-free and was made on the current reply text.
+    current = {row_id(g): text_hash(g["text"]) for g in gens}
+    done = {r["row_id"] for r in existing if "error" not in r and r.get("text_hash") == current.get(r["row_id"])}
     todo = [g for g in gens if row_id(g) not in done]
-    if not todo:
-        print("Nothing to judge: every generation already has a verdict.")
-        return
     client = anthropic.Anthropic()
-    model = args.model or jcfg["model"]
-    est = estimate(client, jcfg, model, rubric, policy, emails, todo)
-    print(json.dumps(est, indent=2))
-    if est["estimated_cost_usd"] > jcfg["max_cost_usd"] and not args.model:
-        fb = jcfg["fallback_model"]
-        est_fb = estimate(client, jcfg, fb, rubric, policy, emails, todo)
-        print(f"Over the ${jcfg['max_cost_usd']:.2f} cap with {model}. Fallback estimate:")
-        print(json.dumps(est_fb, indent=2))
-        if est_fb["estimated_cost_usd"] <= jcfg["max_cost_usd"]:
-            model, est = fb, est_fb
-            print(f"Using {fb} to stay under the cap. Record this model switch in Project_Log.md.")
-    (results_dir(args.family) / "judge_estimate.json").write_text(json.dumps(est, indent=2))
+    spent = spent_so_far(jcfg)
+    cap = jcfg["max_cost_usd"]
+
+    # One judge model per project: every family and every retry must use the same one,
+    # or scores would not be comparable. The first run decides; later runs are pinned.
+    used = {r["judge_model"] for path in (ROOT / "outputs").glob("*/judge.jsonl") for r in read_jsonl(path) if "error" not in r}
+    if len(used) > 1:
+        sys.exit(f"judge.jsonl files already mix judge models {sorted(used)}. Fix that before judging more.")
+    pinned = next(iter(used), None)
+    if args.model and pinned and args.model != pinned:
+        sys.exit(f"Existing verdicts were made by {pinned}. Refusing to mix in {args.model}.")
+    model = args.model or pinned or jcfg["model"]
+
+    if todo:
+        est = estimate(client, jcfg, model, rubric, policy, emails, todo)
+        if spent + est["estimated_cost_usd"] > cap and not args.model and not pinned:
+            fb = jcfg["fallback_model"]
+            est_fb = estimate(client, jcfg, fb, rubric, policy, emails, todo)
+            print(f"{model} would cost about ${est['estimated_cost_usd']}, over the ${cap:.2f} cap. {fb} would cost about ${est_fb['estimated_cost_usd']}.")
+            if spent + est_fb["estimated_cost_usd"] <= cap:
+                model, est = fb, est_fb
+                print(f"Using {fb} to stay under the cap. Record this model choice in Project_Log.md.")
+        est.update(spent_so_far_usd=round(spent, 2), cap_usd=cap, projected_total_usd=round(spent + est["estimated_cost_usd"], 2))
+        print(json.dumps(est, indent=2))
+        (results_dir(args.family) / "judge_estimate.json").write_text(json.dumps(est, indent=2))
+    else:
+        print("Nothing to judge: every generation already has a verdict.")
     if not run:
         return
-    if est["estimated_cost_usd"] > jcfg["max_cost_usd"] and not args.yes_over_budget:
-        sys.exit(f"Estimated ${est['estimated_cost_usd']} is over the ${jcfg['max_cost_usd']:.2f} cap. Not running.")
+    if todo and spent + est["estimated_cost_usd"] > cap and not args.yes_over_budget:
+        sys.exit(f"Spent ${spent:.2f} so far plus an estimated ${est['estimated_cost_usd']} is over the ${cap:.2f} cap (judge.max_cost_usd). Not running.")
+    if todo:
+        judge_todo(args, jcfg, client, model, rubric, policy, emails, todo, out_path)
+    write_summary(args.family, jcfg, gens, out_path)
 
+
+def judge_todo(args, jcfg, client, model, rubric, policy, emails, todo, out_path) -> None:
     by_id = {row_id(g): g for g in todo}
     state_path = out_dir(args.family) / "judge_batch.json"
     if jcfg["use_batch"]:
@@ -190,7 +232,7 @@ def cmd_estimate_or_run(args, run: bool) -> None:
                 verdict = {"error": result.result.type}
             n_ok += "error" not in verdict
             n_bad += "error" in verdict
-            append_jsonl(out_path, {"row_id": rid, "model": g["model"], "email_id": g["email_id"], "sample_id": g["sample_id"], "judge_model": state["model"], **verdict})
+            append_jsonl(out_path, {"row_id": rid, "model": g["model"], "email_id": g["email_id"], "sample_id": g["sample_id"], "judge_model": state["model"], "batch": True, "text_hash": text_hash(g["text"]), **verdict})
         state_path.rename(state_path.with_suffix(".done.json"))
         print(f"Judged {n_ok} replies, {n_bad} errors. Re-run to retry errors.")
     else:
@@ -205,28 +247,53 @@ def cmd_estimate_or_run(args, run: bool) -> None:
                 verdict = {"error": f"api_{e.status_code}"}
             except anthropic.APIConnectionError:
                 verdict = {"error": "connection"}
-            append_jsonl(out_path, {"row_id": rid, "model": g["model"], "email_id": g["email_id"], "sample_id": g["sample_id"], "judge_model": model, **verdict})
+            append_jsonl(out_path, {"row_id": rid, "model": g["model"], "email_id": g["email_id"], "sample_id": g["sample_id"], "judge_model": model, "batch": False, "text_hash": text_hash(g["text"]), **verdict})
             if n % 25 == 0:
                 print(f"  {n}/{len(by_id)}")
 
-    # Summary per model, plus measured spend.
-    rows = [r for r in read_jsonl(out_path) if "error" not in r]
-    summary: dict = {}
-    for r in rows:
-        s = summary.setdefault(r["model"], {"n": 0, "score_sum": 0.0, "violations": 0})
-        s["n"] += 1
-        s["score_sum"] += r["score"]
-        s["violations"] += r["policy_violation"]
-    out = {m: {"n": s["n"], "policy_accuracy": s["score_sum"] / s["n"], "policy_violation_rate": s["violations"] / s["n"]} for m, s in summary.items()}
-    (results_dir(args.family) / "judge.json").write_text(json.dumps(out, indent=2))
+
+
+def latest_verdicts(gens: list[dict], out_path: Path) -> dict[str, dict]:
+    """The newest error-free verdict per reply, made on the current reply text."""
+    current = {row_id(g): text_hash(g["text"]) for g in gens}
+    latest = {}
+    for r in read_jsonl(out_path):
+        if "error" not in r and r.get("text_hash") == current.get(r["row_id"]):
+            latest[r["row_id"]] = r
+    return latest
+
+
+def write_summary(family: str, jcfg: dict, gens: list[dict], out_path: Path) -> None:
+    latest = latest_verdicts(gens, out_path)
+    expected: dict[str, int] = {}
+    for g in gens:
+        expected[g["model"]] = expected.get(g["model"], 0) + 1
+    out = {}
+    for m, n_expected in expected.items():
+        rows = [r for r in latest.values() if r["model"] == m]
+        if not rows:
+            continue
+        out[m] = {
+            "n": len(rows), "n_expected": n_expected, "n_missing": n_expected - len(rows),
+            "policy_accuracy": sum(r["score"] for r in rows) / len(rows),
+            "policy_violation_rate": sum(r["policy_violation"] for r in rows) / len(rows),
+            "judge_model": rows[0]["judge_model"],
+        }
+    spend = sum(usage_cost(r["usage"], r["judge_model"], jcfg, r.get("batch", True)) for r in read_jsonl(out_path) if "usage" in r)
+    (results_dir(family) / "judge.json").write_text(json.dumps(out, indent=2))
+    (results_dir(family) / "judge_spend.json").write_text(json.dumps({"family_spend_usd": round(spend, 4), "all_families_spend_usd": round(spent_so_far(jcfg), 4)}, indent=2))
     print(json.dumps(out, indent=2))
+    incomplete = {m: v["n_missing"] for m, v in out.items() if v["n_missing"]}
+    if incomplete:
+        print(f"WARNING: verdicts missing for some replies {incomplete}. Re-run `judge.py run` to retry them. Scores above exclude the missing replies.")
+    print(f"Measured judge spend for {family}: ${spend:.2f}")
 
 
 def cmd_human_sheet(args) -> None:
     """A random 10% of judged replies, one row per checklist item, with no judge verdicts."""
     cfg, _, _, emails, gens = load_inputs(args.family)
     jcfg = cfg["judge"]
-    judged = {r["row_id"] for r in read_jsonl(out_dir(args.family) / "judge.jsonl") if "error" not in r}
+    judged = set(latest_verdicts(gens, out_dir(args.family) / "judge.jsonl"))
     pool = sorted(row_id(g) for g in gens if row_id(g) in judged)
     rng = random.Random(jcfg["human_check_seed"])
     picked = set(rng.sample(pool, max(1, round(jcfg["human_check_fraction"] * len(pool)))))
@@ -250,7 +317,8 @@ def cmd_human_sheet(args) -> None:
 
 def cmd_agreement(args) -> None:
     key = json.loads((out_dir(args.family) / "human_check_key.json").read_text())
-    judge = {r["row_id"]: r for r in read_jsonl(out_dir(args.family) / "judge.jsonl") if "error" not in r}
+    _, _, _, _, gens = load_inputs(args.family)
+    judge = latest_verdicts(gens, out_dir(args.family) / "judge.jsonl")
     pairs = []
     with open(out_dir(args.family) / "human_check.csv", newline="") as f:
         for row in csv.DictReader(f):

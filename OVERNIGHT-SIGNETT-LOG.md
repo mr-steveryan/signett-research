@@ -43,3 +43,17 @@ Core is the Gemma 3 1B full pipeline. Stretch is the OLMo cloud script with a qu
 - 23:59 Starting W1 to W3 together while the download runs. All scripts are written and compile: merge.py, generate.py, auto_metrics.py, judge.py, gsm8k.py, make_rating.py, analyze.py, summarize.py. None has run on a model yet. Entry criteria for W1: Gemma weights present. Done looks like: shape check ok, 3 blends verified, 2-email smoke generation for all 5 runs.
 - 23:59 Gemma download: xet backend stalled twice. Now running through snapshot_download with HF_HUB_DISABLE_XET=1, about 1 to 2 MB/s, first 2 GB file about 75% done. Codex review of the uncommitted scripts is running in the background.
 - 00:00 Deviation from the overnight-build skill: the Codex review gate cannot run. Codex CLI v0.144.4 is logged in, but its configured model (gpt-6-astra) rejects this CLI version and asks for an upgrade. Upgrading a tool unattended was not approved, so the review gate is done by an independent read-only Claude review agent instead. Vj: run `codex update` to restore the Codex gate.
+- 00:10 Independent review returned 12 findings, all verified as real and fixed before any model run:
+  1. merge.py: mergekit `tokenizer_source` would resize the embedding matrix (Gemma tokenizer has 262145 tokens, config says 262144). Removed; instruct tokenizer files are copied instead.
+  2. merge.py: the instruct shard index was overwriting mergekit's own index (would break multi-shard OLMo and Llama merges). Now skipped on the mergekit path.
+  3. merge.py: verification only printed a number. It now checks names and shapes of every tensor, always samples the largest tensor, and raises above a 1e-2 relative tolerance. A failed mergekit result triggers the PyTorch fallback.
+  4. judge.py: the judge model could differ between rows and families. It is now pinned to the first model used anywhere in the project.
+  5. summarize.py: a drop of exactly 5 points failed the "5 points or less" test through float error. Rounded.
+  6. auto_metrics.py: greeting check failed on replies that start with a subject line; sign-off check passed on "Thank you for your patience." and on cut-off replies. Both tightened, with unit checks.
+  7. make_rating.py: the family name (for example "olmo") leaked into the page source, CSV and download file name. Replaced by a neutral study code; the leak check now covers family and repo ids.
+  8. judge.py: the $5 cap was per run. It is now cumulative across all families, using measured spend.
+  9. judge.py: replies with no verdict were silently dropped. Now counted as n_missing and flagged in the summary.
+  10. analyze.py and make_rating.py: raters with the same initials collided, and the build id did not change when replies changed. Raters are keyed by file, and the build id is a hash of key plus reply texts.
+  11. generate.py and judge.py: resume ignored changed settings or changed reply text. Generation rows carry a settings fingerprint and refuse to mix; verdicts carry a text hash.
+  12. auto_metrics.py: pooled distinct-2 was confounded by reply length. Now computed on the same number of bigrams for every model, with a per-reply figure alongside.
+- 00:10 Gemma base weights (2.0 GB) finished at 00:03. Instruct weights downloading, about 0.4 of 2.0 GB.

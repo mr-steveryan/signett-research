@@ -47,13 +47,13 @@ def make_dummy(family: str, n_raters: int) -> None:
         form = r % len(key["forms"])
         with open(d / f"DUMMY_rater{r + 1}_form{form + 1}.csv", "w", newline="") as f:
             w = csv.writer(f)
-            w.writerow(["rater", "family", "build", "form", "email_id", "label", "rank", "comment"])
+            w.writerow(["rater", "study", "build", "form", "email_id", "label", "rank", "comment"])
             for eid in key["forms"][form]:
                 labels = sorted(key["key"][eid])
                 ranks = list(range(1, len(labels) + 1))
                 rng.shuffle(ranks)
                 for lab, rank in zip(labels, ranks):
-                    w.writerow([f"DUMMY{r + 1}", family, key["build"], form + 1, eid, lab, rank, "DUMMY random ranking"])
+                    w.writerow([f"DUMMY{r + 1}", key["study"], key["build"], form + 1, eid, lab, rank, "DUMMY random ranking"])
     print(f"Wrote {n_raters} DUMMY rater files to {d}. These are random numbers, not human judgments.")
 
 
@@ -92,13 +92,15 @@ def main() -> None:
     for path in files:
         with open(path, newline="") as f:
             for row in csv.DictReader(f):
-                if row["build"] != key["build"]:
-                    sys.exit(f"{path.name} was made with page build {row['build']}, but the key is build {key['build']}. Do not mix builds.")
+                if row["build"] != key["build"] or row["study"] != key["study"]:
+                    sys.exit(f"{path.name} was made with page {row['study']}/{row['build']}, but the key is {key['study']}/{key['build']}. Do not mix builds.")
                 if not row["rank"].strip():
                     skipped += 1
                     continue
                 model = key["key"][row["email_id"]][row["label"]]
-                blocks[(row["rater"], row["email_id"])][model] = int(row["rank"])
+                # One file is one rater, so two people with the same initials stay separate.
+                rater = f"{row['rater'].strip().lower()} [{path.stem}]"
+                blocks[(rater, row["email_id"])][model] = int(row["rank"])
                 if row["comment"].strip():
                     comments.append({"rater": row["rater"], "email_id": row["email_id"], "comment": row["comment"].strip()})
     models = key["models"]

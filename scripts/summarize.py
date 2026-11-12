@@ -55,6 +55,7 @@ def collect(family: str) -> list[dict]:
             "win_rate": hp.get(m, {}).get("win_rate_vs_final"),
             "win_p": hp.get(m, {}).get("sign_test_p_holm"),
             "accuracy": judge.get(m, {}).get("policy_accuracy"),
+            "judge_missing": judge.get(m, {}).get("n_missing", 0),
             "instr": a.get("instruction_following"),
             "gsm8k": g.get("flexible"), "gsm8k_ci": g.get("flexible_ci95"),
             "distinct2": a.get("proxy_distinct_2"), "stock": a.get("proxy_stock_phrases_per_100_replies"),
@@ -170,7 +171,7 @@ def success_lines(rows: list[dict]) -> list[str]:
     for r in rows:
         if r["stage"] != "blend" or final is None:
             continue
-        drops = {k: (final[k] - r[k]) * 100 for k in ("accuracy", "instr", "gsm8k") if final[k] is not None and r[k] is not None}
+        drops = {k: round((final[k] - r[k]) * 100, 6) for k in ("accuracy", "instr", "gsm8k") if final[k] is not None and r[k] is not None}
         missing = [k for k in ("accuracy", "instr", "gsm8k") if k not in drops]
         pref = r["win_rate"]
         parts = [f"preferred over final in {pct(pref)} of comparisons" if pref is not None else "human preference not measured"]
@@ -203,6 +204,9 @@ def main() -> None:
         md += ["", "Notes:", ""]
         md.append(f"- Human ratings: {human['n_raters']} raters, {human['n_complete_rankings']} complete rankings. p-values are Holm-corrected sign tests." if human else "- Human ratings: not collected yet. The human columns are blank.")
         md.append(f"- Judge check: a human agreed with the LLM judge on {100 * agreement['agreement_rate']:.0f}% of {agreement['n_items']} hand-checked checklist items (Cohen's kappa {agreement['cohens_kappa']:.2f})." if agreement else "- Judge check: the 10% human hand-check has not been done yet, so policy accuracy is unverified.")
+        gaps = [f"`{r['model']}` ({r['judge_missing']})" for r in rows if r["judge_missing"]]
+        if gaps:
+            md.append("- WARNING: the judge returned no verdict for some replies, so these accuracy figures cover fewer replies: " + ", ".join(gaps) + ".")
         md.append("- A dash means not measured. Base is prompted with plain text (no chat template) and is not directly comparable.")
         md.append("- distinct-2 and stock phrase counts are automatic PROXIES for voice, not measurements of it.")
         md.append("- GSM8K uses 100 problems, so its margin of error is about 9 points. A 5 point difference is within noise.")
