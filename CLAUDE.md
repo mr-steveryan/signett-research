@@ -11,6 +11,13 @@ Two questions:
 
 Success: an alpha that raters prefer over OLMo final (alpha 1.0) in at least 60% of comparisons, with a drop of 5 points or less on policy accuracy, instruction-following and GSM8K.
 
+## Status (updated 2026-11-12)
+
+- Done: project scaffold, data (policy plus 40 adapted emails with checklists), all pipeline scripts, and a full end-to-end run on Gemma 3 1B.
+- Finding: Gemma 3 1B's instruct weights are not a fine-tune of its base weights, so its blends output gibberish. Gemma validates the pipeline only. See Project_Log.md.
+- Not started: OLMo (main experiment, to run on Modal, needs Vj's approval and Modal account) and Llama (replication; weights downloading to the Mac).
+- Waiting on humans: the 10% judge hand-check, and at least 3 raters for the blind rating page.
+
 ## Models
 
 | Role | Base | Instruct |

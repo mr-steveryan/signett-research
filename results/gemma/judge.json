@@ -1,0 +1,42 @@
+{
+  "gemma-base": {
+    "n": 120,
+    "n_expected": 120,
+    "n_missing": 0,
+    "policy_accuracy": 0.05972222222222221,
+    "policy_violation_rate": 0.575,
+    "judge_model": "claude-sonnet-5-5"
+  },
+  "gemma-a1.0": {
+    "n": 120,
+    "n_expected": 120,
+    "n_missing": 0,
+    "policy_accuracy": 0.19027777777777777,
+    "policy_violation_rate": 0.7083333333333334,
+    "judge_model": "claude-sonnet-5-5"
+  },
+  "gemma-a0.8": {
+    "n": 120,
+    "n_expected": 120,
+    "n_missing": 0,
+    "policy_accuracy": 0.03194444444444445,
+    "policy_violation_rate": 0.008333333333333333,
+    "judge_model": "claude-sonnet-5-5"
+  },
+  "gemma-a0.6": {
+    "n": 120,
+    "n_expected": 120,
+    "n_missing": 0,
+    "policy_accuracy": 0.021527777777777778,
+    "policy_violation_rate": 0.0,
+    "judge_model": "claude-sonnet-5-5"
+  },
+  "gemma-a0.4": {
+    "n": 120,
+    "n_expected": 120,
+    "n_missing": 0,
+    "policy_accuracy": 0.01111111111111111,
+    "policy_violation_rate": 0.0,
+    "judge_model": "claude-sonnet-5-5"
+  }
+}

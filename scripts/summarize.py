@@ -23,6 +23,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+import matplotlib.ticker  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).parent))
 from common import ROOT, load_config, runs_for  # noqa: E402
@@ -85,21 +86,22 @@ def style(ax, title):
 
 def panel_line(ax, title, xs, ys, fmt):
     style(ax, title)
+    ax.set_xticks(xs)
+    ax.set_xlim(min(xs) - 0.06, max(xs) + 0.06)
     pts = [(x, y) for x, y in zip(xs, ys) if y is not None]
     if not pts:
         ax.text(0.5, 0.5, "not measured yet", transform=ax.transAxes, ha="center", va="center", color=INK2, fontsize=9)
-        ax.set_xticks(xs)
         ax.set_yticks([])
         return
     px, py = zip(*pts)
-    ax.plot(px, py, color=BLUE, linewidth=2, marker="o", markersize=6, markeredgecolor=SURFACE, markeredgewidth=1.5)
+    ax.plot(px, py, color=BLUE, linewidth=2, marker="o", markersize=7, markeredgecolor=SURFACE, markeredgewidth=2, clip_on=False, zorder=3)
+    # Values start at zero and never go below it. Leave headroom for the labels.
+    ax.set_ylim(0, max(py) * 1.25 or 1)
     for x, y in pts:
-        ax.annotate(fmt(y), (x, y), textcoords="offset points", xytext=(0, 8), ha="center", fontsize=8, color=INK)
-    lo, hi = min(py), max(py)
-    pad = (hi - lo) * 0.35 or max(abs(hi) * 0.1, 0.01)
-    ax.set_ylim(lo - pad, hi + pad)
-    ax.set_xticks(xs)
-    ax.set_xlim(min(xs) - 0.05, max(xs) + 0.05)
+        ax.annotate(fmt(y), (x, y), textcoords="offset points", xytext=(0, 9), ha="center", fontsize=8, color=INK,
+                    bbox=dict(boxstyle="round,pad=0.15", fc=SURFACE, ec="none"), zorder=4)
+    # Tick labels use the same unit as the point labels.
+    ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: fmt(v)))
     ax.set_xlabel("alpha (1.0 = final instruct model)", fontsize=8, color=INK2)
 
 
@@ -176,7 +178,9 @@ def success_lines(rows: list[dict]) -> list[str]:
         pref = r["win_rate"]
         parts = [f"preferred over final in {pct(pref)} of comparisons" if pref is not None else "human preference not measured"]
         parts += [f"{k} drop {v:+.1f} pts" for k, v in drops.items()]
-        if pref is None or missing:
+        if any(v > 5 for v in drops.values()) or (pref is not None and pref < 0.60):
+            verdict = "does not meet the success bar"
+        elif pref is None or missing:
             verdict = "cannot be judged yet"
         else:
             verdict = "MEETS the success bar" if pref >= 0.60 and all(v <= 5 for v in drops.values()) else "does not meet the success bar"
@@ -202,6 +206,11 @@ def main() -> None:
             win = pct(r["win_rate"]) + (f" (p={r['win_p']:.3f})" if r["win_p"] is not None else "")
             md.append(f"| `{r['model']}` | {r['stage']} | {'-' if r['alpha'] is None else r['alpha']} | {num(r['human_rank'])} | {win if r['win_rate'] is not None else '-'} | {pct(r['accuracy'], 1)} | {pct(r['instr'], 1)} | {pct(r['gsm8k'])}{ci} | {num(r['distinct2'], 3)} | {num(r['stock'], 1)} |")
         md += ["", "Notes:", ""]
+        lin = load(family, "shape_check.json").get("lineage")
+        if lin and not lin["same_lineage"]:
+            md.append(f"- **WARNING: the blends for this family are not meaningful.** The instruct weights are not a fine-tune of the base weights (median cosine similarity {lin['median_cosine']:.2f}; a real fine-tune is close to 1.0), so blended models output broken text. Read the blend rows as a pipeline test only.")
+        elif lin:
+            md.append(f"- Lineage check passed: median cosine similarity between base and instruct weights is {lin['median_cosine']:.3f}.")
         md.append(f"- Human ratings: {human['n_raters']} raters, {human['n_complete_rankings']} complete rankings. p-values are Holm-corrected sign tests." if human else "- Human ratings: not collected yet. The human columns are blank.")
         md.append(f"- Judge check: a human agreed with the LLM judge on {100 * agreement['agreement_rate']:.0f}% of {agreement['n_items']} hand-checked checklist items (Cohen's kappa {agreement['cohens_kappa']:.2f})." if agreement else "- Judge check: the 10% human hand-check has not been done yet, so policy accuracy is unverified.")
         gaps = [f"`{r['model']}` ({r['judge_missing']})" for r in rows if r["judge_missing"]]

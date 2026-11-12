@@ -19,11 +19,11 @@ Core is the Gemma 3 1B full pipeline. Stretch is the OLMo cloud script with a qu
 |---|---|---|---|
 | W0 | Pre-flight | done | (this commit) |
 | W1 | Merge and generation on Gemma | done (blends are gibberish: Gemma pair has no shared lineage, see log) | this commit |
-| W2 | Automatic evaluation scripts | auto metrics done; judge batch and GSM8K running | |
+| W2 | Automatic evaluation scripts | done | this commit |
 | W3 | Human rating tooling | done (tested with DUMMY raters only; real raters needed) | this commit |
-| W4 | Full Gemma run and results | not started | |
+| W4 | Full Gemma run and results | done | this commit |
 | W5 | Cloud script for OLMo (stretch) | done (written and import-checked, not executed) | d42157a |
-| W6 | Llama download (stretch) | running in background since 00:32 | |
+| W6 | Llama download (stretch) | running in background since 00:32, about 5.6 of 32 GB at 01:29, expected to finish around 06:00 | |
 
 ## Status updates
 
@@ -69,3 +69,42 @@ Core is the Gemma 3 1B full pipeline. Stretch is the OLMo cloud script with a qu
 - 01:09 Judge estimate from real token counts (2,230 input tokens per call): claude-opus-5-5 $5.38, over the $5 cap by $0.38, so the script fell back to claude-sonnet-5-5 at $2.69 (batch price). Batch msgbatch_018CBVx4HdUc7Nv7NaAcre67 submitted with 600 requests. Decision: the judge-model pin now covers only the real study families (olmo, llama), so this pipeline-test choice does not force Sonnet onto OLMo. Vj picks the OLMo judge model.
 - 01:12 GSM8K smoke test passed (10 problems). Full run started for all 5 Gemma runs.
 - 01:15 W3 gate passed: rating page built (40 emails, 4 replies each, 2 forms of 20). Tested in a headless browser: no console errors, ranking works, duplicate-rank warning shows, progress persists, CSV export has the right columns and 80 rows, and no model or family name appears outside reply texts. analyze.py ran end to end on 4 DUMMY raters (random rankings, labeled DUMMY, written to results/gemma/human_DUMMY.json, never used in the summary).
+- 01:22 W2 and W4 gates passed. GSM8K ran for all 5 Gemma runs. Judge batch finished: 600 of 600 replies have verdicts after one retry of 5 errors. Measured judge spend: $0.67.
+- 01:29 Summary and charts built (results/summary.md). Charts were looked at and fixed (zero baseline, matching units). Gemma merged checkpoints deleted.
+
+## Morning summary (written 01:30, core scope finished early)
+
+### What shipped
+
+- All 8 pipeline scripts, each run for real on Gemma 3 1B: merge.py, generate.py, auto_metrics.py, judge.py, gsm8k.py, make_rating.py, analyze.py, summarize.py.
+- Gemma results in results/summary.md with two charts. Table also in Project_Log.md.
+- The blind rating page (outputs/gemma/rating/index.html) with a separate answer key, tested in a headless browser.
+- scripts/modal_run.py: one command to run OLMo on a rented GPU, with a cost quote. Not executed.
+- Llama access was granted overnight and the download is running.
+
+### The one thing to read first
+
+Gemma 3 1B cannot answer the research question. Its instruct model is not a fine-tune of its base model in weight space (median cosine similarity 0.01), so every blend is gibberish. This is a fact about that model pair, not a bug and not a result about blending. The merge code is verified against the formula. merge.py now checks lineage for every pair and the cloud script stops if OLMo fails that check.
+
+### What was deferred, and why
+
+- Real human ratings and the 10% judge hand-check: need people.
+- OLMo run: needs Vj's approval, a Modal account and a judge-budget decision.
+- Llama generation: waits for the download and for the best two OLMo alphas.
+- Codex review gate: the Codex CLI needs `codex update`. An independent review agent stood in and found 12 defects, all fixed.
+
+### What Vj needs to do next
+
+1. Skim data/emails.jsonl checklists (written by Claude, not yet reviewed by a human).
+2. Fill in outputs/gemma/human_check.csv (60 replies, last column 1 or 0), then run `uv run python scripts/judge.py --family gemma agreement`.
+3. Decide whether to swap Gemma for a small pair with real lineage. Optional, since the pipeline is already proven.
+4. For OLMo: run `uv run --with modal modal setup`, approve the run (about $8 to $11, likely inside Modal's $30 free credit), choose the judge model (Opus or Sonnet) and raise judge.max_cost_usd.
+5. Recruit at least 3 raters for the OLMo rating page.
+6. Run `codex update` to restore the Codex review gate.
+
+### Ops lessons
+
+- Hugging Face's xet backend stalled on this network. HF_HUB_DISABLE_XET=1 fixed it.
+- The connection ran at 1 to 2 MB/s all night. Large downloads belong in the cloud.
+- An independent review before the first run paid off: two of its findings would have broken the OLMo merges.
+- Background jobs under nohup buffer their output. Check result files, not logs.

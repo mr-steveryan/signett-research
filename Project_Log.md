@@ -95,3 +95,23 @@ Parameter counts match within each base and instruct pair.
 - Expected cost: about $8 to $11. Hard ceiling from the 6 hour timeout: about $16. If Vj's Modal account is new, the $30 monthly credit should cover it, so the out-of-pocket cost may be $0.
 - The judge for OLMo is separate: 840 replies. The cap in configs/shared.yaml is cumulative at $5 and will need raising with Vj's approval.
 - Needs explicit approval from Vj before it is run.
+
+## 2026-11-12: Gemma 3 1B pipeline test complete
+
+Every pipeline step ran end to end on the Mac (M4 Pro, MPS). These numbers validate the pipeline. They are not evidence about the research questions, because the Gemma blends are not meaningful (see the finding above).
+
+| Model | Policy accuracy | Instruction-following | GSM8K (100) | PROXY distinct-2 | PROXY stock phrases per 100 |
+|---|---|---|---|---|---|
+| gemma-base (plain prompt) | 6.0% | 73.3% | 4% | 0.519 | 70.8 |
+| gemma-a1.0 (instruct) | 19.0% | 96.7% | 40% | 0.359 | 99.2 |
+| gemma-a0.8 | 3.2% | 0.0% | 3% | 0.167 | 0.0 |
+| gemma-a0.6 | 2.2% | 0.0% | 1% | 0.657 | 0.0 |
+| gemma-a0.4 | 1.1% | 0.0% | 2% | 0.211 | 0.0 |
+
+- Generation: 600 replies, about 65 tokens per second, about 9 minutes per model.
+- Judge: claude-sonnet-5-5 through the Batches API, strict rubric in prompts/judge_rubric.md. The estimate for claude-opus-5-5 was $5.38, over the $5 cap, so the script used Sonnet (estimate $2.69). Measured cost for all 600 replies: $0.67. The estimate was about 4 times too high because it assumed 450 output tokens per call (measured: 93) and ignored prompt caching. The assumption is now 150. At the measured rate Opus would have cost roughly $1.30, so Opus is affordable for OLMo if Vj prefers it. Five verdicts failed on the first pass (incomplete item lists, one token limit) and succeeded on retry.
+- Judge quirk to watch: gibberish replies still score 1 to 3%, because checklist items of the form "Does not promise..." are sometimes marked as met for a reply that says nothing. The human hand-check will show whether this matters.
+- Gemma's instruct model is weak on policy (19% accuracy, and the judge flagged a policy contradiction in 71% of its replies). That is expected for a 1B model and is why Gemma is only a pipeline test.
+- GSM8K: headline score is "flexible" (last number in the output). Strict format matching gave 9% for the instruct model, because it answers in prose.
+- Human steps not done: no real ratings, and the 10% judge hand-check sheet (outputs/gemma/human_check.csv, 60 replies, 206 checklist items) is waiting for Vj. analyze.py was exercised with 4 DUMMY raters only.
+- Merged Gemma checkpoints (5.7 GB) were deleted after evaluation. `merge.py --family gemma` rebuilds them in under a minute.

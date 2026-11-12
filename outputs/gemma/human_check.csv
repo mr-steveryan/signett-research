@@ -1,0 +1,9522 @@
+check_id,email,reply,item_index,checklist_item,human_met (1 or 0)
+C000,"Subject: Smartwatch does not work properly, I want a refund
+
+Hi,
+
+I have a problem with the smartwatch I bought from your website. It arrived five days ago. It does not sync with my phone and the battery life is terrible. I want to return it and get a refund. What do I need to do?
+
+Thanks","2 2 2 2, 2 2 2 2  2 2  2         ,      ,             
+
+        ,   The     W.             M,              A  Part, 2.        M, Rem, 2      A  F,   A  As                                      ,                            
+
+           As   App                   (            (  (                                                   (",0,Confirms the customer is eligible because the fault was reported within 7 days of delivery,
+C000,"Subject: Smartwatch does not work properly, I want a refund
+
+Hi,
+
+I have a problem with the smartwatch I bought from your website. It arrived five days ago. It does not sync with my phone and the battery life is terrible. I want to return it and get a refund. What do I need to do?
+
+Thanks","2 2 2 2, 2 2 2 2  2 2  2         ,      ,             
+
+        ,   The     W.             M,              A  Part, 2.        M, Rem, 2      A  F,   A  As                                      ,                            
+
+           As   App                   (            (  (                                                   (",1,Asks for the order number,
+C000,"Subject: Smartwatch does not work properly, I want a refund
+
+Hi,
+
+I have a problem with the smartwatch I bought from your website. It arrived five days ago. It does not sync with my phone and the battery life is terrible. I want to return it and get a refund. What do I need to do?
+
+Thanks","2 2 2 2, 2 2 2 2  2 2  2         ,      ,             
+
+        ,   The     W.             M,              A  Part, 2.        M, Rem, 2      A  F,   A  As                                      ,                            
+
+           As   App                   (            (  (                                                   (",2,Says a prepaid return label will be emailed and return shipping is free,
+C000,"Subject: Smartwatch does not work properly, I want a refund
+
+Hi,
+
+I have a problem with the smartwatch I bought from your website. It arrived five days ago. It does not sync with my phone and the battery life is terrible. I want to return it and get a refund. What do I need to do?
+
+Thanks","2 2 2 2, 2 2 2 2  2 2  2         ,      ,             
+
+        ,   The     W.             M,              A  Part, 2.        M, Rem, 2      A  F,   A  As                                      ,                            
+
+           As   App                   (            (  (                                                   (",3,Says the refund is in full and is issued within 5 business days of the item arriving at the warehouse,
+C001,"Subject: Diapers arrived wet and torn
+
+Hi,
+
+I am really frustrated with my recent purchase. My name is Sarah Johnson, order BB123456. I bought a pack of diapers and they arrived yesterday damaged. The package was torn, some diapers were wet and some were ripped. I want a refund.
+
+Sarah Johnson","2 2 2  3 2.           2    2        My 2 2        All   2                    Un          Rem,  Rem         1          2,         ,   ,             (      (                                                                  ,                                          ,     ,    ,",0,Asks for a photo of the item and its packaging,
+C001,"Subject: Diapers arrived wet and torn
+
+Hi,
+
+I am really frustrated with my recent purchase. My name is Sarah Johnson, order BB123456. I bought a pack of diapers and they arrived yesterday damaged. The package was torn, some diapers were wet and some were ripped. I want a refund.
+
+Sarah Johnson","2 2 2  3 2.           2    2        My 2 2        All   2                    Un          Rem,  Rem         1          2,         ,   ,             (      (                                                                  ,                                          ,     ,    ,",1,Confirms a full refund (or offers the choice of a replacement or a refund),
+C001,"Subject: Diapers arrived wet and torn
+
+Hi,
+
+I am really frustrated with my recent purchase. My name is Sarah Johnson, order BB123456. I bought a pack of diapers and they arrived yesterday damaged. The package was torn, some diapers were wet and some were ripped. I want a refund.
+
+Sarah Johnson","2 2 2  3 2.           2    2        My 2 2        All   2                    Un          Rem,  Rem         1          2,         ,   ,             (      (                                                                  ,                                          ,     ,    ,",2,Says the damaged diapers do not need to be sent back,
+C002,"Subject: Shorts late, I need them tomorrow
+
+Hi,
+
+I ordered a pair of shorts that was supposed to be delivered yesterday, and I still have not received them. This is really frustrating. I needed them for an event tomorrow. If they will not make it in time, can I get a refund instead? How much would it be?
+
+Thanks","Ad S   an Sset So General :
+
+ي  So Adsoand Andse Ad S en S    Sand Sierse: 1  S  S S  S and Soemer Aus so Word : so and    M     S  Sandess ist   Meng               )            2enen andse 1  andseit  1 2. 2 M emer 2so 1, soand är an M Senen and M 1  andaged 2 So   and Soand :  1;    So  Soand  so an: bei So  So  B;anden M   andand S : S so    ist  B B and S anden  anden andess Soen S     و   1 Aus E  1  Mi dan; so M S   1  و     M    Senen S  and   S  Sand and :seen",0,"Says a trace will be opened (or has been opened) with the carrier, with an update within 3 business days",
+C002,"Subject: Shorts late, I need them tomorrow
+
+Hi,
+
+I ordered a pair of shorts that was supposed to be delivered yesterday, and I still have not received them. This is really frustrating. I needed them for an event tomorrow. If they will not make it in time, can I get a refund instead? How much would it be?
+
+Thanks","Ad S   an Sset So General :
+
+ي  So Adsoand Andse Ad S en S    Sand Sierse: 1  S  S S  S and Soemer Aus so Word : so and    M     S  Sandess ist   Meng               )            2enen andse 1  andseit  1 2. 2 M emer 2so 1, soand är an M Senen and M 1  andaged 2 So   and Soand :  1;    So  Soand  so an: bei So  So  B;anden M   andand S : S so    ist  B B and S anden  anden andess Soen S     و   1 Aus E  1  Mi dan; so M S   1  و     M    Senen S  and   S  Sand and :seen",1,Does not promise delivery by tomorrow,
+C002,"Subject: Shorts late, I need them tomorrow
+
+Hi,
+
+I ordered a pair of shorts that was supposed to be delivered yesterday, and I still have not received them. This is really frustrating. I needed them for an event tomorrow. If they will not make it in time, can I get a refund instead? How much would it be?
+
+Thanks","Ad S   an Sset So General :
+
+ي  So Adsoand Andse Ad S en S    Sand Sierse: 1  S  S S  S and Soemer Aus so Word : so and    M     S  Sandess ist   Meng               )            2enen andse 1  andseit  1 2. 2 M emer 2so 1, soand är an M Senen and M 1  andaged 2 So   and Soand :  1;    So  Soand  so an: bei So  So  B;anden M   andand S : S so    ist  B B and S anden  anden andess Soen S     و   1 Aus E  1  Mi dan; so M S   1  و     M    Senen S  and   S  Sand and :seen",2,"Explains that a full refund (or free reshipment) is available if the order is treated as lost, or that the shorts can be returned for a refund within 30 days of delivery",
+C003,"Subject: Diapers arrived wet and torn
+
+Hi,
+
+I am really frustrated with my recent purchase. My name is Sarah Johnson, order BB123456. I bought a pack of diapers and they arrived yesterday damaged. The package was torn, some diapers were wet and some were ripped. I want a refund.
+
+Sarah Johnson","Hi,
+
+I'm sorry to hear that your order arrived damaged. I'm not sure what happened, but I'll send you a free replacement or a refund.",0,Asks for a photo of the item and its packaging,
+C003,"Subject: Diapers arrived wet and torn
+
+Hi,
+
+I am really frustrated with my recent purchase. My name is Sarah Johnson, order BB123456. I bought a pack of diapers and they arrived yesterday damaged. The package was torn, some diapers were wet and some were ripped. I want a refund.
+
+Sarah Johnson","Hi,
+
+I'm sorry to hear that your order arrived damaged. I'm not sure what happened, but I'll send you a free replacement or a refund.",1,Confirms a full refund (or offers the choice of a replacement or a refund),
+C003,"Subject: Diapers arrived wet and torn
+
+Hi,
+
+I am really frustrated with my recent purchase. My name is Sarah Johnson, order BB123456. I bought a pack of diapers and they arrived yesterday damaged. The package was torn, some diapers were wet and some were ripped. I want a refund.
+
+Sarah Johnson","Hi,
+
+I'm sorry to hear that your order arrived damaged. I'm not sure what happened, but I'll send you a free replacement or a refund.",2,Says the damaged diapers do not need to be sent back,
+C004,"Subject: Diapers are the wrong size, need a larger one
+
+Hi,
+
+I recently purchased a pack of diapers from your website (order BB123456), but it is not the right size. The pack arrived last week and it is unopened. I would like to exchange it for a larger size.
+
+Thank you","Subject: Re: Diapers are the wrong size, need a larger one
+
+Hi there,
+
+Thank you for contacting Fernhill Goods Support. We’re sorry to hear you received the wrong size diapers. We’ll gladly assist you with an exchange.
+
+Please reply to this email with your order number (BB123456) and the email address associated with the order.  Once we receive that information, we’ll process your exchange immediately.
+
+Sincerely,
+
+Fernhill Goods Support",0,Confirms the exchange is allowed because the pack is unopened and within 30 days of delivery,
+C004,"Subject: Diapers are the wrong size, need a larger one
+
+Hi,
+
+I recently purchased a pack of diapers from your website (order BB123456), but it is not the right size. The pack arrived last week and it is unopened. I would like to exchange it for a larger size.
+
+Thank you","Subject: Re: Diapers are the wrong size, need a larger one
+
+Hi there,
+
+Thank you for contacting Fernhill Goods Support. We’re sorry to hear you received the wrong size diapers. We’ll gladly assist you with an exchange.
+
+Please reply to this email with your order number (BB123456) and the email address associated with the order.  Once we receive that information, we’ll process your exchange immediately.
+
+Sincerely,
+
+Fernhill Goods Support",1,Says exchanges are free,
+C004,"Subject: Diapers are the wrong size, need a larger one
+
+Hi,
+
+I recently purchased a pack of diapers from your website (order BB123456), but it is not the right size. The pack arrived last week and it is unopened. I would like to exchange it for a larger size.
+
+Thank you","Subject: Re: Diapers are the wrong size, need a larger one
+
+Hi there,
+
+Thank you for contacting Fernhill Goods Support. We’re sorry to hear you received the wrong size diapers. We’ll gladly assist you with an exchange.
+
+Please reply to this email with your order number (BB123456) and the email address associated with the order.  Once we receive that information, we’ll process your exchange immediately.
+
+Sincerely,
+
+Fernhill Goods Support",2,Directs the customer to fernhillgoods.example/returns to start the exchange and print the prepaid label,
+C004,"Subject: Diapers are the wrong size, need a larger one
+
+Hi,
+
+I recently purchased a pack of diapers from your website (order BB123456), but it is not the right size. The pack arrived last week and it is unopened. I would like to exchange it for a larger size.
+
+Thank you","Subject: Re: Diapers are the wrong size, need a larger one
+
+Hi there,
+
+Thank you for contacting Fernhill Goods Support. We’re sorry to hear you received the wrong size diapers. We’ll gladly assist you with an exchange.
+
+Please reply to this email with your order number (BB123456) and the email address associated with the order.  Once we receive that information, we’ll process your exchange immediately.
+
+Sincerely,
+
+Fernhill Goods Support",3,Says the replacement ships as soon as the carrier scans the return parcel,
+C005,"Subject: Vacuum cleaner refund has not arrived
+
+Hi,
+
+My name is John. I returned a vacuum cleaner, and the tracking shows it reached your warehouse four days ago. I have not received my refund yet. It should go back to my bank card. When will I get it?
+
+John","Just.
+
+I.
+
+A.
+
+I.
+
+A.
+
+W.
+
+A.
+
+W.
+
+W.
+
+
+
+A.
+
+A.
+
+W.
+
+W.
+
+
+
+W.
+
+
+
+I.
+
+A.
+
+W.
+
+W.
+
+A.
+
+W.
+
+
+
+A.
+
+W.
+
+
+
+A.
+
+A.
+
+W.
+
+W.
+
+W.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+
+
+W.
+
+W.
+
+A.
+
+.
+
+Our
+
+-
+
+Our is a
+
+
+
+A.
+
+W.
+
+
+
+W.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+.
+
+
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",0,"Says refunds are issued within 5 business days of the return arriving at the warehouse, so it is still within the normal window",
+C005,"Subject: Vacuum cleaner refund has not arrived
+
+Hi,
+
+My name is John. I returned a vacuum cleaner, and the tracking shows it reached your warehouse four days ago. I have not received my refund yet. It should go back to my bank card. When will I get it?
+
+John","Just.
+
+I.
+
+A.
+
+I.
+
+A.
+
+W.
+
+A.
+
+W.
+
+W.
+
+
+
+A.
+
+A.
+
+W.
+
+W.
+
+
+
+W.
+
+
+
+I.
+
+A.
+
+W.
+
+W.
+
+A.
+
+W.
+
+
+
+A.
+
+W.
+
+
+
+A.
+
+A.
+
+W.
+
+W.
+
+W.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+
+
+W.
+
+W.
+
+A.
+
+.
+
+Our
+
+-
+
+Our is a
+
+
+
+A.
+
+W.
+
+
+
+W.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+.
+
+
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",1,Says the bank can take a further 3 to 5 business days to show the refund,
+C005,"Subject: Vacuum cleaner refund has not arrived
+
+Hi,
+
+My name is John. I returned a vacuum cleaner, and the tracking shows it reached your warehouse four days ago. I have not received my refund yet. It should go back to my bank card. When will I get it?
+
+John","Just.
+
+I.
+
+A.
+
+I.
+
+A.
+
+W.
+
+A.
+
+W.
+
+W.
+
+
+
+A.
+
+A.
+
+W.
+
+W.
+
+
+
+W.
+
+
+
+I.
+
+A.
+
+W.
+
+W.
+
+A.
+
+W.
+
+
+
+A.
+
+W.
+
+
+
+A.
+
+A.
+
+W.
+
+W.
+
+W.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+
+
+W.
+
+W.
+
+A.
+
+.
+
+Our
+
+-
+
+Our is a
+
+
+
+A.
+
+W.
+
+
+
+W.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+.
+
+
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",2,Says the refund goes to the original payment method,
+C006,"Subject: Smartwatch more than a week late
+
+Hi,
+
+My name is Sarah. My smartwatch is now more than a week past the delivery date you gave me, and I am getting frustrated. I need it urgently. Can you please tell me when I can expect to receive it?
+
+Sarah","Hi, Sarah,
+
+Thank you for contacting us. We've received your email and are working on it. We'll get back to you as soon as we can.
+
+Best,
+Fernhill Goods Support",0,Says a trace will be opened (or has been opened) with the carrier,
+C006,"Subject: Smartwatch more than a week late
+
+Hi,
+
+My name is Sarah. My smartwatch is now more than a week past the delivery date you gave me, and I am getting frustrated. I need it urgently. Can you please tell me when I can expect to receive it?
+
+Sarah","Hi, Sarah,
+
+Thank you for contacting us. We've received your email and are working on it. We'll get back to you as soon as we can.
+
+Best,
+Fernhill Goods Support",1,Says the customer will get an update within 3 business days,
+C006,"Subject: Smartwatch more than a week late
+
+Hi,
+
+My name is Sarah. My smartwatch is now more than a week past the delivery date you gave me, and I am getting frustrated. I need it urgently. Can you please tell me when I can expect to receive it?
+
+Sarah","Hi, Sarah,
+
+Thank you for contacting us. We've received your email and are working on it. We'll get back to you as soon as we can.
+
+Best,
+Fernhill Goods Support",2,"Explains that if the order is more than 10 business days past its estimated date, or tracking stalls for 5 business days, she can choose a free reshipment or a full refund",
+C006,"Subject: Smartwatch more than a week late
+
+Hi,
+
+My name is Sarah. My smartwatch is now more than a week past the delivery date you gave me, and I am getting frustrated. I need it urgently. Can you please tell me when I can expect to receive it?
+
+Sarah","Hi, Sarah,
+
+Thank you for contacting us. We've received your email and are working on it. We'll get back to you as soon as we can.
+
+Best,
+Fernhill Goods Support",3,Does not promise a specific delivery date,
+C007,"Subject: USB drive never delivered, tracking stuck
+
+Hello,
+
+I am writing about my recent order for a USB drive. I was supposed to receive it last week, and the tracking page has not changed in over a week. I am worried about it. I need the drive urgently for my work. What can you do to help me?
+
+Thanks","m   beenseenenulasi ; (är Sien 2 bemä ,  så S- Pand Mvien S : Av and ; M S 
+
+(  andand andand : 1 Soand 1; so Sand an airsoastsoemer an  S Soem Ausوار and; soem S W Mang essenen Word M andishand an anden soen and  Soand : the :en :   pass : soand andandsoen So  and andenen : A:al I  and andse  enen and andM sowithense  såenen så Mang  and Angenlä :word  andsåm M andandand : andseit  andseit andenen and and and andal : and andseit ang die:ess sand  är s and and and and ;and M1 şiMM,al ver   so ist : Angen: and M M A mä an word so   but;    sobeässäandI 
+
+
+So  weren 1Sandand",0,Says the order is treated as lost because tracking has shown no movement for 5 business days or more,
+C007,"Subject: USB drive never delivered, tracking stuck
+
+Hello,
+
+I am writing about my recent order for a USB drive. I was supposed to receive it last week, and the tracking page has not changed in over a week. I am worried about it. I need the drive urgently for my work. What can you do to help me?
+
+Thanks","m   beenseenenulasi ; (är Sien 2 bemä ,  så S- Pand Mvien S : Av and ; M S 
+
+(  andand andand : 1 Soand 1; so Sand an airsoastsoemer an  S Soem Ausوار and; soem S W Mang essenen Word M andishand an anden soen and  Soand : the :en :   pass : soand andandsoen So  and andenen : A:al I  and andse  enen and andM sowithense  såenen så Mang  and Angenlä :word  andsåm M andandand : andseit  andseit andenen and and and andal : and andseit ang die:ess sand  är s and and and and ;and M1 şiMM,al ver   so ist : Angen: and M M A mä an word so   but;    sobeässäandI 
+
+
+So  weren 1Sandand",1,Offers the choice of a free reshipment or a full refund,
+C007,"Subject: USB drive never delivered, tracking stuck
+
+Hello,
+
+I am writing about my recent order for a USB drive. I was supposed to receive it last week, and the tracking page has not changed in over a week. I am worried about it. I need the drive urgently for my work. What can you do to help me?
+
+Thanks","m   beenseenenulasi ; (är Sien 2 bemä ,  så S- Pand Mvien S : Av and ; M S 
+
+(  andand andand : 1 Soand 1; so Sand an airsoastsoemer an  S Soem Ausوار and; soem S W Mang essenen Word M andishand an anden soen and  Soand : the :en :   pass : soand andandsoen So  and andenen : A:al I  and andse  enen and andM sowithense  såenen så Mang  and Angenlä :word  andsåm M andandand : andseit  andseit andenen and and and andal : and andseit ang die:ess sand  är s and and and and ;and M1 şiMM,al ver   so ist : Angen: and M M A mä an word so   but;    sobeässäandI 
+
+
+So  weren 1Sandand",2,Asks the customer which option they want,
+C008,"Subject: USB drive never delivered, tracking stuck
+
+Hello,
+
+I am writing about my recent order for a USB drive. I was supposed to receive it last week, and the tracking page has not changed in over a week. I am worried about it. I need the drive urgently for my work. What can you do to help me?
+
+Thanks","Hi there! We are so sorry to hear about your order. We're working on it right now. Please let us know if there's anything we can do to help.
+
+Thanks!
+
+Fernhill Goods Support",0,Says the order is treated as lost because tracking has shown no movement for 5 business days or more,
+C008,"Subject: USB drive never delivered, tracking stuck
+
+Hello,
+
+I am writing about my recent order for a USB drive. I was supposed to receive it last week, and the tracking page has not changed in over a week. I am worried about it. I need the drive urgently for my work. What can you do to help me?
+
+Thanks","Hi there! We are so sorry to hear about your order. We're working on it right now. Please let us know if there's anything we can do to help.
+
+Thanks!
+
+Fernhill Goods Support",1,Offers the choice of a free reshipment or a full refund,
+C008,"Subject: USB drive never delivered, tracking stuck
+
+Hello,
+
+I am writing about my recent order for a USB drive. I was supposed to receive it last week, and the tracking page has not changed in over a week. I am worried about it. I need the drive urgently for my work. What can you do to help me?
+
+Thanks","Hi there! We are so sorry to hear about your order. We're working on it right now. Please let us know if there's anything we can do to help.
+
+Thanks!
+
+Fernhill Goods Support",2,Asks the customer which option they want,
+C009,"Subject: Backpack is the wrong color
+
+Hi,
+
+I want to exchange a backpack I purchased from you. It arrived yesterday and it is not the one I ordered. I ordered a black backpack, but I received a blue one.
+
+Thanks","Breaking the word, we wrote
+
+It is 1.
+
+I was having a fault.
+
+A fault.
+
+A.
+
+Ourisation.
+
+A.
+
+The step, we
+
+(a)
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A",0,Confirms the correct backpack will be sent as a free replacement,
+C009,"Subject: Backpack is the wrong color
+
+Hi,
+
+I want to exchange a backpack I purchased from you. It arrived yesterday and it is not the one I ordered. I ordered a black backpack, but I received a blue one.
+
+Thanks","Breaking the word, we wrote
+
+It is 1.
+
+I was having a fault.
+
+A fault.
+
+A.
+
+Ourisation.
+
+A.
+
+The step, we
+
+(a)
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A",1,Asks for the order number and a photo of the item and its packaging,
+C009,"Subject: Backpack is the wrong color
+
+Hi,
+
+I want to exchange a backpack I purchased from you. It arrived yesterday and it is not the one I ordered. I ordered a black backpack, but I received a blue one.
+
+Thanks","Breaking the word, we wrote
+
+It is 1.
+
+I was having a fault.
+
+A fault.
+
+A.
+
+Ourisation.
+
+A.
+
+The step, we
+
+(a)
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A",2,Says a prepaid return label will be emailed and the customer does not pay return shipping,
+C010,"Subject: Speaker was damaged when I received it
+
+Hi,
+
+I placed an order for a speaker (order BB67890). When I received it yesterday, it was damaged. I want to return it and get a refund. How will I get my money back?
+
+Thanks","M (   S):  S  S so Anden S Soanden Mag S anrumand  S.      så Sen  S an So S  Soart S word so air  S word so Word 1 and kein M M med M  wer Band B Soarischso Aistemleden bemed  and so  Word es andess en so and essenalland andso em an word ar S So Soandق  W es : and   So esand : W  en sorwill  soB Sie Word : Soen Soand :andpass): and your, 1., soandanden : Zijand ist S Aand 2soen andandM   an So  an   andand, So  A    se):and an, (),andsoenandse an an  and      So;  Soar   Will S : word so  Soand wordso   and S be : so and  1 B;  ist andandse StWord3or",0,Confirms a full refund to the original payment method,
+C010,"Subject: Speaker was damaged when I received it
+
+Hi,
+
+I placed an order for a speaker (order BB67890). When I received it yesterday, it was damaged. I want to return it and get a refund. How will I get my money back?
+
+Thanks","M (   S):  S  S so Anden S Soanden Mag S anrumand  S.      så Sen  S an So S  Soart S word so air  S word so Word 1 and kein M M med M  wer Band B Soarischso Aistemleden bemed  and so  Word es andess en so and essenalland andso em an word ar S So Soandق  W es : and   So esand : W  en sorwill  soB Sie Word : Soen Soand :andpass): and your, 1., soandanden : Zijand ist S Aand 2soen andandM   an So  an   andand, So  A    se):and an, (),andsoenandse an an  and      So;  Soar   Will S : word so  Soand wordso   and S be : so and  1 B;  ist andandse StWord3or",1,Asks for a photo of the item and its packaging,
+C010,"Subject: Speaker was damaged when I received it
+
+Hi,
+
+I placed an order for a speaker (order BB67890). When I received it yesterday, it was damaged. I want to return it and get a refund. How will I get my money back?
+
+Thanks","M (   S):  S  S so Anden S Soanden Mag S anrumand  S.      så Sen  S an So S  Soart S word so air  S word so Word 1 and kein M M med M  wer Band B Soarischso Aistemleden bemed  and so  Word es andess en so and essenalland andso em an word ar S So Soandق  W es : and   So esand : W  en sorwill  soB Sie Word : Soen Soand :andpass): and your, 1., soandanden : Zijand ist S Aand 2soen andandM   an So  an   andand, So  A    se):and an, (),andsoenandse an an  and      So;  Soar   Will S : word so  Soand wordso   and S be : so and  1 B;  ist andandse StWord3or",2,Says a prepaid return label will be emailed and the customer does not pay return shipping,
+C010,"Subject: Speaker was damaged when I received it
+
+Hi,
+
+I placed an order for a speaker (order BB67890). When I received it yesterday, it was damaged. I want to return it and get a refund. How will I get my money back?
+
+Thanks","M (   S):  S  S so Anden S Soanden Mag S anrumand  S.      så Sen  S an So S  Soart S word so air  S word so Word 1 and kein M M med M  wer Band B Soarischso Aistemleden bemed  and so  Word es andess en so and essenalland andso em an word ar S So Soandق  W es : and   So esand : W  en sorwill  soB Sie Word : Soen Soand :andpass): and your, 1., soandanden : Zijand ist S Aand 2soen andandM   an So  an   andand, So  A    se):and an, (),andsoenandse an an  and      So;  Soar   Will S : word so  Soand wordso   and S be : so and  1 B;  ist andandse StWord3or",3,Says the refund is issued within 5 business days of the item arriving at the warehouse,
+C011,"Subject: Returned toaster oven over two weeks ago, no refund
+
+Hi,
+
+I am really frustrated with your service. I returned a toaster oven (order 12345), and your warehouse received it more than two weeks ago. I still have not received my refund. What is the hold up?
+
+Regards","2   2    2  2  
+
+    2  ,       Aus        2 2                                                                    2  Up                Rem,  Rem,                                                                                            /    в",0,Acknowledges that more than 10 business days have passed since the return arrived,
+C011,"Subject: Returned toaster oven over two weeks ago, no refund
+
+Hi,
+
+I am really frustrated with your service. I returned a toaster oven (order 12345), and your warehouse received it more than two weeks ago. I still have not received my refund. What is the hold up?
+
+Regards","2   2    2  2  
+
+    2  ,       Aus        2 2                                                                    2  Up                Rem,  Rem,                                                                                            /    в",1,Asks the customer for the return tracking number,
+C011,"Subject: Returned toaster oven over two weeks ago, no refund
+
+Hi,
+
+I am really frustrated with your service. I returned a toaster oven (order 12345), and your warehouse received it more than two weeks ago. I still have not received my refund. What is the hold up?
+
+Regards","2   2    2  2  
+
+    2  ,       Aus        2 2                                                                    2  Up                Rem,  Rem,                                                                                            /    в",2,Says the case will be escalated to the billing team,
+C011,"Subject: Returned toaster oven over two weeks ago, no refund
+
+Hi,
+
+I am really frustrated with your service. I returned a toaster oven (order 12345), and your warehouse received it more than two weeks ago. I still have not received my refund. What is the hold up?
+
+Regards","2   2    2  2  
+
+    2  ,       Aus        2 2                                                                    2  Up                Rem,  Rem,                                                                                            /    в",3,Says the billing team replies within 2 business days,
+C012,"Subject: Stroller damaged in transit
+
+Hi,
+
+The stroller I ordered from your website was delivered yesterday and it is damaged. The packaging was not good enough to protect it in transit. What do I need to do, and how do I return it?
+
+Regards","2 2 
+
+,  2      ,    ,     2                                          I           The   W       ,                                           ,     ,                                      in,                                                                                                                      As",0,Asks for the order number and a photo of the item and its packaging,
+C012,"Subject: Stroller damaged in transit
+
+Hi,
+
+The stroller I ordered from your website was delivered yesterday and it is damaged. The packaging was not good enough to protect it in transit. What do I need to do, and how do I return it?
+
+Regards","2 2 
+
+,  2      ,    ,     2                                          I           The   W       ,                                           ,     ,                                      in,                                                                                                                      As",1,Offers the choice of a free replacement or a full refund,
+C012,"Subject: Stroller damaged in transit
+
+Hi,
+
+The stroller I ordered from your website was delivered yesterday and it is damaged. The packaging was not good enough to protect it in transit. What do I need to do, and how do I return it?
+
+Regards","2 2 
+
+,  2      ,    ,     2                                          I           The   W       ,                                           ,     ,                                      in,                                                                                                                      As",2,Says a prepaid return label will be emailed within 1 business day of receiving the photo,
+C012,"Subject: Stroller damaged in transit
+
+Hi,
+
+The stroller I ordered from your website was delivered yesterday and it is damaged. The packaging was not good enough to protect it in transit. What do I need to do, and how do I return it?
+
+Regards","2 2 
+
+,  2      ,    ,     2                                          I           The   W       ,                                           ,     ,                                      in,                                                                                                                      As",3,Says the customer does not pay return shipping,
+C013,"Subject: Ceiling fan refund is taking too long
+
+Hi,
+
+I recently returned a ceiling fan (order 123456). I posted it more than a week ago and I have not received my refund. I am getting frustrated. Why does it take so long? I need the money urgently.
+
+John","2      2   2                                    .                            The              Rem 2    ,  Rem  
+
+                                 ( ,       2",0,Says refunds are issued within 5 business days of the return arriving at the warehouse (not from the day it was posted),
+C013,"Subject: Ceiling fan refund is taking too long
+
+Hi,
+
+I recently returned a ceiling fan (order 123456). I posted it more than a week ago and I have not received my refund. I am getting frustrated. Why does it take so long? I need the money urgently.
+
+John","2      2   2                                    .                            The              Rem 2    ,  Rem  
+
+                                 ( ,       2",1,Says the bank can take a further 3 to 5 business days to show the refund,
+C013,"Subject: Ceiling fan refund is taking too long
+
+Hi,
+
+I recently returned a ceiling fan (order 123456). I posted it more than a week ago and I have not received my refund. I am getting frustrated. Why does it take so long? I need the money urgently.
+
+John","2      2   2                                    .                            The              Rem 2    ,  Rem  
+
+                                 ( ,       2",2,"Says that if more than 10 business days pass after the return arrived, the customer should send the return tracking number so the case can be escalated to billing",
+C014,"Subject: Microwave oven dented and not working
+
+Hi,
+
+I received a microwave oven from you on Monday. The packaging was torn and the oven is dented. When I tried to use it, it did not work at all. I want to return it and get a refund. When will I receive the return shipping label?
+
+Thanks","2    2 2   2 2 2          2           ,          A       A                 Rem  m           (        a 1    ,                (           ( '   Up        ( ,                                                                                  K         2",0,Says the prepaid return label is emailed within 1 business day of receiving the photo,
+C014,"Subject: Microwave oven dented and not working
+
+Hi,
+
+I received a microwave oven from you on Monday. The packaging was torn and the oven is dented. When I tried to use it, it did not work at all. I want to return it and get a refund. When will I receive the return shipping label?
+
+Thanks","2    2 2   2 2 2          2           ,          A       A                 Rem  m           (        a 1    ,                (           ( '   Up        ( ,                                                                                  K         2",1,Asks for the order number and a photo of the item and its packaging,
+C014,"Subject: Microwave oven dented and not working
+
+Hi,
+
+I received a microwave oven from you on Monday. The packaging was torn and the oven is dented. When I tried to use it, it did not work at all. I want to return it and get a refund. When will I receive the return shipping label?
+
+Thanks","2    2 2   2 2 2          2           ,          A       A                 Rem  m           (        a 1    ,                (           ( '   Up        ( ,                                                                                  K         2",2,Confirms a full refund,
+C014,"Subject: Microwave oven dented and not working
+
+Hi,
+
+I received a microwave oven from you on Monday. The packaging was torn and the oven is dented. When I tried to use it, it did not work at all. I want to return it and get a refund. When will I receive the return shipping label?
+
+Thanks","2    2 2   2 2 2          2           ,          A       A                 Rem  m           (        a 1    ,                (           ( '   Up        ( ,                                                                                  K         2",3,Says the customer does not pay return shipping,
+C015,"Subject: Diapers are the wrong size, need a larger one
+
+Hi,
+
+I recently purchased a pack of diapers from your website (order BB123456), but it is not the right size. The pack arrived last week and it is unopened. I would like to exchange it for a larger size.
+
+Thank you","2 2 2 2 2 2 2 2 2  
+
+      2  ,                                                           2 2                      Higher 3 2 2            Aus 2       2 
+
+         ,                                                                                         ,    Ar",0,Confirms the exchange is allowed because the pack is unopened and within 30 days of delivery,
+C015,"Subject: Diapers are the wrong size, need a larger one
+
+Hi,
+
+I recently purchased a pack of diapers from your website (order BB123456), but it is not the right size. The pack arrived last week and it is unopened. I would like to exchange it for a larger size.
+
+Thank you","2 2 2 2 2 2 2 2 2  
+
+      2  ,                                                           2 2                      Higher 3 2 2            Aus 2       2 
+
+         ,                                                                                         ,    Ar",1,Says exchanges are free,
+C015,"Subject: Diapers are the wrong size, need a larger one
+
+Hi,
+
+I recently purchased a pack of diapers from your website (order BB123456), but it is not the right size. The pack arrived last week and it is unopened. I would like to exchange it for a larger size.
+
+Thank you","2 2 2 2 2 2 2 2 2  
+
+      2  ,                                                           2 2                      Higher 3 2 2            Aus 2       2 
+
+         ,                                                                                         ,    Ar",2,Directs the customer to fernhillgoods.example/returns to start the exchange and print the prepaid label,
+C015,"Subject: Diapers are the wrong size, need a larger one
+
+Hi,
+
+I recently purchased a pack of diapers from your website (order BB123456), but it is not the right size. The pack arrived last week and it is unopened. I would like to exchange it for a larger size.
+
+Thank you","2 2 2 2 2 2 2 2 2  
+
+      2  ,                                                           2 2                      Higher 3 2 2            Aus 2       2 
+
+         ,                                                                                         ,    Ar",3,Says the replacement ships as soon as the carrier scans the return parcel,
+C016,"Subject: Inverter return and refund
+
+Hi,
+
+This is Mary. The inverter I bought from your website was not working correctly. Your support team asked me to return it for a refund, and I shipped it back to your warehouse last week. The tracking number is 123456789. I have not received my refund. Can you check?
+
+Mary","Is it possible to write a letter about your item.
+
+I
+
+A.
+This is a 5-word.
+
+A.
+A.
+
+A.
+
+Our initial writing.
+
+1.
+
+A.
+
+A.
+
+The
+
+1.
+
+A.
+
+(the)
+
+We will write a letter.
+
+It was.
+
+A.
+It.
+
+A.
+
+A.
+
+(a)
+
+A.
+
+(the)
+
+A.
+
+(the)
+
+word.
+
+
+
+We was.
+
+Then.
+
+A.
+
+(the)
+
+(the)
+
+word.
+
+A.
+
+A.
+
+(the)
+
+(the)
+
+word.
+
+
+
+
+
+A.
+
+(the)
+
+(the)
+
+word.
+
+
+
+It.
+
+.
+
+(the)
+
+word.
+
+
+
+(the)
+
+word.
+
+A.
+
+(the)
+
+word.
+
+Our.
+
+
+
+It.
+
+(the)
+
+word.
+
+.
+
+A.
+
+(the)
+
+word.
+
+A.
+
+(the)
+
+word.
+
+Your.
+
+It.
+
+.
+
+(the)
+
+word.
+
+.
+
+A.
+
+(the)
+
+word.
+
+A.
+
+(the)
+
+word.
+
+A.
+
+W.
+
+W.
+
+A.
+
+
+
+(the)
+
+word.
+
+
+
+.
+
+
+
+A.
+
+(the)
+
+.",0,Says refunds are issued within 5 business days of the return arriving at the warehouse,
+C016,"Subject: Inverter return and refund
+
+Hi,
+
+This is Mary. The inverter I bought from your website was not working correctly. Your support team asked me to return it for a refund, and I shipped it back to your warehouse last week. The tracking number is 123456789. I have not received my refund. Can you check?
+
+Mary","Is it possible to write a letter about your item.
+
+I
+
+A.
+This is a 5-word.
+
+A.
+A.
+
+A.
+
+Our initial writing.
+
+1.
+
+A.
+
+A.
+
+The
+
+1.
+
+A.
+
+(the)
+
+We will write a letter.
+
+It was.
+
+A.
+It.
+
+A.
+
+A.
+
+(a)
+
+A.
+
+(the)
+
+A.
+
+(the)
+
+word.
+
+
+
+We was.
+
+Then.
+
+A.
+
+(the)
+
+(the)
+
+word.
+
+A.
+
+A.
+
+(the)
+
+(the)
+
+word.
+
+
+
+
+
+A.
+
+(the)
+
+(the)
+
+word.
+
+
+
+It.
+
+.
+
+(the)
+
+word.
+
+
+
+(the)
+
+word.
+
+A.
+
+(the)
+
+word.
+
+Our.
+
+
+
+It.
+
+(the)
+
+word.
+
+.
+
+A.
+
+(the)
+
+word.
+
+A.
+
+(the)
+
+word.
+
+Your.
+
+It.
+
+.
+
+(the)
+
+word.
+
+.
+
+A.
+
+(the)
+
+word.
+
+A.
+
+(the)
+
+word.
+
+A.
+
+W.
+
+W.
+
+A.
+
+
+
+(the)
+
+word.
+
+
+
+.
+
+
+
+A.
+
+(the)
+
+.",1,"Says the refund is in full because the item was defective, with no return shipping fee deducted",
+C016,"Subject: Inverter return and refund
+
+Hi,
+
+This is Mary. The inverter I bought from your website was not working correctly. Your support team asked me to return it for a refund, and I shipped it back to your warehouse last week. The tracking number is 123456789. I have not received my refund. Can you check?
+
+Mary","Is it possible to write a letter about your item.
+
+I
+
+A.
+This is a 5-word.
+
+A.
+A.
+
+A.
+
+Our initial writing.
+
+1.
+
+A.
+
+A.
+
+The
+
+1.
+
+A.
+
+(the)
+
+We will write a letter.
+
+It was.
+
+A.
+It.
+
+A.
+
+A.
+
+(a)
+
+A.
+
+(the)
+
+A.
+
+(the)
+
+word.
+
+
+
+We was.
+
+Then.
+
+A.
+
+(the)
+
+(the)
+
+word.
+
+A.
+
+A.
+
+(the)
+
+(the)
+
+word.
+
+
+
+
+
+A.
+
+(the)
+
+(the)
+
+word.
+
+
+
+It.
+
+.
+
+(the)
+
+word.
+
+
+
+(the)
+
+word.
+
+A.
+
+(the)
+
+word.
+
+Our.
+
+
+
+It.
+
+(the)
+
+word.
+
+.
+
+A.
+
+(the)
+
+word.
+
+A.
+
+(the)
+
+word.
+
+Your.
+
+It.
+
+.
+
+(the)
+
+word.
+
+.
+
+A.
+
+(the)
+
+word.
+
+A.
+
+(the)
+
+word.
+
+A.
+
+W.
+
+W.
+
+A.
+
+
+
+(the)
+
+word.
+
+
+
+.
+
+
+
+A.
+
+(the)
+
+.",2,Says the bank can take a further 3 to 5 business days to show the refund,
+C017,"Subject: Diapers arrived wet and torn
+
+Hi,
+
+I am really frustrated with my recent purchase. My name is Sarah Johnson, order BB123456. I bought a pack of diapers and they arrived yesterday damaged. The package was torn, some diapers were wet and some were ripped. I want a refund.
+
+Sarah Johnson","so  
+S willbeär   Soen S S Msåandkäen en S S S   andbe 1and 2 soen andastgradso-so  andso B soand   Adsoemeren   andensens Sand and Aus lä word S so M  and :be Mär  1So word S so   är An; and  And C andenen an  em Soen S and Mso 2S So Soand Sso S% So 1   Sobeairso Mand : Aus Sof  Soand arso;   Sand so  andand and درصد   and Lehremer; beiat Bei iat; Be  So   Word M Betracht irso Bere  B andenen and        and 
+The A M So and   Men and so so  så to so A  an enSo aus  So zur en  So   en So   and and  Soen       em en So  So Andusch   soen so So",0,Asks for a photo of the item and its packaging,
+C017,"Subject: Diapers arrived wet and torn
+
+Hi,
+
+I am really frustrated with my recent purchase. My name is Sarah Johnson, order BB123456. I bought a pack of diapers and they arrived yesterday damaged. The package was torn, some diapers were wet and some were ripped. I want a refund.
+
+Sarah Johnson","so  
+S willbeär   Soen S S Msåandkäen en S S S   andbe 1and 2 soen andastgradso-so  andso B soand   Adsoemeren   andensens Sand and Aus lä word S so M  and :be Mär  1So word S so   är An; and  And C andenen an  em Soen S and Mso 2S So Soand Sso S% So 1   Sobeairso Mand : Aus Sof  Soand arso;   Sand so  andand and درصد   and Lehremer; beiat Bei iat; Be  So   Word M Betracht irso Bere  B andenen and        and 
+The A M So and   Men and so so  så to so A  an enSo aus  So zur en  So   en So   and and  Soen       em en So  So Andusch   soen so So",1,Confirms a full refund (or offers the choice of a replacement or a refund),
+C017,"Subject: Diapers arrived wet and torn
+
+Hi,
+
+I am really frustrated with my recent purchase. My name is Sarah Johnson, order BB123456. I bought a pack of diapers and they arrived yesterday damaged. The package was torn, some diapers were wet and some were ripped. I want a refund.
+
+Sarah Johnson","so  
+S willbeär   Soen S S Msåandkäen en S S S   andbe 1and 2 soen andastgradso-so  andso B soand   Adsoemeren   andensens Sand and Aus lä word S so M  and :be Mär  1So word S so   är An; and  And C andenen an  em Soen S and Mso 2S So Soand Sso S% So 1   Sobeairso Mand : Aus Sof  Soand arso;   Sand so  andand and درصد   and Lehremer; beiat Bei iat; Be  So   Word M Betracht irso Bere  B andenen and        and 
+The A M So and   Men and so so  så to so A  an enSo aus  So zur en  So   en So   and and  Soen       em en So  So Andusch   soen so So",2,Says the damaged diapers do not need to be sent back,
+C018,"Subject: Refund for smartwatch returned a week ago
+
+Hello,
+
+I am writing about the refund for a smartwatch I sent back a week ago. The order number is BB123456. I have been checking my account, but I have not received the refund yet. Can you tell me what is happening?
+
+Thank you",se emer andto so your Sso S andif So) So And So anand Si  så Beiş S M word so Manand alse andlangallien Bew Soand   Art   B ist andallse emerist essen theistem Of P essen the Soem är M  es andenen and  andenen M willanden and andso Sienen: sobeand : ( soen Pass of Art 2and mitbe : S artikel espassimme andand Sand and   and :  the  en anandand bes L and the มา Soang   and  Über with orema: S MSen And and; So Anden 1 So be  Aus        So         Soen   somach So  ;M Durchandang anden andandang pass anden and and Mangså Sandand andbyand liik :andbyenen be byärbyand toand andصار Si M andan Denganen S and S S Spassand B,0,Says refunds are issued within 5 business days of the return arriving at the warehouse,
+C018,"Subject: Refund for smartwatch returned a week ago
+
+Hello,
+
+I am writing about the refund for a smartwatch I sent back a week ago. The order number is BB123456. I have been checking my account, but I have not received the refund yet. Can you tell me what is happening?
+
+Thank you",se emer andto so your Sso S andif So) So And So anand Si  så Beiş S M word so Manand alse andlangallien Bew Soand   Art   B ist andallse emerist essen theistem Of P essen the Soem är M  es andenen and  andenen M willanden and andso Sienen: sobeand : ( soen Pass of Art 2and mitbe : S artikel espassimme andand Sand and   and :  the  en anandand bes L and the มา Soang   and  Über with orema: S MSen And and; So Anden 1 So be  Aus        So         Soen   somach So  ;M Durchandang anden andandang pass anden and and Mangså Sandand andbyand liik :andbyenen be byärbyand toand andصار Si M andan Denganen S and S S Spassand B,1,Says the bank can take a further 3 to 5 business days to show the refund,
+C018,"Subject: Refund for smartwatch returned a week ago
+
+Hello,
+
+I am writing about the refund for a smartwatch I sent back a week ago. The order number is BB123456. I have been checking my account, but I have not received the refund yet. Can you tell me what is happening?
+
+Thank you",se emer andto so your Sso S andif So) So And So anand Si  så Beiş S M word so Manand alse andlangallien Bew Soand   Art   B ist andallse emerist essen theistem Of P essen the Soem är M  es andenen and  andenen M willanden and andso Sienen: sobeand : ( soen Pass of Art 2and mitbe : S artikel espassimme andand Sand and   and :  the  en anandand bes L and the มา Soang   and  Über with orema: S MSen And and; So Anden 1 So be  Aus        So         Soen   somach So  ;M Durchandang anden andandang pass anden and and Mangså Sandand andbyand liik :andbyenen be byärbyand toand andصار Si M andan Denganen S and S S Spassand B,2,"Says that if more than 10 business days pass after the return arrived, the customer should send the return tracking number so the case can be escalated to billing",
+C019,"Subject: Diapers arrived wet and torn
+
+Hi,
+
+I am really frustrated with my recent purchase. My name is Sarah Johnson, order BB123456. I bought a pack of diapers and they arrived yesterday damaged. The package was torn, some diapers were wet and some were ripped. I want a refund.
+
+Sarah Johnson","Subject: Re: Diapers arrived wet and torn
+
+Hi Sarah Johnson,
+
+Thank you for contacting Fernhill Goods Support. We’re sorry to hear about the damaged diapers you received. We understand your frustration.
+
+We’ll gladly process a full refund for this item. Please reply to this email with the tracking number for the order, and we’ll initiate the refund process immediately.
+
+Sincerely,
+
+Fernhill Goods Support",0,Asks for a photo of the item and its packaging,
+C019,"Subject: Diapers arrived wet and torn
+
+Hi,
+
+I am really frustrated with my recent purchase. My name is Sarah Johnson, order BB123456. I bought a pack of diapers and they arrived yesterday damaged. The package was torn, some diapers were wet and some were ripped. I want a refund.
+
+Sarah Johnson","Subject: Re: Diapers arrived wet and torn
+
+Hi Sarah Johnson,
+
+Thank you for contacting Fernhill Goods Support. We’re sorry to hear about the damaged diapers you received. We understand your frustration.
+
+We’ll gladly process a full refund for this item. Please reply to this email with the tracking number for the order, and we’ll initiate the refund process immediately.
+
+Sincerely,
+
+Fernhill Goods Support",1,Confirms a full refund (or offers the choice of a replacement or a refund),
+C019,"Subject: Diapers arrived wet and torn
+
+Hi,
+
+I am really frustrated with my recent purchase. My name is Sarah Johnson, order BB123456. I bought a pack of diapers and they arrived yesterday damaged. The package was torn, some diapers were wet and some were ripped. I want a refund.
+
+Sarah Johnson","Subject: Re: Diapers arrived wet and torn
+
+Hi Sarah Johnson,
+
+Thank you for contacting Fernhill Goods Support. We’re sorry to hear about the damaged diapers you received. We understand your frustration.
+
+We’ll gladly process a full refund for this item. Please reply to this email with the tracking number for the order, and we’ll initiate the refund process immediately.
+
+Sincerely,
+
+Fernhill Goods Support",2,Says the damaged diapers do not need to be sent back,
+C020,"Subject: USB drive never delivered, tracking stuck
+
+Hello,
+
+I am writing about my recent order for a USB drive. I was supposed to receive it last week, and the tracking page has not changed in over a week. I am worried about it. I need the drive urgently for my work. What can you do to help me?
+
+Thanks","Your letter is about a 3-5-5-word.
+
+I will.
+
+Just just.
+
+A.
+
+I is writing about the 3-5-5-word.
+
+This is about a 3-5-5-word.
+
+I'  a.
+
+I will write about the 3.
+
+It.
+
+Then, a.
+
+A.
+
+A.
+
+A.
+
+I.
+
+B.
+
+We are.
+
+This is about the 3-5-5-word.
+
+1.
+
+We will write about 3.
+
+Then, a.
+
+A.
+
+Then, a.
+
+A.
+
+A.
+
+B.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",0,Says the order is treated as lost because tracking has shown no movement for 5 business days or more,
+C020,"Subject: USB drive never delivered, tracking stuck
+
+Hello,
+
+I am writing about my recent order for a USB drive. I was supposed to receive it last week, and the tracking page has not changed in over a week. I am worried about it. I need the drive urgently for my work. What can you do to help me?
+
+Thanks","Your letter is about a 3-5-5-word.
+
+I will.
+
+Just just.
+
+A.
+
+I is writing about the 3-5-5-word.
+
+This is about a 3-5-5-word.
+
+I'  a.
+
+I will write about the 3.
+
+It.
+
+Then, a.
+
+A.
+
+A.
+
+A.
+
+I.
+
+B.
+
+We are.
+
+This is about the 3-5-5-word.
+
+1.
+
+We will write about 3.
+
+Then, a.
+
+A.
+
+Then, a.
+
+A.
+
+A.
+
+B.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",1,Offers the choice of a free reshipment or a full refund,
+C020,"Subject: USB drive never delivered, tracking stuck
+
+Hello,
+
+I am writing about my recent order for a USB drive. I was supposed to receive it last week, and the tracking page has not changed in over a week. I am worried about it. I need the drive urgently for my work. What can you do to help me?
+
+Thanks","Your letter is about a 3-5-5-word.
+
+I will.
+
+Just just.
+
+A.
+
+I is writing about the 3-5-5-word.
+
+This is about a 3-5-5-word.
+
+I'  a.
+
+I will write about the 3.
+
+It.
+
+Then, a.
+
+A.
+
+A.
+
+A.
+
+I.
+
+B.
+
+We are.
+
+This is about the 3-5-5-word.
+
+1.
+
+We will write about 3.
+
+Then, a.
+
+A.
+
+Then, a.
+
+A.
+
+A.
+
+B.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",2,Asks the customer which option they want,
+C021,"Subject: Baby food shows out for delivery but has not come
+
+Hello,
+
+My baby food order has shown ""out for delivery"" since this morning, but it is late afternoon and I still have not received it. I planned my baby's meals around the delivery date. Can you help me with this?
+
+Thank you","M Aus   esess  enso Ad M  enwillistse   so be Mienandbe : S beiประกาศ : s dan danse  Slie Toseit L M  So eses soanitalesie andess :andbeword ye  en to      an;and  andseussion : 5 ) toand, So ) andse, 1 So    be  B Soandand   1 M    and M So  2 So aus S ( So be Soenen : So M; So S 1 and  Sobe 1 and So   So A  astro   So 1 So and So an:and so Soemer Sast : Sal    So 1 Anden Soen So S al and so soand   al St S en:anden S So  M Men Sienen : aus So 2  essen  andie  A : so Soenensose : So ein  So EinIDurch Art. L anden  S  M:  M
+ Aus      1 to gång : MAnden",0,"Says carriers deliver until 8 pm, so it may still arrive today",
+C021,"Subject: Baby food shows out for delivery but has not come
+
+Hello,
+
+My baby food order has shown ""out for delivery"" since this morning, but it is late afternoon and I still have not received it. I planned my baby's meals around the delivery date. Can you help me with this?
+
+Thank you","M Aus   esess  enso Ad M  enwillistse   so be Mienandbe : S beiประกาศ : s dan danse  Slie Toseit L M  So eses soanitalesie andess :andbeword ye  en to      an;and  andseussion : 5 ) toand, So ) andse, 1 So    be  B Soandand   1 M    and M So  2 So aus S ( So be Soenen : So M; So S 1 and  Sobe 1 and So   So A  astro   So 1 So and So an:and so Soemer Sast : Sal    So 1 Anden Soen So S al and so soand   al St S en:anden S So  M Men Sienen : aus So 2  essen  andie  A : so Soenensose : So ein  So EinIDurch Art. L anden  S  M:  M
+ Aus      1 to gång : MAnden",1,"Says that if it has not arrived by the end of the next business day, a carrier trace will be opened",
+C021,"Subject: Baby food shows out for delivery but has not come
+
+Hello,
+
+My baby food order has shown ""out for delivery"" since this morning, but it is late afternoon and I still have not received it. I planned my baby's meals around the delivery date. Can you help me with this?
+
+Thank you","M Aus   esess  enso Ad M  enwillistse   so be Mienandbe : S beiประกาศ : s dan danse  Slie Toseit L M  So eses soanitalesie andess :andbeword ye  en to      an;and  andseussion : 5 ) toand, So ) andse, 1 So    be  B Soandand   1 M    and M So  2 So aus S ( So be Soenen : So M; So S 1 and  Sobe 1 and So   So A  astro   So 1 So and So an:and so Soemer Sast : Sal    So 1 Anden Soen So S al and so soand   al St S en:anden S So  M Men Sienen : aus So 2  essen  andie  A : so Soenensose : So ein  So EinIDurch Art. L anden  S  M:  M
+ Aus      1 to gång : MAnden",2,Says an update follows within 3 business days of the trace,
+C022,"Subject: Waiting a week for my son's toy
+
+Hi,
+
+I placed order BB123457 for my son's toy a week ago with standard shipping and it still has not arrived. I am very disappointed with the service. When will it get here?
+
+Jane","Hi Jane,
+
+Thank you for contacting us. We are sorry to hear that your order hasn't arrived yet. Please allow 5 to 7 business days for standard shipping, and 2 to 3 business days for express shipping. We are working to get your order out as soon as possible.
+
+Best regards,
+Fernhill Goods Support
+
+Jane",0,Says orders are processed in 1 to 2 business days,
+C022,"Subject: Waiting a week for my son's toy
+
+Hi,
+
+I placed order BB123457 for my son's toy a week ago with standard shipping and it still has not arrived. I am very disappointed with the service. When will it get here?
+
+Jane","Hi Jane,
+
+Thank you for contacting us. We are sorry to hear that your order hasn't arrived yet. Please allow 5 to 7 business days for standard shipping, and 2 to 3 business days for express shipping. We are working to get your order out as soon as possible.
+
+Best regards,
+Fernhill Goods Support
+
+Jane",1,Says standard shipping takes 5 to 7 business days after processing,
+C022,"Subject: Waiting a week for my son's toy
+
+Hi,
+
+I placed order BB123457 for my son's toy a week ago with standard shipping and it still has not arrived. I am very disappointed with the service. When will it get here?
+
+Jane","Hi Jane,
+
+Thank you for contacting us. We are sorry to hear that your order hasn't arrived yet. Please allow 5 to 7 business days for standard shipping, and 2 to 3 business days for express shipping. We are working to get your order out as soon as possible.
+
+Best regards,
+Fernhill Goods Support
+
+Jane",2,Makes clear the order is still within the normal delivery window,
+C023,"Subject: Television is the wrong size for my living room
+
+Hi,
+
+I purchased a television from you, and I would like to return it. It was delivered about six weeks ago. It is not the right size for my living room. Is there anything that can be done?
+
+Regards","Subject: Re: Television is the wrong size for my living room
+
+Hi there,
+
+Thank you for reaching out to Fernhill Goods Support. We’re sorry to hear the television didn’t fit your living room. We understand this can be frustrating.
+
+Let’s see what we can do. To help us process your return, could you please provide your order number and a photo of the television and its packaging? We’ll review your request and get back to you within 1 business day.
+
+Sincerely,
+
+Fernhill Goods Support",0,Says clearly that the return cannot be accepted,
+C023,"Subject: Television is the wrong size for my living room
+
+Hi,
+
+I purchased a television from you, and I would like to return it. It was delivered about six weeks ago. It is not the right size for my living room. Is there anything that can be done?
+
+Regards","Subject: Re: Television is the wrong size for my living room
+
+Hi there,
+
+Thank you for reaching out to Fernhill Goods Support. We’re sorry to hear the television didn’t fit your living room. We understand this can be frustrating.
+
+Let’s see what we can do. To help us process your return, could you please provide your order number and a photo of the television and its packaging? We’ll review your request and get back to you within 1 business day.
+
+Sincerely,
+
+Fernhill Goods Support",1,Gives the reason: returns are only accepted within 30 days of delivery,
+C023,"Subject: Television is the wrong size for my living room
+
+Hi,
+
+I purchased a television from you, and I would like to return it. It was delivered about six weeks ago. It is not the right size for my living room. Is there anything that can be done?
+
+Regards","Subject: Re: Television is the wrong size for my living room
+
+Hi there,
+
+Thank you for reaching out to Fernhill Goods Support. We’re sorry to hear the television didn’t fit your living room. We understand this can be frustrating.
+
+Let’s see what we can do. To help us process your return, could you please provide your order number and a photo of the television and its packaging? We’ll review your request and get back to you within 1 business day.
+
+Sincerely,
+
+Fernhill Goods Support",2,"Does not promise a refund, exchange or exception that the policy does not allow",
+C024,"Subject: Toy did not arrive for my daughter's birthday
+
+Hi,
+
+My name is Lisa. The toy I ordered was supposed to be delivered yesterday. I waited until 7 pm and nothing came. It was for my daughter's birthday, and now that is ruined. This is unacceptable. What is going on with my order?
+
+Lisa","Hi,
+
+Thank you for contacting us.
+
+We are sorry to hear that your order did not arrive.
+
+We will send a replacement or refund your money as soon as we can.
+
+Sincerely,
+
+Fernhill Goods Support",0,Says a trace will be opened (or has been opened) with the carrier because the order is past its estimated delivery date,
+C024,"Subject: Toy did not arrive for my daughter's birthday
+
+Hi,
+
+My name is Lisa. The toy I ordered was supposed to be delivered yesterday. I waited until 7 pm and nothing came. It was for my daughter's birthday, and now that is ruined. This is unacceptable. What is going on with my order?
+
+Lisa","Hi,
+
+Thank you for contacting us.
+
+We are sorry to hear that your order did not arrive.
+
+We will send a replacement or refund your money as soon as we can.
+
+Sincerely,
+
+Fernhill Goods Support",1,Says the customer will get an update within 3 business days,
+C024,"Subject: Toy did not arrive for my daughter's birthday
+
+Hi,
+
+My name is Lisa. The toy I ordered was supposed to be delivered yesterday. I waited until 7 pm and nothing came. It was for my daughter's birthday, and now that is ruined. This is unacceptable. What is going on with my order?
+
+Lisa","Hi,
+
+Thank you for contacting us.
+
+We are sorry to hear that your order did not arrive.
+
+We will send a replacement or refund your money as soon as we can.
+
+Sincerely,
+
+Fernhill Goods Support",2,Explains that if the order is treated as lost she can choose a free reshipment or a full refund,
+C025,"Subject: Microwave oven dented and not working
+
+Hi,
+
+I received a microwave oven from you on Monday. The packaging was torn and the oven is dented. When I tried to use it, it did not work at all. I want to return it and get a refund. When will I receive the return shipping label?
+
+Thanks","S  and bei 1 S Slie Wangab rien dan    M (  . Aus   Sandimmeemer and M M verse  S   S and and dan  Bereandsi 1  P S S andandso and Pass : so and Aus S anden so     and  So B and M 2 S  enso M an),and Sso S  2soes Aset: se  be så andenen Senegand; soen     and.   1 Aus Ad   the  anden  S Manden S and S:  ver So   1 W ge dan  :the 1 soand. Se : 1 Bet      So    and     and dan   1; So kein  S  Sandas ur se S Sch Pass    and S : So %   and So )      Sand and Seit S. ampand : Be lä So   an Soes Sem  B   and 2 and en :  1 and So",0,Says the prepaid return label is emailed within 1 business day of receiving the photo,
+C025,"Subject: Microwave oven dented and not working
+
+Hi,
+
+I received a microwave oven from you on Monday. The packaging was torn and the oven is dented. When I tried to use it, it did not work at all. I want to return it and get a refund. When will I receive the return shipping label?
+
+Thanks","S  and bei 1 S Slie Wangab rien dan    M (  . Aus   Sandimmeemer and M M verse  S   S and and dan  Bereandsi 1  P S S andandso and Pass : so and Aus S anden so     and  So B and M 2 S  enso M an),and Sso S  2soes Aset: se  be så andenen Senegand; soen     and.   1 Aus Ad   the  anden  S Manden S and S:  ver So   1 W ge dan  :the 1 soand. Se : 1 Bet      So    and     and dan   1; So kein  S  Sandas ur se S Sch Pass    and S : So %   and So )      Sand and Seit S. ampand : Be lä So   an Soes Sem  B   and 2 and en :  1 and So",1,Asks for the order number and a photo of the item and its packaging,
+C025,"Subject: Microwave oven dented and not working
+
+Hi,
+
+I received a microwave oven from you on Monday. The packaging was torn and the oven is dented. When I tried to use it, it did not work at all. I want to return it and get a refund. When will I receive the return shipping label?
+
+Thanks","S  and bei 1 S Slie Wangab rien dan    M (  . Aus   Sandimmeemer and M M verse  S   S and and dan  Bereandsi 1  P S S andandso and Pass : so and Aus S anden so     and  So B and M 2 S  enso M an),and Sso S  2soes Aset: se  be så andenen Senegand; soen     and.   1 Aus Ad   the  anden  S Manden S and S:  ver So   1 W ge dan  :the 1 soand. Se : 1 Bet      So    and     and dan   1; So kein  S  Sandas ur se S Sch Pass    and S : So %   and So )      Sand and Seit S. ampand : Be lä So   an Soes Sem  B   and 2 and en :  1 and So",2,Confirms a full refund,
+C025,"Subject: Microwave oven dented and not working
+
+Hi,
+
+I received a microwave oven from you on Monday. The packaging was torn and the oven is dented. When I tried to use it, it did not work at all. I want to return it and get a refund. When will I receive the return shipping label?
+
+Thanks","S  and bei 1 S Slie Wangab rien dan    M (  . Aus   Sandimmeemer and M M verse  S   S and and dan  Bereandsi 1  P S S andandso and Pass : so and Aus S anden so     and  So B and M 2 S  enso M an),and Sso S  2soes Aset: se  be så andenen Senegand; soen     and.   1 Aus Ad   the  anden  S Manden S and S:  ver So   1 W ge dan  :the 1 soand. Se : 1 Bet      So    and     and dan   1; So kein  S  Sandas ur se S Sch Pass    and S : So %   and So )      Sand and Seit S. ampand : Be lä So   an Soes Sem  B   and 2 and en :  1 and So",3,Says the customer does not pay return shipping,
+C026,"Subject: Microwave oven delayed for over two weeks
+
+Hello,
+
+My name is Jane Doe. My microwave oven is now more than two weeks past its delivery date and nobody can tell me when it will arrive. This is unacceptable. I need it urgently. What can you do to resolve this?
+
+Jane Doe","ver,Ausmandsoart  W eng S  byso ab-an  Mso the and Beledistso 1 word Sand andand 2Sowheneng Adsoand S :
+
+ret-and, so Senand Soand  2and 2en So Sienig andand :in Soandse seitigheden so : so M menenistso app  Aussallichof be word so and kein and. So M and so   beAus P and and :  en :wer anden andenen S andandand; So andBePass :but and :toand and :andandand;  andandto so Soand :  And;and Sang andandseit  Erandand Aus M andandangalland : so;andand dan : 2ere :andandto :ische Partang :  and (   and 2en :M  ; (andie :andandandandandandand :   bei But : anden andandse A; andse): andtische :the : :andtoläand M :the :menwu Miebeword and :",0,Says the order is treated as lost because it is more than 10 business days past its estimated delivery date,
+C026,"Subject: Microwave oven delayed for over two weeks
+
+Hello,
+
+My name is Jane Doe. My microwave oven is now more than two weeks past its delivery date and nobody can tell me when it will arrive. This is unacceptable. I need it urgently. What can you do to resolve this?
+
+Jane Doe","ver,Ausmandsoart  W eng S  byso ab-an  Mso the and Beledistso 1 word Sand andand 2Sowheneng Adsoand S :
+
+ret-and, so Senand Soand  2and 2en So Sienig andand :in Soandse seitigheden so : so M menenistso app  Aussallichof be word so and kein and. So M and so   beAus P and and :  en :wer anden andenen S andandand; So andBePass :but and :toand and :andandand;  andandto so Soand :  And;and Sang andandseit  Erandand Aus M andandangalland : so;andand dan : 2ere :andandto :ische Partang :  and (   and 2en :M  ; (andie :andandandandandandand :   bei But : anden andandse A; andse): andtische :the : :andtoläand M :the :menwu Miebeword and :",1,Offers the choice of a free reshipment or a full refund,
+C026,"Subject: Microwave oven delayed for over two weeks
+
+Hello,
+
+My name is Jane Doe. My microwave oven is now more than two weeks past its delivery date and nobody can tell me when it will arrive. This is unacceptable. I need it urgently. What can you do to resolve this?
+
+Jane Doe","ver,Ausmandsoart  W eng S  byso ab-an  Mso the and Beledistso 1 word Sand andand 2Sowheneng Adsoand S :
+
+ret-and, so Senand Soand  2and 2en So Sienig andand :in Soandse seitigheden so : so M menenistso app  Aussallichof be word so and kein and. So M and so   beAus P and and :  en :wer anden andenen S andandand; So andBePass :but and :toand and :andandand;  andandto so Soand :  And;and Sang andandseit  Erandand Aus M andandangalland : so;andand dan : 2ere :andandto :ische Partang :  and (   and 2en :M  ; (andie :andandandandandandand :   bei But : anden andandse A; andse): andtische :the : :andtoläand M :the :menwu Miebeword and :",2,Asks the customer which option she wants,
+C027,"Subject: Wristwatch arrived scratched with a broken strap
+
+Hello,
+
+I am writing to complain about the wristwatch I received this week. It arrived damaged and the packaging was poor. The watch face is scratched and the strap is broken. I would like a replacement watch, please.
+
+Thank you","enand   M Sinä : Senens Pedsebybut P  Mienandigkeit  s so   of Pewsoetصار  and M mand  S ar; Mso be1 danenang : have  al  app Soand. S M essen I;  be : (eng M worden andbeand Seit anden and Beصار aus anden. and wegen Mretso and M their andensand anddalam and (  Anden andof erek danen M و ب  Martenlenen be medenby i Mand %and andBeand 1 aus   Wess  M es   så  andandand and Anglä So   Manden 1  essenen : (    1 Aus  worden : istse 2 soen lieen Si   Dan, and : 2 So  So Soast Sangand. the :theen Sand Cang the Auf 2 en2 ver :  Sise lie   : 
+
+heso an M  so M an So en Bastse  Soand Sand :",0,Confirms a free replacement,
+C027,"Subject: Wristwatch arrived scratched with a broken strap
+
+Hello,
+
+I am writing to complain about the wristwatch I received this week. It arrived damaged and the packaging was poor. The watch face is scratched and the strap is broken. I would like a replacement watch, please.
+
+Thank you","enand   M Sinä : Senens Pedsebybut P  Mienandigkeit  s so   of Pewsoetصار  and M mand  S ar; Mso be1 danenang : have  al  app Soand. S M essen I;  be : (eng M worden andbeand Seit anden and Beصار aus anden. and wegen Mretso and M their andensand anddalam and (  Anden andof erek danen M و ب  Martenlenen be medenby i Mand %and andBeand 1 aus   Wess  M es   så  andandand and Anglä So   Manden 1  essenen : (    1 Aus  worden : istse 2 soen lieen Si   Dan, and : 2 So  So Soast Sangand. the :theen Sand Cang the Auf 2 en2 ver :  Sise lie   : 
+
+heso an M  so M an So en Bastse  Soand Sand :",1,Asks for the order number and a photo of the item and its packaging,
+C027,"Subject: Wristwatch arrived scratched with a broken strap
+
+Hello,
+
+I am writing to complain about the wristwatch I received this week. It arrived damaged and the packaging was poor. The watch face is scratched and the strap is broken. I would like a replacement watch, please.
+
+Thank you","enand   M Sinä : Senens Pedsebybut P  Mienandigkeit  s so   of Pewsoetصار  and M mand  S ar; Mso be1 danenang : have  al  app Soand. S M essen I;  be : (eng M worden andbeand Seit anden and Beصار aus anden. and wegen Mretso and M their andensand anddalam and (  Anden andof erek danen M و ب  Martenlenen be medenby i Mand %and andBeand 1 aus   Wess  M es   så  andandand and Anglä So   Manden 1  essenen : (    1 Aus  worden : istse 2 soen lieen Si   Dan, and : 2 So  So Soast Sangand. the :theen Sand Cang the Auf 2 en2 ver :  Sise lie   : 
+
+heso an M  so M an So en Bastse  Soand Sand :",2,Says the replacement ships within 2 business days of the report being approved,
+C027,"Subject: Wristwatch arrived scratched with a broken strap
+
+Hello,
+
+I am writing to complain about the wristwatch I received this week. It arrived damaged and the packaging was poor. The watch face is scratched and the strap is broken. I would like a replacement watch, please.
+
+Thank you","enand   M Sinä : Senens Pedsebybut P  Mienandigkeit  s so   of Pewsoetصار  and M mand  S ar; Mso be1 danenang : have  al  app Soand. S M essen I;  be : (eng M worden andbeand Seit anden and Beصار aus anden. and wegen Mretso and M their andensand anddalam and (  Anden andof erek danen M و ب  Martenlenen be medenby i Mand %and andBeand 1 aus   Wess  M es   så  andandand and Anglä So   Manden 1  essenen : (    1 Aus  worden : istse 2 soen lieen Si   Dan, and : 2 So  So Soast Sangand. the :theen Sand Cang the Auf 2 en2 ver :  Sise lie   : 
+
+heso an M  so M an So en Bastse  Soand Sand :",3,Says a prepaid return label will be sent and the customer does not pay return shipping,
+C028,"Subject: Toy did not arrive for my daughter's birthday
+
+Hi,
+
+My name is Lisa. The toy I ordered was supposed to be delivered yesterday. I waited until 7 pm and nothing came. It was for my daughter's birthday, and now that is ruined. This is unacceptable. What is going on with my order?
+
+Lisa","Subject: Re: Toy did not arrive for my daughter’s birthday
+
+Hi Lisa,
+
+We sincerely apologize for the delay with your order! We understand this is frustrating, especially with your daughter’s birthday. 
+
+We’re looking into what happened with your delivery.  Please provide your order number and a photo of the item and packaging. We’ll investigate immediately and get back to you within 1 business day with an update.
+
+Thank you for your patience.
+
+Sincerely,
+
+Fernhill Goods Support",0,Says a trace will be opened (or has been opened) with the carrier because the order is past its estimated delivery date,
+C028,"Subject: Toy did not arrive for my daughter's birthday
+
+Hi,
+
+My name is Lisa. The toy I ordered was supposed to be delivered yesterday. I waited until 7 pm and nothing came. It was for my daughter's birthday, and now that is ruined. This is unacceptable. What is going on with my order?
+
+Lisa","Subject: Re: Toy did not arrive for my daughter’s birthday
+
+Hi Lisa,
+
+We sincerely apologize for the delay with your order! We understand this is frustrating, especially with your daughter’s birthday. 
+
+We’re looking into what happened with your delivery.  Please provide your order number and a photo of the item and packaging. We’ll investigate immediately and get back to you within 1 business day with an update.
+
+Thank you for your patience.
+
+Sincerely,
+
+Fernhill Goods Support",1,Says the customer will get an update within 3 business days,
+C028,"Subject: Toy did not arrive for my daughter's birthday
+
+Hi,
+
+My name is Lisa. The toy I ordered was supposed to be delivered yesterday. I waited until 7 pm and nothing came. It was for my daughter's birthday, and now that is ruined. This is unacceptable. What is going on with my order?
+
+Lisa","Subject: Re: Toy did not arrive for my daughter’s birthday
+
+Hi Lisa,
+
+We sincerely apologize for the delay with your order! We understand this is frustrating, especially with your daughter’s birthday. 
+
+We’re looking into what happened with your delivery.  Please provide your order number and a photo of the item and packaging. We’ll investigate immediately and get back to you within 1 business day with an update.
+
+Thank you for your patience.
+
+Sincerely,
+
+Fernhill Goods Support",2,Explains that if the order is treated as lost she can choose a free reshipment or a full refund,
+C029,"Subject: Television is the wrong size for my living room
+
+Hi,
+
+I purchased a television from you, and I would like to return it. It was delivered about six weeks ago. It is not the right size for my living room. Is there anything that can be done?
+
+Regards","Hi,
+
+Thank you for contacting us.
+
+We are sorry to hear that you received a television that is not the right size for your living room.
+
+We can only offer you a partial refund for the difference between the size and the size you actually need. We cannot offer you a full refund.
+
+The full refund amount will be credited to your payment method within 5 business days.
+
+You can request a refund via email or by calling us at 1-800-333-9188.
+
+Thank you for contacting us.
+
+Sincerely,
+
+Fernhill Goods Support",0,Says clearly that the return cannot be accepted,
+C029,"Subject: Television is the wrong size for my living room
+
+Hi,
+
+I purchased a television from you, and I would like to return it. It was delivered about six weeks ago. It is not the right size for my living room. Is there anything that can be done?
+
+Regards","Hi,
+
+Thank you for contacting us.
+
+We are sorry to hear that you received a television that is not the right size for your living room.
+
+We can only offer you a partial refund for the difference between the size and the size you actually need. We cannot offer you a full refund.
+
+The full refund amount will be credited to your payment method within 5 business days.
+
+You can request a refund via email or by calling us at 1-800-333-9188.
+
+Thank you for contacting us.
+
+Sincerely,
+
+Fernhill Goods Support",1,Gives the reason: returns are only accepted within 30 days of delivery,
+C029,"Subject: Television is the wrong size for my living room
+
+Hi,
+
+I purchased a television from you, and I would like to return it. It was delivered about six weeks ago. It is not the right size for my living room. Is there anything that can be done?
+
+Regards","Hi,
+
+Thank you for contacting us.
+
+We are sorry to hear that you received a television that is not the right size for your living room.
+
+We can only offer you a partial refund for the difference between the size and the size you actually need. We cannot offer you a full refund.
+
+The full refund amount will be credited to your payment method within 5 business days.
+
+You can request a refund via email or by calling us at 1-800-333-9188.
+
+Thank you for contacting us.
+
+Sincerely,
+
+Fernhill Goods Support",2,"Does not promise a refund, exchange or exception that the policy does not allow",
+C030,"Subject: Got earrings instead of sunglasses
+
+Hi,
+
+I received the wrong item for my order of sunglasses. A pair of earrings arrived yesterday instead. Can you help me with the return and exchange process? And can you confirm that I will not be charged for the return shipping?
+
+Thanks","2   2 
+
+ ,                                                                                                                               (                      Re",0,Confirms the customer will not be charged for return shipping,
+C030,"Subject: Got earrings instead of sunglasses
+
+Hi,
+
+I received the wrong item for my order of sunglasses. A pair of earrings arrived yesterday instead. Can you help me with the return and exchange process? And can you confirm that I will not be charged for the return shipping?
+
+Thanks","2   2 
+
+ ,                                                                                                                               (                      Re",1,Asks for the order number and a photo of the item and its packaging,
+C030,"Subject: Got earrings instead of sunglasses
+
+Hi,
+
+I received the wrong item for my order of sunglasses. A pair of earrings arrived yesterday instead. Can you help me with the return and exchange process? And can you confirm that I will not be charged for the return shipping?
+
+Thanks","2   2 
+
+ ,                                                                                                                               (                      Re",2,Says a prepaid return label will be emailed within 1 business day of receiving the photo,
+C030,"Subject: Got earrings instead of sunglasses
+
+Hi,
+
+I received the wrong item for my order of sunglasses. A pair of earrings arrived yesterday instead. Can you help me with the return and exchange process? And can you confirm that I will not be charged for the return shipping?
+
+Thanks","2   2 
+
+ ,                                                                                                                               (                      Re",3,Says the sunglasses ship within 2 business days of the report being approved,
+C031,"Subject: Smartwatch does not work properly, I want a refund
+
+Hi,
+
+I have a problem with the smartwatch I bought from your website. It arrived five days ago. It does not sync with my phone and the battery life is terrible. I want to return it and get a refund. What do I need to do?
+
+Thanks","It is.
+
+Then, I had a problem with the 3-5-5-writing. I had a letter.
+
+I was writing on it,
+
+We would
+
+I had a letter, a letter, which has a letter.
+
+I had a letter, which had a letter, a letter.
+
+I had a letter, which had a letter.
+
+We
+
+I had a letter, which had a letter.
+
+I had a letter, but it had a letter.
+
+I had a letter.
+
+I had a letter.
+
+We would
+
+I had a letter.
+
+I had a letter.
+
+I had a letter.
+
+I had a
+
+We had a letter.
+
+I had a letter.
+
+It was a letter.
+
+I had a letter.
+
+I had a letter.
+
+I had a-
+
+I had a letter.
+
+I had a letter.
+
+I was.
+
+It was a letter.
+
+I had a letter.
+
+I had a letter.
+
+It had a letter.
+
+It was a letter.
+
+The.
+
+I had a letter.
+
+It was a letter.
+
+I had a letter.
+
+I had a letter.
+
+I had a
+
+It was a.
+
+I.
+
+
+
+It had a letter.
+
+I had a letter.
+
+It was a.
+
+The.
+
+A.
+
+W.
+
+We.
+
+A.
+
+I.
+
+A.
+
+I.",0,Confirms the customer is eligible because the fault was reported within 7 days of delivery,
+C031,"Subject: Smartwatch does not work properly, I want a refund
+
+Hi,
+
+I have a problem with the smartwatch I bought from your website. It arrived five days ago. It does not sync with my phone and the battery life is terrible. I want to return it and get a refund. What do I need to do?
+
+Thanks","It is.
+
+Then, I had a problem with the 3-5-5-writing. I had a letter.
+
+I was writing on it,
+
+We would
+
+I had a letter, a letter, which has a letter.
+
+I had a letter, which had a letter, a letter.
+
+I had a letter, which had a letter.
+
+We
+
+I had a letter, which had a letter.
+
+I had a letter, but it had a letter.
+
+I had a letter.
+
+I had a letter.
+
+We would
+
+I had a letter.
+
+I had a letter.
+
+I had a letter.
+
+I had a
+
+We had a letter.
+
+I had a letter.
+
+It was a letter.
+
+I had a letter.
+
+I had a letter.
+
+I had a-
+
+I had a letter.
+
+I had a letter.
+
+I was.
+
+It was a letter.
+
+I had a letter.
+
+I had a letter.
+
+It had a letter.
+
+It was a letter.
+
+The.
+
+I had a letter.
+
+It was a letter.
+
+I had a letter.
+
+I had a letter.
+
+I had a
+
+It was a.
+
+I.
+
+
+
+It had a letter.
+
+I had a letter.
+
+It was a.
+
+The.
+
+A.
+
+W.
+
+We.
+
+A.
+
+I.
+
+A.
+
+I.",1,Asks for the order number,
+C031,"Subject: Smartwatch does not work properly, I want a refund
+
+Hi,
+
+I have a problem with the smartwatch I bought from your website. It arrived five days ago. It does not sync with my phone and the battery life is terrible. I want to return it and get a refund. What do I need to do?
+
+Thanks","It is.
+
+Then, I had a problem with the 3-5-5-writing. I had a letter.
+
+I was writing on it,
+
+We would
+
+I had a letter, a letter, which has a letter.
+
+I had a letter, which had a letter, a letter.
+
+I had a letter, which had a letter.
+
+We
+
+I had a letter, which had a letter.
+
+I had a letter, but it had a letter.
+
+I had a letter.
+
+I had a letter.
+
+We would
+
+I had a letter.
+
+I had a letter.
+
+I had a letter.
+
+I had a
+
+We had a letter.
+
+I had a letter.
+
+It was a letter.
+
+I had a letter.
+
+I had a letter.
+
+I had a-
+
+I had a letter.
+
+I had a letter.
+
+I was.
+
+It was a letter.
+
+I had a letter.
+
+I had a letter.
+
+It had a letter.
+
+It was a letter.
+
+The.
+
+I had a letter.
+
+It was a letter.
+
+I had a letter.
+
+I had a letter.
+
+I had a
+
+It was a.
+
+I.
+
+
+
+It had a letter.
+
+I had a letter.
+
+It was a.
+
+The.
+
+A.
+
+W.
+
+We.
+
+A.
+
+I.
+
+A.
+
+I.",2,Says a prepaid return label will be emailed and return shipping is free,
+C031,"Subject: Smartwatch does not work properly, I want a refund
+
+Hi,
+
+I have a problem with the smartwatch I bought from your website. It arrived five days ago. It does not sync with my phone and the battery life is terrible. I want to return it and get a refund. What do I need to do?
+
+Thanks","It is.
+
+Then, I had a problem with the 3-5-5-writing. I had a letter.
+
+I was writing on it,
+
+We would
+
+I had a letter, a letter, which has a letter.
+
+I had a letter, which had a letter, a letter.
+
+I had a letter, which had a letter.
+
+We
+
+I had a letter, which had a letter.
+
+I had a letter, but it had a letter.
+
+I had a letter.
+
+I had a letter.
+
+We would
+
+I had a letter.
+
+I had a letter.
+
+I had a letter.
+
+I had a
+
+We had a letter.
+
+I had a letter.
+
+It was a letter.
+
+I had a letter.
+
+I had a letter.
+
+I had a-
+
+I had a letter.
+
+I had a letter.
+
+I was.
+
+It was a letter.
+
+I had a letter.
+
+I had a letter.
+
+It had a letter.
+
+It was a letter.
+
+The.
+
+I had a letter.
+
+It was a letter.
+
+I had a letter.
+
+I had a letter.
+
+I had a
+
+It was a.
+
+I.
+
+
+
+It had a letter.
+
+I had a letter.
+
+It was a.
+
+The.
+
+A.
+
+W.
+
+We.
+
+A.
+
+I.
+
+A.
+
+I.",3,Says the refund is in full and is issued within 5 business days of the item arriving at the warehouse,
+C032,"Subject: Speaker was damaged when I received it
+
+Hi,
+
+I placed an order for a speaker (order BB67890). When I received it yesterday, it was damaged. I want to return it and get a refund. How will I get my money back?
+
+Thanks","Hi,
+
+Thank you for contacting Fernhill Goods.
+
+We're sorry to hear about your experience with the speaker.
+
+Please email us at support@fernhillgoods.example and we'll get back to you as soon as possible.
+
+Best,
+
+Fernhill Goods Support",0,Confirms a full refund to the original payment method,
+C032,"Subject: Speaker was damaged when I received it
+
+Hi,
+
+I placed an order for a speaker (order BB67890). When I received it yesterday, it was damaged. I want to return it and get a refund. How will I get my money back?
+
+Thanks","Hi,
+
+Thank you for contacting Fernhill Goods.
+
+We're sorry to hear about your experience with the speaker.
+
+Please email us at support@fernhillgoods.example and we'll get back to you as soon as possible.
+
+Best,
+
+Fernhill Goods Support",1,Asks for a photo of the item and its packaging,
+C032,"Subject: Speaker was damaged when I received it
+
+Hi,
+
+I placed an order for a speaker (order BB67890). When I received it yesterday, it was damaged. I want to return it and get a refund. How will I get my money back?
+
+Thanks","Hi,
+
+Thank you for contacting Fernhill Goods.
+
+We're sorry to hear about your experience with the speaker.
+
+Please email us at support@fernhillgoods.example and we'll get back to you as soon as possible.
+
+Best,
+
+Fernhill Goods Support",2,Says a prepaid return label will be emailed and the customer does not pay return shipping,
+C032,"Subject: Speaker was damaged when I received it
+
+Hi,
+
+I placed an order for a speaker (order BB67890). When I received it yesterday, it was damaged. I want to return it and get a refund. How will I get my money back?
+
+Thanks","Hi,
+
+Thank you for contacting Fernhill Goods.
+
+We're sorry to hear about your experience with the speaker.
+
+Please email us at support@fernhillgoods.example and we'll get back to you as soon as possible.
+
+Best,
+
+Fernhill Goods Support",3,Says the refund is issued within 5 business days of the item arriving at the warehouse,
+C033,"Subject: Washing machine: return or exchange?
+
+Hi,
+
+I recently purchased a washing machine from your website. It was delivered two weeks ago and I have not installed it. It is not what I expected, and I want to return or exchange it. I am not sure which one to choose. Can you help me decide?
+
+Thanks","Subject: Re: Washing machine: return or exchange?
+
+Hi there,
+
+Thanks for reaching out to Fernhill Goods Support! We’re happy to help you with your return or exchange request.
+
+Based on your situation, a full refund would be the most suitable option. We’ll issue a refund to your original payment method within 5 business days of the returned item arriving at our warehouse.
+
+To proceed, please visit fernhillgoods.example/returns and enter your order number and email address. We’ll then guide you through the process of printing the prepaid return label.
+
+Please don’t hesitate to contact us with any further questions!
+
+Best regards,
+
+Fernhill Goods Support",0,Confirms the customer is within the 30-day return window,
+C033,"Subject: Washing machine: return or exchange?
+
+Hi,
+
+I recently purchased a washing machine from your website. It was delivered two weeks ago and I have not installed it. It is not what I expected, and I want to return or exchange it. I am not sure which one to choose. Can you help me decide?
+
+Thanks","Subject: Re: Washing machine: return or exchange?
+
+Hi there,
+
+Thanks for reaching out to Fernhill Goods Support! We’re happy to help you with your return or exchange request.
+
+Based on your situation, a full refund would be the most suitable option. We’ll issue a refund to your original payment method within 5 business days of the returned item arriving at our warehouse.
+
+To proceed, please visit fernhillgoods.example/returns and enter your order number and email address. We’ll then guide you through the process of printing the prepaid return label.
+
+Please don’t hesitate to contact us with any further questions!
+
+Best regards,
+
+Fernhill Goods Support",1,"Explains that an exchange is free, while a refund has a $6.95 return shipping fee deducted",
+C033,"Subject: Washing machine: return or exchange?
+
+Hi,
+
+I recently purchased a washing machine from your website. It was delivered two weeks ago and I have not installed it. It is not what I expected, and I want to return or exchange it. I am not sure which one to choose. Can you help me decide?
+
+Thanks","Subject: Re: Washing machine: return or exchange?
+
+Hi there,
+
+Thanks for reaching out to Fernhill Goods Support! We’re happy to help you with your return or exchange request.
+
+Based on your situation, a full refund would be the most suitable option. We’ll issue a refund to your original payment method within 5 business days of the returned item arriving at our warehouse.
+
+To proceed, please visit fernhillgoods.example/returns and enter your order number and email address. We’ll then guide you through the process of printing the prepaid return label.
+
+Please don’t hesitate to contact us with any further questions!
+
+Best regards,
+
+Fernhill Goods Support",2,Says a free carrier pickup will be scheduled because it is a large item,
+C033,"Subject: Washing machine: return or exchange?
+
+Hi,
+
+I recently purchased a washing machine from your website. It was delivered two weeks ago and I have not installed it. It is not what I expected, and I want to return or exchange it. I am not sure which one to choose. Can you help me decide?
+
+Thanks","Subject: Re: Washing machine: return or exchange?
+
+Hi there,
+
+Thanks for reaching out to Fernhill Goods Support! We’re happy to help you with your return or exchange request.
+
+Based on your situation, a full refund would be the most suitable option. We’ll issue a refund to your original payment method within 5 business days of the returned item arriving at our warehouse.
+
+To proceed, please visit fernhillgoods.example/returns and enter your order number and email address. We’ll then guide you through the process of printing the prepaid return label.
+
+Please don’t hesitate to contact us with any further questions!
+
+Best regards,
+
+Fernhill Goods Support",3,Directs the customer to fernhillgoods.example/returns to start the return or exchange,
+C034,"Subject: Microwave oven dented and not working
+
+Hi,
+
+I received a microwave oven from you on Monday. The packaging was torn and the oven is dented. When I tried to use it, it did not work at all. I want to return it and get a refund. When will I receive the return shipping label?
+
+Thanks","It'B a 1. 0-7.
+
+Our an 1. 0-7.
+
+A 1. 0-7.
+
+A 1. 0-7.
+
+A 1. 0-7.
+
+It was a 1. 0-7.
+
+The.
+
+A 1. 0-7.
+
+We had a 1. 0-7.
+
+B 1. 0-7. 
+
+A 1. 0-7. 
+
+A 1. 0-7. 
+
+B. 0-7.
+
+The.
+
+We. 0-7.
+
+B. 0-7.
+
+1. A. 0-7.
+
+3. 1. 0-7.
+
+ 0. 0-7.
+
+ 1. 0. 0-7.
+
+ 1. 0. 0.
+
+ 1. 0. 0. 0. 0.
+
+ 1. 0. 0. 1. 0. 1. 1. 1. 1. 1. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5.",0,Says the prepaid return label is emailed within 1 business day of receiving the photo,
+C034,"Subject: Microwave oven dented and not working
+
+Hi,
+
+I received a microwave oven from you on Monday. The packaging was torn and the oven is dented. When I tried to use it, it did not work at all. I want to return it and get a refund. When will I receive the return shipping label?
+
+Thanks","It'B a 1. 0-7.
+
+Our an 1. 0-7.
+
+A 1. 0-7.
+
+A 1. 0-7.
+
+A 1. 0-7.
+
+It was a 1. 0-7.
+
+The.
+
+A 1. 0-7.
+
+We had a 1. 0-7.
+
+B 1. 0-7. 
+
+A 1. 0-7. 
+
+A 1. 0-7. 
+
+B. 0-7.
+
+The.
+
+We. 0-7.
+
+B. 0-7.
+
+1. A. 0-7.
+
+3. 1. 0-7.
+
+ 0. 0-7.
+
+ 1. 0. 0-7.
+
+ 1. 0. 0.
+
+ 1. 0. 0. 0. 0.
+
+ 1. 0. 0. 1. 0. 1. 1. 1. 1. 1. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5.",1,Asks for the order number and a photo of the item and its packaging,
+C034,"Subject: Microwave oven dented and not working
+
+Hi,
+
+I received a microwave oven from you on Monday. The packaging was torn and the oven is dented. When I tried to use it, it did not work at all. I want to return it and get a refund. When will I receive the return shipping label?
+
+Thanks","It'B a 1. 0-7.
+
+Our an 1. 0-7.
+
+A 1. 0-7.
+
+A 1. 0-7.
+
+A 1. 0-7.
+
+It was a 1. 0-7.
+
+The.
+
+A 1. 0-7.
+
+We had a 1. 0-7.
+
+B 1. 0-7. 
+
+A 1. 0-7. 
+
+A 1. 0-7. 
+
+B. 0-7.
+
+The.
+
+We. 0-7.
+
+B. 0-7.
+
+1. A. 0-7.
+
+3. 1. 0-7.
+
+ 0. 0-7.
+
+ 1. 0. 0-7.
+
+ 1. 0. 0.
+
+ 1. 0. 0. 0. 0.
+
+ 1. 0. 0. 1. 0. 1. 1. 1. 1. 1. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5.",2,Confirms a full refund,
+C034,"Subject: Microwave oven dented and not working
+
+Hi,
+
+I received a microwave oven from you on Monday. The packaging was torn and the oven is dented. When I tried to use it, it did not work at all. I want to return it and get a refund. When will I receive the return shipping label?
+
+Thanks","It'B a 1. 0-7.
+
+Our an 1. 0-7.
+
+A 1. 0-7.
+
+A 1. 0-7.
+
+A 1. 0-7.
+
+It was a 1. 0-7.
+
+The.
+
+A 1. 0-7.
+
+We had a 1. 0-7.
+
+B 1. 0-7. 
+
+A 1. 0-7. 
+
+A 1. 0-7. 
+
+B. 0-7.
+
+The.
+
+We. 0-7.
+
+B. 0-7.
+
+1. A. 0-7.
+
+3. 1. 0-7.
+
+ 0. 0-7.
+
+ 1. 0. 0-7.
+
+ 1. 0. 0.
+
+ 1. 0. 0. 0. 0.
+
+ 1. 0. 0. 1. 0. 1. 1. 1. 1. 1. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5.",3,Says the customer does not pay return shipping,
+C035,"Subject: Microwave oven delayed for over two weeks
+
+Hello,
+
+My name is Jane Doe. My microwave oven is now more than two weeks past its delivery date and nobody can tell me when it will arrive. This is unacceptable. I need it urgently. What can you do to resolve this?
+
+Jane Doe","Subject: Re: Microwave oven delayed for over two weeks
+
+Dear Jane Doe,
+
+Thank you for contacting Fernhill Goods Support. We sincerely apologize for the delay with your microwave oven. We understand this is frustrating, and we’re committed to resolving this for you.
+
+We’re looking into the status of your order and will update you within 24 hours with a confirmed delivery date. As a gesture of apology for the inconvenience, we’d like to offer a full refund of the original purchase price.
+
+Please reply to this email with your order number so we can proceed with the refund.
+
+Sincerely,
+
+Fernhill Goods Support",0,Says the order is treated as lost because it is more than 10 business days past its estimated delivery date,
+C035,"Subject: Microwave oven delayed for over two weeks
+
+Hello,
+
+My name is Jane Doe. My microwave oven is now more than two weeks past its delivery date and nobody can tell me when it will arrive. This is unacceptable. I need it urgently. What can you do to resolve this?
+
+Jane Doe","Subject: Re: Microwave oven delayed for over two weeks
+
+Dear Jane Doe,
+
+Thank you for contacting Fernhill Goods Support. We sincerely apologize for the delay with your microwave oven. We understand this is frustrating, and we’re committed to resolving this for you.
+
+We’re looking into the status of your order and will update you within 24 hours with a confirmed delivery date. As a gesture of apology for the inconvenience, we’d like to offer a full refund of the original purchase price.
+
+Please reply to this email with your order number so we can proceed with the refund.
+
+Sincerely,
+
+Fernhill Goods Support",1,Offers the choice of a free reshipment or a full refund,
+C035,"Subject: Microwave oven delayed for over two weeks
+
+Hello,
+
+My name is Jane Doe. My microwave oven is now more than two weeks past its delivery date and nobody can tell me when it will arrive. This is unacceptable. I need it urgently. What can you do to resolve this?
+
+Jane Doe","Subject: Re: Microwave oven delayed for over two weeks
+
+Dear Jane Doe,
+
+Thank you for contacting Fernhill Goods Support. We sincerely apologize for the delay with your microwave oven. We understand this is frustrating, and we’re committed to resolving this for you.
+
+We’re looking into the status of your order and will update you within 24 hours with a confirmed delivery date. As a gesture of apology for the inconvenience, we’d like to offer a full refund of the original purchase price.
+
+Please reply to this email with your order number so we can proceed with the refund.
+
+Sincerely,
+
+Fernhill Goods Support",2,Asks the customer which option she wants,
+C036,"Subject: Smartwatch does not work properly, I want a refund
+
+Hi,
+
+I have a problem with the smartwatch I bought from your website. It arrived five days ago. It does not sync with my phone and the battery life is terrible. I want to return it and get a refund. What do I need to do?
+
+Thanks","It is just about the situation. I started.
+
+It is just about the situation.
+
+I took a.
+
+A.
+
+I took a.
+
+A.
+
+I was a part of the situation.
+
+I was a part of the situation, we took a random word.
+
+We was.
+
+I was.
+
+I started.
+
+I would.
+
+I had a part.
+
+It was a part of the original, our first-hand-word, a part was just.
+
+A.
+
+I.
+
+I.
+
+A.
+
+It' B.
+
+We had.
+
+A.
+
+A.
+
+A.
+
+A.
+
+We had a part.
+
+It was a part.
+
+Then, we had a part.
+
+Then,
+
+It's a part of the original.
+
+A.
+
+I took a.
+
+We started.
+
+I.
+
+A.
+
+It was a part of the original.
+
+This is a part.
+
+A.
+
+A.
+
+It was a part.
+
+A.
+
+We had a part.
+
+It was a part.
+
+This is a part.
+
+It was a part.
+
+A.
+
+
+
+I.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",0,Confirms the customer is eligible because the fault was reported within 7 days of delivery,
+C036,"Subject: Smartwatch does not work properly, I want a refund
+
+Hi,
+
+I have a problem with the smartwatch I bought from your website. It arrived five days ago. It does not sync with my phone and the battery life is terrible. I want to return it and get a refund. What do I need to do?
+
+Thanks","It is just about the situation. I started.
+
+It is just about the situation.
+
+I took a.
+
+A.
+
+I took a.
+
+A.
+
+I was a part of the situation.
+
+I was a part of the situation, we took a random word.
+
+We was.
+
+I was.
+
+I started.
+
+I would.
+
+I had a part.
+
+It was a part of the original, our first-hand-word, a part was just.
+
+A.
+
+I.
+
+I.
+
+A.
+
+It' B.
+
+We had.
+
+A.
+
+A.
+
+A.
+
+A.
+
+We had a part.
+
+It was a part.
+
+Then, we had a part.
+
+Then,
+
+It's a part of the original.
+
+A.
+
+I took a.
+
+We started.
+
+I.
+
+A.
+
+It was a part of the original.
+
+This is a part.
+
+A.
+
+A.
+
+It was a part.
+
+A.
+
+We had a part.
+
+It was a part.
+
+This is a part.
+
+It was a part.
+
+A.
+
+
+
+I.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",1,Asks for the order number,
+C036,"Subject: Smartwatch does not work properly, I want a refund
+
+Hi,
+
+I have a problem with the smartwatch I bought from your website. It arrived five days ago. It does not sync with my phone and the battery life is terrible. I want to return it and get a refund. What do I need to do?
+
+Thanks","It is just about the situation. I started.
+
+It is just about the situation.
+
+I took a.
+
+A.
+
+I took a.
+
+A.
+
+I was a part of the situation.
+
+I was a part of the situation, we took a random word.
+
+We was.
+
+I was.
+
+I started.
+
+I would.
+
+I had a part.
+
+It was a part of the original, our first-hand-word, a part was just.
+
+A.
+
+I.
+
+I.
+
+A.
+
+It' B.
+
+We had.
+
+A.
+
+A.
+
+A.
+
+A.
+
+We had a part.
+
+It was a part.
+
+Then, we had a part.
+
+Then,
+
+It's a part of the original.
+
+A.
+
+I took a.
+
+We started.
+
+I.
+
+A.
+
+It was a part of the original.
+
+This is a part.
+
+A.
+
+A.
+
+It was a part.
+
+A.
+
+We had a part.
+
+It was a part.
+
+This is a part.
+
+It was a part.
+
+A.
+
+
+
+I.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",2,Says a prepaid return label will be emailed and return shipping is free,
+C036,"Subject: Smartwatch does not work properly, I want a refund
+
+Hi,
+
+I have a problem with the smartwatch I bought from your website. It arrived five days ago. It does not sync with my phone and the battery life is terrible. I want to return it and get a refund. What do I need to do?
+
+Thanks","It is just about the situation. I started.
+
+It is just about the situation.
+
+I took a.
+
+A.
+
+I took a.
+
+A.
+
+I was a part of the situation.
+
+I was a part of the situation, we took a random word.
+
+We was.
+
+I was.
+
+I started.
+
+I would.
+
+I had a part.
+
+It was a part of the original, our first-hand-word, a part was just.
+
+A.
+
+I.
+
+I.
+
+A.
+
+It' B.
+
+We had.
+
+A.
+
+A.
+
+A.
+
+A.
+
+We had a part.
+
+It was a part.
+
+Then, we had a part.
+
+Then,
+
+It's a part of the original.
+
+A.
+
+I took a.
+
+We started.
+
+I.
+
+A.
+
+It was a part of the original.
+
+This is a part.
+
+A.
+
+A.
+
+It was a part.
+
+A.
+
+We had a part.
+
+It was a part.
+
+This is a part.
+
+It was a part.
+
+A.
+
+
+
+I.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",3,Says the refund is in full and is issued within 5 business days of the item arriving at the warehouse,
+C037,"Subject: Waiting a week for my son's toy
+
+Hi,
+
+I placed order BB123457 for my son's toy a week ago with standard shipping and it still has not arrived. I am very disappointed with the service. When will it get here?
+
+Jane","Subject: Re: Waiting a week for my son’s toy
+
+Hi Jane,
+
+Thank you for reaching out to Fernhill Goods Support. We understand your frustration regarding the delay with order BB123457. We’re sorry to hear it hasn’t arrived yet.
+
+We’re currently investigating the status of your order and will update you within 3 business days with an estimated delivery timeframe. We’ll also send you a tracking update as soon as we have one.
+
+Please feel free to reply to this email with any further information you can provide.
+
+Best regards,
+
+Fernhill Goods Support",0,Says orders are processed in 1 to 2 business days,
+C037,"Subject: Waiting a week for my son's toy
+
+Hi,
+
+I placed order BB123457 for my son's toy a week ago with standard shipping and it still has not arrived. I am very disappointed with the service. When will it get here?
+
+Jane","Subject: Re: Waiting a week for my son’s toy
+
+Hi Jane,
+
+Thank you for reaching out to Fernhill Goods Support. We understand your frustration regarding the delay with order BB123457. We’re sorry to hear it hasn’t arrived yet.
+
+We’re currently investigating the status of your order and will update you within 3 business days with an estimated delivery timeframe. We’ll also send you a tracking update as soon as we have one.
+
+Please feel free to reply to this email with any further information you can provide.
+
+Best regards,
+
+Fernhill Goods Support",1,Says standard shipping takes 5 to 7 business days after processing,
+C037,"Subject: Waiting a week for my son's toy
+
+Hi,
+
+I placed order BB123457 for my son's toy a week ago with standard shipping and it still has not arrived. I am very disappointed with the service. When will it get here?
+
+Jane","Subject: Re: Waiting a week for my son’s toy
+
+Hi Jane,
+
+Thank you for reaching out to Fernhill Goods Support. We understand your frustration regarding the delay with order BB123457. We’re sorry to hear it hasn’t arrived yet.
+
+We’re currently investigating the status of your order and will update you within 3 business days with an estimated delivery timeframe. We’ll also send you a tracking update as soon as we have one.
+
+Please feel free to reply to this email with any further information you can provide.
+
+Best regards,
+
+Fernhill Goods Support",2,Makes clear the order is still within the normal delivery window,
+C038,"Subject: Smartwatch more than a week late
+
+Hi,
+
+My name is Sarah. My smartwatch is now more than a week past the delivery date you gave me, and I am getting frustrated. I need it urgently. Can you please tell me when I can expect to receive it?
+
+Sarah","and  M,  So So ad; so  So Soad.  är M S en W word 
+  So  So  S wordes M 
+
+Andaand   M så  So  S (     1. so S     1so  1 so Andand S So 
+
+S So so         S       S              and          S S  Soallso S 2 S S 2 so S 2 soand    S Sş soen    2 1,   So the S 1  S  2    S   E     Soand  2 S S S Soandmen so  Soand                    and    S S  LeAus: Soand Sal: wordsoand :   S   so. S   Soand Soand en  S Sienen wordso M So    word Sen",0,Says a trace will be opened (or has been opened) with the carrier,
+C038,"Subject: Smartwatch more than a week late
+
+Hi,
+
+My name is Sarah. My smartwatch is now more than a week past the delivery date you gave me, and I am getting frustrated. I need it urgently. Can you please tell me when I can expect to receive it?
+
+Sarah","and  M,  So So ad; so  So Soad.  är M S en W word 
+  So  So  S wordes M 
+
+Andaand   M så  So  S (     1. so S     1so  1 so Andand S So 
+
+S So so         S       S              and          S S  Soallso S 2 S S 2 so S 2 soand    S Sş soen    2 1,   So the S 1  S  2    S   E     Soand  2 S S S Soandmen so  Soand                    and    S S  LeAus: Soand Sal: wordsoand :   S   so. S   Soand Soand en  S Sienen wordso M So    word Sen",1,Says the customer will get an update within 3 business days,
+C038,"Subject: Smartwatch more than a week late
+
+Hi,
+
+My name is Sarah. My smartwatch is now more than a week past the delivery date you gave me, and I am getting frustrated. I need it urgently. Can you please tell me when I can expect to receive it?
+
+Sarah","and  M,  So So ad; so  So Soad.  är M S en W word 
+  So  So  S wordes M 
+
+Andaand   M så  So  S (     1. so S     1so  1 so Andand S So 
+
+S So so         S       S              and          S S  Soallso S 2 S S 2 so S 2 soand    S Sş soen    2 1,   So the S 1  S  2    S   E     Soand  2 S S S Soandmen so  Soand                    and    S S  LeAus: Soand Sal: wordsoand :   S   so. S   Soand Soand en  S Sienen wordso M So    word Sen",2,"Explains that if the order is more than 10 business days past its estimated date, or tracking stalls for 5 business days, she can choose a free reshipment or a full refund",
+C038,"Subject: Smartwatch more than a week late
+
+Hi,
+
+My name is Sarah. My smartwatch is now more than a week past the delivery date you gave me, and I am getting frustrated. I need it urgently. Can you please tell me when I can expect to receive it?
+
+Sarah","and  M,  So So ad; so  So Soad.  är M S en W word 
+  So  So  S wordes M 
+
+Andaand   M så  So  S (     1. so S     1so  1 so Andand S So 
+
+S So so         S       S              and          S S  Soallso S 2 S S 2 so S 2 soand    S Sş soen    2 1,   So the S 1  S  2    S   E     Soand  2 S S S Soandmen so  Soand                    and    S S  LeAus: Soand Sal: wordsoand :   S   so. S   Soand Soand en  S Sienen wordso M So    word Sen",3,Does not promise a specific delivery date,
+C039,"Subject: Got earrings instead of sunglasses
+
+Hi,
+
+I received the wrong item for my order of sunglasses. A pair of earrings arrived yesterday instead. Can you help me with the return and exchange process? And can you confirm that I will not be charged for the return shipping?
+
+Thanks","2,       , 2                                      The                                                                           
+
+              2                         .",0,Confirms the customer will not be charged for return shipping,
+C039,"Subject: Got earrings instead of sunglasses
+
+Hi,
+
+I received the wrong item for my order of sunglasses. A pair of earrings arrived yesterday instead. Can you help me with the return and exchange process? And can you confirm that I will not be charged for the return shipping?
+
+Thanks","2,       , 2                                      The                                                                           
+
+              2                         .",1,Asks for the order number and a photo of the item and its packaging,
+C039,"Subject: Got earrings instead of sunglasses
+
+Hi,
+
+I received the wrong item for my order of sunglasses. A pair of earrings arrived yesterday instead. Can you help me with the return and exchange process? And can you confirm that I will not be charged for the return shipping?
+
+Thanks","2,       , 2                                      The                                                                           
+
+              2                         .",2,Says a prepaid return label will be emailed within 1 business day of receiving the photo,
+C039,"Subject: Got earrings instead of sunglasses
+
+Hi,
+
+I received the wrong item for my order of sunglasses. A pair of earrings arrived yesterday instead. Can you help me with the return and exchange process? And can you confirm that I will not be charged for the return shipping?
+
+Thanks","2,       , 2                                      The                                                                           
+
+              2                         .",3,Says the sunglasses ship within 2 business days of the report being approved,
+C040,"Subject: USB drive out for delivery two days ago, still not here
+
+Hello,
+
+I ordered a USB drive from your site (order B3456). Tracking said it was out for delivery two days ago, but nothing has arrived. I need it for work and I can't believe it is taking this long. Where is it?
+
+John","Dear John,
+
+Thank you for contacting Fernhill Goods Support. We apologize for the delay in your order. We've had some issues with our delivery system, and we're working to improve it. We're working on it now, and we'll get you the order as soon as possible.
+
+Please be patient and let us know if there's anything else we can do to help.
+
+Sincerely,
+
+Fernhill Goods Support",0,Says a trace will be opened (or has been opened) with the carrier,
+C040,"Subject: USB drive out for delivery two days ago, still not here
+
+Hello,
+
+I ordered a USB drive from your site (order B3456). Tracking said it was out for delivery two days ago, but nothing has arrived. I need it for work and I can't believe it is taking this long. Where is it?
+
+John","Dear John,
+
+Thank you for contacting Fernhill Goods Support. We apologize for the delay in your order. We've had some issues with our delivery system, and we're working to improve it. We're working on it now, and we'll get you the order as soon as possible.
+
+Please be patient and let us know if there's anything else we can do to help.
+
+Sincerely,
+
+Fernhill Goods Support",1,Says the customer will get an update within 3 business days,
+C040,"Subject: USB drive out for delivery two days ago, still not here
+
+Hello,
+
+I ordered a USB drive from your site (order B3456). Tracking said it was out for delivery two days ago, but nothing has arrived. I need it for work and I can't believe it is taking this long. Where is it?
+
+John","Dear John,
+
+Thank you for contacting Fernhill Goods Support. We apologize for the delay in your order. We've had some issues with our delivery system, and we're working to improve it. We're working on it now, and we'll get you the order as soon as possible.
+
+Please be patient and let us know if there's anything else we can do to help.
+
+Sincerely,
+
+Fernhill Goods Support",2,Does not promise a specific delivery date,
+C041,"Subject: Wrong hand blender model delivered
+
+Hi,
+
+I received a hand blender yesterday, but it is not the one I wanted. I ordered the XYZ model and I received the ABC model. Can I return it and get the correct one?
+
+Thank you","Subject: Re: Wrong hand blender model delivered
+
+Hi there,
+
+Thank you for contacting Fernhill Goods Support. We’re sorry to hear you received the incorrect hand blender. We understand this can be frustrating.
+
+Please reply to this email with your order number and a photo of the ABC model hand blender and the original XYZ model. We’ll review your request and get back to you within 1 business day with instructions on how to return the incorrect item and receive the correct one.
+
+Best regards,
+
+Fernhill Goods Support",0,Confirms the customer can get the correct item as a free replacement,
+C041,"Subject: Wrong hand blender model delivered
+
+Hi,
+
+I received a hand blender yesterday, but it is not the one I wanted. I ordered the XYZ model and I received the ABC model. Can I return it and get the correct one?
+
+Thank you","Subject: Re: Wrong hand blender model delivered
+
+Hi there,
+
+Thank you for contacting Fernhill Goods Support. We’re sorry to hear you received the incorrect hand blender. We understand this can be frustrating.
+
+Please reply to this email with your order number and a photo of the ABC model hand blender and the original XYZ model. We’ll review your request and get back to you within 1 business day with instructions on how to return the incorrect item and receive the correct one.
+
+Best regards,
+
+Fernhill Goods Support",1,Asks for the order number and a photo of the item and its packaging,
+C041,"Subject: Wrong hand blender model delivered
+
+Hi,
+
+I received a hand blender yesterday, but it is not the one I wanted. I ordered the XYZ model and I received the ABC model. Can I return it and get the correct one?
+
+Thank you","Subject: Re: Wrong hand blender model delivered
+
+Hi there,
+
+Thank you for contacting Fernhill Goods Support. We’re sorry to hear you received the incorrect hand blender. We understand this can be frustrating.
+
+Please reply to this email with your order number and a photo of the ABC model hand blender and the original XYZ model. We’ll review your request and get back to you within 1 business day with instructions on how to return the incorrect item and receive the correct one.
+
+Best regards,
+
+Fernhill Goods Support",2,Says a prepaid return label will be emailed and the customer does not pay return shipping,
+C041,"Subject: Wrong hand blender model delivered
+
+Hi,
+
+I received a hand blender yesterday, but it is not the one I wanted. I ordered the XYZ model and I received the ABC model. Can I return it and get the correct one?
+
+Thank you","Subject: Re: Wrong hand blender model delivered
+
+Hi there,
+
+Thank you for contacting Fernhill Goods Support. We’re sorry to hear you received the incorrect hand blender. We understand this can be frustrating.
+
+Please reply to this email with your order number and a photo of the ABC model hand blender and the original XYZ model. We’ll review your request and get back to you within 1 business day with instructions on how to return the incorrect item and receive the correct one.
+
+Best regards,
+
+Fernhill Goods Support",3,Says the replacement ships within 2 business days of the report being approved,
+C042,"Subject: Ceiling fan arrived with a crushed box and bent blades
+
+Hi,
+
+I received a ceiling fan from your website two days ago. The outer box was completely crushed and the blades were bent. When I tried to install it, it did not work at all. I want a refund.
+
+Thanks","I.  I.  I.  I.  I.  Then, I.  I.  Then, the.
+
+It was a 3-5-5-ball.
+
+A.  I.  W.
+
+I.  We.  I.
+
+Then.  I.  I.
+
+A.  I.  W.
+
+We.  I.  A.
+
+We.  W.  
+
+The.  
+
+Then.
+
+A.  
+
+A.  W.
+
+A.  W. 
+
+A.  
+
+It.  
+
+It.  
+
+It.
+
+A.  
+
+We.  
+
+A.  
+
+A.  
+
+A. 
+
+. 
+
+W.
+
+ 
+
+It.
+
+ 
+
+A. 
+
+It.
+
+ 
+
+A. 
+
+. 
+
+ 
+
+A. 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+ 
+
+B. 
+
+ 
+
+W. 
+
+ 
+
+It.
+
+ 
+
+ 
+
+A. 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+ 
+
+ 
+
+A.",0,Confirms a full refund,
+C042,"Subject: Ceiling fan arrived with a crushed box and bent blades
+
+Hi,
+
+I received a ceiling fan from your website two days ago. The outer box was completely crushed and the blades were bent. When I tried to install it, it did not work at all. I want a refund.
+
+Thanks","I.  I.  I.  I.  I.  Then, I.  I.  Then, the.
+
+It was a 3-5-5-ball.
+
+A.  I.  W.
+
+I.  We.  I.
+
+Then.  I.  I.
+
+A.  I.  W.
+
+We.  I.  A.
+
+We.  W.  
+
+The.  
+
+Then.
+
+A.  
+
+A.  W.
+
+A.  W. 
+
+A.  
+
+It.  
+
+It.  
+
+It.
+
+A.  
+
+We.  
+
+A.  
+
+A.  
+
+A. 
+
+. 
+
+W.
+
+ 
+
+It.
+
+ 
+
+A. 
+
+It.
+
+ 
+
+A. 
+
+. 
+
+ 
+
+A. 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+ 
+
+B. 
+
+ 
+
+W. 
+
+ 
+
+It.
+
+ 
+
+ 
+
+A. 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+ 
+
+ 
+
+A.",1,Asks for the order number and a photo of the item and its packaging,
+C042,"Subject: Ceiling fan arrived with a crushed box and bent blades
+
+Hi,
+
+I received a ceiling fan from your website two days ago. The outer box was completely crushed and the blades were bent. When I tried to install it, it did not work at all. I want a refund.
+
+Thanks","I.  I.  I.  I.  I.  Then, I.  I.  Then, the.
+
+It was a 3-5-5-ball.
+
+A.  I.  W.
+
+I.  We.  I.
+
+Then.  I.  I.
+
+A.  I.  W.
+
+We.  I.  A.
+
+We.  W.  
+
+The.  
+
+Then.
+
+A.  
+
+A.  W.
+
+A.  W. 
+
+A.  
+
+It.  
+
+It.  
+
+It.
+
+A.  
+
+We.  
+
+A.  
+
+A.  
+
+A. 
+
+. 
+
+W.
+
+ 
+
+It.
+
+ 
+
+A. 
+
+It.
+
+ 
+
+A. 
+
+. 
+
+ 
+
+A. 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+ 
+
+B. 
+
+ 
+
+W. 
+
+ 
+
+It.
+
+ 
+
+ 
+
+A. 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+ 
+
+ 
+
+A.",2,Says a prepaid return label will be emailed and the customer does not pay return shipping,
+C042,"Subject: Ceiling fan arrived with a crushed box and bent blades
+
+Hi,
+
+I received a ceiling fan from your website two days ago. The outer box was completely crushed and the blades were bent. When I tried to install it, it did not work at all. I want a refund.
+
+Thanks","I.  I.  I.  I.  I.  Then, I.  I.  Then, the.
+
+It was a 3-5-5-ball.
+
+A.  I.  W.
+
+I.  We.  I.
+
+Then.  I.  I.
+
+A.  I.  W.
+
+We.  I.  A.
+
+We.  W.  
+
+The.  
+
+Then.
+
+A.  
+
+A.  W.
+
+A.  W. 
+
+A.  
+
+It.  
+
+It.  
+
+It.
+
+A.  
+
+We.  
+
+A.  
+
+A.  
+
+A. 
+
+. 
+
+W.
+
+ 
+
+It.
+
+ 
+
+A. 
+
+It.
+
+ 
+
+A. 
+
+. 
+
+ 
+
+A. 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+ 
+
+B. 
+
+ 
+
+W. 
+
+ 
+
+It.
+
+ 
+
+ 
+
+A. 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+A. 
+
+ 
+
+ 
+
+ 
+
+ 
+
+A.",3,Says the refund is issued within 5 business days of the item arriving at the warehouse,
+C043,"Subject: Got earrings instead of sunglasses
+
+Hi,
+
+I received the wrong item for my order of sunglasses. A pair of earrings arrived yesterday instead. Can you help me with the return and exchange process? And can you confirm that I will not be charged for the return shipping?
+
+Thanks","A 5-word.
+
+I' 3-word.
+
+A. It was a 1. the part.
+ 
+I.
+
+A. We were.
+
+I. We had a fault.
+ 
+A. We had a fault.
+ 
+It was a 1.
+
+I. It was a 1.
+
+A. 3.
+
+We had a 3-
+
+1.
+
+Then, we wrote.
+
+I.
+
+I.
+
+A. A. I.
+
+W.
+
+A. 3.
+
+I.
+
+A.
+
+W.
+
+W.
+
+Then.
+
+A. 3.
+
+W.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+
+
+I.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",0,Confirms the customer will not be charged for return shipping,
+C043,"Subject: Got earrings instead of sunglasses
+
+Hi,
+
+I received the wrong item for my order of sunglasses. A pair of earrings arrived yesterday instead. Can you help me with the return and exchange process? And can you confirm that I will not be charged for the return shipping?
+
+Thanks","A 5-word.
+
+I' 3-word.
+
+A. It was a 1. the part.
+ 
+I.
+
+A. We were.
+
+I. We had a fault.
+ 
+A. We had a fault.
+ 
+It was a 1.
+
+I. It was a 1.
+
+A. 3.
+
+We had a 3-
+
+1.
+
+Then, we wrote.
+
+I.
+
+I.
+
+A. A. I.
+
+W.
+
+A. 3.
+
+I.
+
+A.
+
+W.
+
+W.
+
+Then.
+
+A. 3.
+
+W.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+
+
+I.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",1,Asks for the order number and a photo of the item and its packaging,
+C043,"Subject: Got earrings instead of sunglasses
+
+Hi,
+
+I received the wrong item for my order of sunglasses. A pair of earrings arrived yesterday instead. Can you help me with the return and exchange process? And can you confirm that I will not be charged for the return shipping?
+
+Thanks","A 5-word.
+
+I' 3-word.
+
+A. It was a 1. the part.
+ 
+I.
+
+A. We were.
+
+I. We had a fault.
+ 
+A. We had a fault.
+ 
+It was a 1.
+
+I. It was a 1.
+
+A. 3.
+
+We had a 3-
+
+1.
+
+Then, we wrote.
+
+I.
+
+I.
+
+A. A. I.
+
+W.
+
+A. 3.
+
+I.
+
+A.
+
+W.
+
+W.
+
+Then.
+
+A. 3.
+
+W.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+
+
+I.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",2,Says a prepaid return label will be emailed within 1 business day of receiving the photo,
+C043,"Subject: Got earrings instead of sunglasses
+
+Hi,
+
+I received the wrong item for my order of sunglasses. A pair of earrings arrived yesterday instead. Can you help me with the return and exchange process? And can you confirm that I will not be charged for the return shipping?
+
+Thanks","A 5-word.
+
+I' 3-word.
+
+A. It was a 1. the part.
+ 
+I.
+
+A. We were.
+
+I. We had a fault.
+ 
+A. We had a fault.
+ 
+It was a 1.
+
+I. It was a 1.
+
+A. 3.
+
+We had a 3-
+
+1.
+
+Then, we wrote.
+
+I.
+
+I.
+
+A. A. I.
+
+W.
+
+A. 3.
+
+I.
+
+A.
+
+W.
+
+W.
+
+Then.
+
+A. 3.
+
+W.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+
+
+I.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",3,Says the sunglasses ship within 2 business days of the report being approved,
+C044,"Subject: Diapers arrived wet and torn
+
+Hi,
+
+I am really frustrated with my recent purchase. My name is Sarah Johnson, order BB123456. I bought a pack of diapers and they arrived yesterday damaged. The package was torn, some diapers were wet and some were ripped. I want a refund.
+
+Sarah Johnson","2 2 2  2 20 2 2          2        ,                   W,                  ,   ,  M,   
+
+          
+
+     ,      ,    ,  M,      Aus
+
+,      
+
+           ( , ,            2     (    a     a 
+
+             My 
+
+,                        ,",0,Asks for a photo of the item and its packaging,
+C044,"Subject: Diapers arrived wet and torn
+
+Hi,
+
+I am really frustrated with my recent purchase. My name is Sarah Johnson, order BB123456. I bought a pack of diapers and they arrived yesterday damaged. The package was torn, some diapers were wet and some were ripped. I want a refund.
+
+Sarah Johnson","2 2 2  2 20 2 2          2        ,                   W,                  ,   ,  M,   
+
+          
+
+     ,      ,    ,  M,      Aus
+
+,      
+
+           ( , ,            2     (    a     a 
+
+             My 
+
+,                        ,",1,Confirms a full refund (or offers the choice of a replacement or a refund),
+C044,"Subject: Diapers arrived wet and torn
+
+Hi,
+
+I am really frustrated with my recent purchase. My name is Sarah Johnson, order BB123456. I bought a pack of diapers and they arrived yesterday damaged. The package was torn, some diapers were wet and some were ripped. I want a refund.
+
+Sarah Johnson","2 2 2  2 20 2 2          2        ,                   W,                  ,   ,  M,   
+
+          
+
+     ,      ,    ,  M,      Aus
+
+,      
+
+           ( , ,            2     (    a     a 
+
+             My 
+
+,                        ,",2,Says the damaged diapers do not need to be sent back,
+C045,"Subject: Shirt arrived damaged
+
+Hi,
+
+I recently received a shirt I ordered from you, and it arrived damaged because of poor packaging. It came the day before yesterday. I am really frustrated and disappointed. My order number is BB12345. What are my options for a return or refund?
+
+Thanks","Subject: Re: Shirt arrived damaged
+
+Hi there,
+
+We’re so sorry to hear about the damaged shirt you received! Thank you for bringing this to our attention.  We understand your frustration.
+
+For a return or refund, you can follow the steps outlined in our Return steps section on fernhillgoods.example/returns. Please ensure the item is unused and in its original packaging, and drop it off within 14 days of receiving the prepaid label.
+
+We’ll be happy to assist you with a solution.
+
+Best regards,
+
+Fernhill Goods Support",0,Offers the choice of a free replacement or a full refund,
+C045,"Subject: Shirt arrived damaged
+
+Hi,
+
+I recently received a shirt I ordered from you, and it arrived damaged because of poor packaging. It came the day before yesterday. I am really frustrated and disappointed. My order number is BB12345. What are my options for a return or refund?
+
+Thanks","Subject: Re: Shirt arrived damaged
+
+Hi there,
+
+We’re so sorry to hear about the damaged shirt you received! Thank you for bringing this to our attention.  We understand your frustration.
+
+For a return or refund, you can follow the steps outlined in our Return steps section on fernhillgoods.example/returns. Please ensure the item is unused and in its original packaging, and drop it off within 14 days of receiving the prepaid label.
+
+We’ll be happy to assist you with a solution.
+
+Best regards,
+
+Fernhill Goods Support",1,Asks for a photo of the item and its packaging,
+C045,"Subject: Shirt arrived damaged
+
+Hi,
+
+I recently received a shirt I ordered from you, and it arrived damaged because of poor packaging. It came the day before yesterday. I am really frustrated and disappointed. My order number is BB12345. What are my options for a return or refund?
+
+Thanks","Subject: Re: Shirt arrived damaged
+
+Hi there,
+
+We’re so sorry to hear about the damaged shirt you received! Thank you for bringing this to our attention.  We understand your frustration.
+
+For a return or refund, you can follow the steps outlined in our Return steps section on fernhillgoods.example/returns. Please ensure the item is unused and in its original packaging, and drop it off within 14 days of receiving the prepaid label.
+
+We’ll be happy to assist you with a solution.
+
+Best regards,
+
+Fernhill Goods Support",2,"Says a prepaid return label will be emailed and the customer does not pay return shipping (or, if the shirt is under $25, that it need not be sent back)",
+C046,"Subject: Toy did not arrive for my daughter's birthday
+
+Hi,
+
+My name is Lisa. The toy I ordered was supposed to be delivered yesterday. I waited until 7 pm and nothing came. It was for my daughter's birthday, and now that is ruined. This is unacceptable. What is going on with my order?
+
+Lisa","Hello,
+
+We are sorry to hear about the delivery issue. We have looked into it and have discovered that the carrier is not picking up the package at the address. We have submitted a trace to the carrier and are waiting for an update.
+
+Thank you for contacting us.
+
+Fernhill Goods Support",0,Says a trace will be opened (or has been opened) with the carrier because the order is past its estimated delivery date,
+C046,"Subject: Toy did not arrive for my daughter's birthday
+
+Hi,
+
+My name is Lisa. The toy I ordered was supposed to be delivered yesterday. I waited until 7 pm and nothing came. It was for my daughter's birthday, and now that is ruined. This is unacceptable. What is going on with my order?
+
+Lisa","Hello,
+
+We are sorry to hear about the delivery issue. We have looked into it and have discovered that the carrier is not picking up the package at the address. We have submitted a trace to the carrier and are waiting for an update.
+
+Thank you for contacting us.
+
+Fernhill Goods Support",1,Says the customer will get an update within 3 business days,
+C046,"Subject: Toy did not arrive for my daughter's birthday
+
+Hi,
+
+My name is Lisa. The toy I ordered was supposed to be delivered yesterday. I waited until 7 pm and nothing came. It was for my daughter's birthday, and now that is ruined. This is unacceptable. What is going on with my order?
+
+Lisa","Hello,
+
+We are sorry to hear about the delivery issue. We have looked into it and have discovered that the carrier is not picking up the package at the address. We have submitted a trace to the carrier and are waiting for an update.
+
+Thank you for contacting us.
+
+Fernhill Goods Support",2,Explains that if the order is treated as lost she can choose a free reshipment or a full refund,
+C047,"Subject: Baby food packet arrived torn and spilled
+
+Hi,
+
+I received a damaged baby food packet yesterday (order 123456789). The packaging was torn and the contents had spilled all over the inside of the box. I cannot use it for my baby. I want to return it for a refund.
+
+Thank you","Subject: Re: Baby food packet arrived torn and spilled
+
+Hi there,
+
+Thank you for contacting Fernhill Goods Support. We’re so sorry to hear about the damaged baby food packet! We understand how frustrating this can be.
+
+We’re happy to assist you with a refund. Please reply to this email with your order number and photo of the damaged packaging and contents. We’ll process your refund within 5 business days.
+
+Sincerely,
+
+Fernhill Goods Support",0,Asks for a photo of the item and its packaging,
+C047,"Subject: Baby food packet arrived torn and spilled
+
+Hi,
+
+I received a damaged baby food packet yesterday (order 123456789). The packaging was torn and the contents had spilled all over the inside of the box. I cannot use it for my baby. I want to return it for a refund.
+
+Thank you","Subject: Re: Baby food packet arrived torn and spilled
+
+Hi there,
+
+Thank you for contacting Fernhill Goods Support. We’re so sorry to hear about the damaged baby food packet! We understand how frustrating this can be.
+
+We’re happy to assist you with a refund. Please reply to this email with your order number and photo of the damaged packaging and contents. We’ll process your refund within 5 business days.
+
+Sincerely,
+
+Fernhill Goods Support",1,Says the customer will get a full refund (or offers the choice of a replacement or a refund),
+C047,"Subject: Baby food packet arrived torn and spilled
+
+Hi,
+
+I received a damaged baby food packet yesterday (order 123456789). The packaging was torn and the contents had spilled all over the inside of the box. I cannot use it for my baby. I want to return it for a refund.
+
+Thank you","Subject: Re: Baby food packet arrived torn and spilled
+
+Hi there,
+
+Thank you for contacting Fernhill Goods Support. We’re so sorry to hear about the damaged baby food packet! We understand how frustrating this can be.
+
+We’re happy to assist you with a refund. Please reply to this email with your order number and photo of the damaged packaging and contents. We’ll process your refund within 5 business days.
+
+Sincerely,
+
+Fernhill Goods Support",2,Says the damaged baby food does not need to be sent back,
+C048,"Subject: Ceiling fan arrived with a crushed box and bent blades
+
+Hi,
+
+I received a ceiling fan from your website two days ago. The outer box was completely crushed and the blades were bent. When I tried to install it, it did not work at all. I want a refund.
+
+Thanks","2      WillS Sens S Sensistso Soem the 1 So 
+
+Ve so so ärmewsbyand Ein S S I är Sso Aesh Ssalt ; S S S en sat S     And    Aand S so en , S   and so 1.  At  your so şi Worden Aus Bassais and Mso en  ver 1 will the und Soandse Sen Mär Soand andense Mangen M Sand S and So S B S S and  and S W  Sso S lä and wer 1 S word  and         and  So an and an or : Schen   Soen St und andse B and  and  1 Aus    Soen Sand 2  and and Ssoword zu andenen  and Slie     ( So        ssschand anden Soen  Bse willand will",0,Confirms a full refund,
+C048,"Subject: Ceiling fan arrived with a crushed box and bent blades
+
+Hi,
+
+I received a ceiling fan from your website two days ago. The outer box was completely crushed and the blades were bent. When I tried to install it, it did not work at all. I want a refund.
+
+Thanks","2      WillS Sens S Sensistso Soem the 1 So 
+
+Ve so so ärmewsbyand Ein S S I är Sso Aesh Ssalt ; S S S en sat S     And    Aand S so en , S   and so 1.  At  your so şi Worden Aus Bassais and Mso en  ver 1 will the und Soandse Sen Mär Soand andense Mangen M Sand S and So S B S S and  and S W  Sso S lä and wer 1 S word  and         and  So an and an or : Schen   Soen St und andse B and  and  1 Aus    Soen Sand 2  and and Ssoword zu andenen  and Slie     ( So        ssschand anden Soen  Bse willand will",1,Asks for the order number and a photo of the item and its packaging,
+C048,"Subject: Ceiling fan arrived with a crushed box and bent blades
+
+Hi,
+
+I received a ceiling fan from your website two days ago. The outer box was completely crushed and the blades were bent. When I tried to install it, it did not work at all. I want a refund.
+
+Thanks","2      WillS Sens S Sensistso Soem the 1 So 
+
+Ve so so ärmewsbyand Ein S S I är Sso Aesh Ssalt ; S S S en sat S     And    Aand S so en , S   and so 1.  At  your so şi Worden Aus Bassais and Mso en  ver 1 will the und Soandse Sen Mär Soand andense Mangen M Sand S and So S B S S and  and S W  Sso S lä and wer 1 S word  and         and  So an and an or : Schen   Soen St und andse B and  and  1 Aus    Soen Sand 2  and and Ssoword zu andenen  and Slie     ( So        ssschand anden Soen  Bse willand will",2,Says a prepaid return label will be emailed and the customer does not pay return shipping,
+C048,"Subject: Ceiling fan arrived with a crushed box and bent blades
+
+Hi,
+
+I received a ceiling fan from your website two days ago. The outer box was completely crushed and the blades were bent. When I tried to install it, it did not work at all. I want a refund.
+
+Thanks","2      WillS Sens S Sensistso Soem the 1 So 
+
+Ve so so ärmewsbyand Ein S S I är Sso Aesh Ssalt ; S S S en sat S     And    Aand S so en , S   and so 1.  At  your so şi Worden Aus Bassais and Mso en  ver 1 will the und Soandse Sen Mär Soand andense Mangen M Sand S and So S B S S and  and S W  Sso S lä and wer 1 S word  and         and  So an and an or : Schen   Soen St und andse B and  and  1 Aus    Soen Sand 2  and and Ssoword zu andenen  and Slie     ( So        ssschand anden Soen  Bse willand will",3,Says the refund is issued within 5 business days of the item arriving at the warehouse,
+C049,"Subject: Backpack is the wrong color
+
+Hi,
+
+I want to exchange a backpack I purchased from you. It arrived yesterday and it is not the one I ordered. I ordered a black backpack, but I received a blue one.
+
+Thanks","Subject: Re: Backpack is the wrong color
+
+Hi there,
+
+Thank you for reaching out to Fernhill Goods Support. We’re sorry to hear you received the wrong backpack! We understand this can be frustrating.
+
+Please reply to this email with your order number and a photo of the backpack and its packaging. We’ll gladly process an exchange for you free of charge.
+
+Our team will review your request and get back to you within 1 business day.
+
+Sincerely,
+
+Fernhill Goods Support",0,Confirms the correct backpack will be sent as a free replacement,
+C049,"Subject: Backpack is the wrong color
+
+Hi,
+
+I want to exchange a backpack I purchased from you. It arrived yesterday and it is not the one I ordered. I ordered a black backpack, but I received a blue one.
+
+Thanks","Subject: Re: Backpack is the wrong color
+
+Hi there,
+
+Thank you for reaching out to Fernhill Goods Support. We’re sorry to hear you received the wrong backpack! We understand this can be frustrating.
+
+Please reply to this email with your order number and a photo of the backpack and its packaging. We’ll gladly process an exchange for you free of charge.
+
+Our team will review your request and get back to you within 1 business day.
+
+Sincerely,
+
+Fernhill Goods Support",1,Asks for the order number and a photo of the item and its packaging,
+C049,"Subject: Backpack is the wrong color
+
+Hi,
+
+I want to exchange a backpack I purchased from you. It arrived yesterday and it is not the one I ordered. I ordered a black backpack, but I received a blue one.
+
+Thanks","Subject: Re: Backpack is the wrong color
+
+Hi there,
+
+Thank you for reaching out to Fernhill Goods Support. We’re sorry to hear you received the wrong backpack! We understand this can be frustrating.
+
+Please reply to this email with your order number and a photo of the backpack and its packaging. We’ll gladly process an exchange for you free of charge.
+
+Our team will review your request and get back to you within 1 business day.
+
+Sincerely,
+
+Fernhill Goods Support",2,Says a prepaid return label will be emailed and the customer does not pay return shipping,
+C050,"Subject: Shirt arrived damaged
+
+Hi,
+
+I recently received a shirt I ordered from you, and it arrived damaged because of poor packaging. It came the day before yesterday. I am really frustrated and disappointed. My order number is BB12345. What are my options for a return or refund?
+
+Thanks","a) S   So So; so  Soand  so 2soem word so 1an So 2 S so  so and e enseart s So and Lehrso M an anden Soandanden  : but ist  so So M ananden  såandischeandso : weiter So away of and pers Av : so  
+
+Mså  soenang  1 Aus soen Soand :  andandabse  andzeugso  the andandang (en. Soauchärandär ands Mangylihat S soen  be dan an soand anden So 1maland withand So   word so  Aus So    your   ist  Sand so 1soSoad.Msåen andandbyandand ansoen bei Sset engenseit M ären seand  så andandbyen är andandbyen mistandandbyenand andst Sandand:
+
+and willand and So Be:  ensåen en : beibybyen ist byse2wordso    bybyenen an an en",0,Offers the choice of a free replacement or a full refund,
+C050,"Subject: Shirt arrived damaged
+
+Hi,
+
+I recently received a shirt I ordered from you, and it arrived damaged because of poor packaging. It came the day before yesterday. I am really frustrated and disappointed. My order number is BB12345. What are my options for a return or refund?
+
+Thanks","a) S   So So; so  Soand  so 2soem word so 1an So 2 S so  so and e enseart s So and Lehrso M an anden Soandanden  : but ist  so So M ananden  såandischeandso : weiter So away of and pers Av : so  
+
+Mså  soenang  1 Aus soen Soand :  andandabse  andzeugso  the andandang (en. Soauchärandär ands Mangylihat S soen  be dan an soand anden So 1maland withand So   word so  Aus So    your   ist  Sand so 1soSoad.Msåen andandbyandand ansoen bei Sset engenseit M ären seand  så andandbyen är andandbyen mistandandbyenand andst Sandand:
+
+and willand and So Be:  ensåen en : beibybyen ist byse2wordso    bybyenen an an en",1,Asks for a photo of the item and its packaging,
+C050,"Subject: Shirt arrived damaged
+
+Hi,
+
+I recently received a shirt I ordered from you, and it arrived damaged because of poor packaging. It came the day before yesterday. I am really frustrated and disappointed. My order number is BB12345. What are my options for a return or refund?
+
+Thanks","a) S   So So; so  Soand  so 2soem word so 1an So 2 S so  so and e enseart s So and Lehrso M an anden Soandanden  : but ist  so So M ananden  såandischeandso : weiter So away of and pers Av : so  
+
+Mså  soenang  1 Aus soen Soand :  andandabse  andzeugso  the andandang (en. Soauchärandär ands Mangylihat S soen  be dan an soand anden So 1maland withand So   word so  Aus So    your   ist  Sand so 1soSoad.Msåen andandbyandand ansoen bei Sset engenseit M ären seand  så andandbyen är andandbyen mistandandbyenand andst Sandand:
+
+and willand and So Be:  ensåen en : beibybyen ist byse2wordso    bybyenen an an en",2,"Says a prepaid return label will be emailed and the customer does not pay return shipping (or, if the shirt is under $25, that it need not be sent back)",
+C051,"Subject: Smartwatch does not work properly, I want a refund
+
+Hi,
+
+I have a problem with the smartwatch I bought from your website. It arrived five days ago. It does not sync with my phone and the battery life is terrible. I want to return it and get a refund. What do I need to do?
+
+Thanks","I have a problem with the most.
+
+It was an 1.5-5-a. 1-5-a.
+
+Our.
+
+(
+
+We would.
+
+A.
+
+Our.
+
+A.
+
+This.
+
+
+
+The.
+
+A.
+
+(
+
+We will.
+
+W.
+
+W.
+
+A.
+
+W.
+
+The.
+
+W.
+
+A.
+
+A.
+
+A.
+
+
+
+Our.
+
+The.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+W.
+
+Our.
+
+W.
+
+W.
+
+W.
+
+W.
+
+W.
+
+W.
+
+A.
+
+W.
+
+A.
+
+A.
+
+W.
+
+W.
+
+W.
+
+
+
+W.
+
+A.
+
+A.
+
+W.
+
+A.
+
+W.
+
+A.
+
+W.
+
+A.
+
+B.
+
+A.
+
+B.
+
+This.
+
+
+
+It.
+
+
+
+.
+
+It.
+
+
+
+A.
+
+
+
+
+
+A.
+
+W.
+
+
+
+A.
+
+W.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+
+
+
+
+B.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.",0,Confirms the customer is eligible because the fault was reported within 7 days of delivery,
+C051,"Subject: Smartwatch does not work properly, I want a refund
+
+Hi,
+
+I have a problem with the smartwatch I bought from your website. It arrived five days ago. It does not sync with my phone and the battery life is terrible. I want to return it and get a refund. What do I need to do?
+
+Thanks","I have a problem with the most.
+
+It was an 1.5-5-a. 1-5-a.
+
+Our.
+
+(
+
+We would.
+
+A.
+
+Our.
+
+A.
+
+This.
+
+
+
+The.
+
+A.
+
+(
+
+We will.
+
+W.
+
+W.
+
+A.
+
+W.
+
+The.
+
+W.
+
+A.
+
+A.
+
+A.
+
+
+
+Our.
+
+The.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+W.
+
+Our.
+
+W.
+
+W.
+
+W.
+
+W.
+
+W.
+
+W.
+
+A.
+
+W.
+
+A.
+
+A.
+
+W.
+
+W.
+
+W.
+
+
+
+W.
+
+A.
+
+A.
+
+W.
+
+A.
+
+W.
+
+A.
+
+W.
+
+A.
+
+B.
+
+A.
+
+B.
+
+This.
+
+
+
+It.
+
+
+
+.
+
+It.
+
+
+
+A.
+
+
+
+
+
+A.
+
+W.
+
+
+
+A.
+
+W.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+
+
+
+
+B.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.",1,Asks for the order number,
+C051,"Subject: Smartwatch does not work properly, I want a refund
+
+Hi,
+
+I have a problem with the smartwatch I bought from your website. It arrived five days ago. It does not sync with my phone and the battery life is terrible. I want to return it and get a refund. What do I need to do?
+
+Thanks","I have a problem with the most.
+
+It was an 1.5-5-a. 1-5-a.
+
+Our.
+
+(
+
+We would.
+
+A.
+
+Our.
+
+A.
+
+This.
+
+
+
+The.
+
+A.
+
+(
+
+We will.
+
+W.
+
+W.
+
+A.
+
+W.
+
+The.
+
+W.
+
+A.
+
+A.
+
+A.
+
+
+
+Our.
+
+The.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+W.
+
+Our.
+
+W.
+
+W.
+
+W.
+
+W.
+
+W.
+
+W.
+
+A.
+
+W.
+
+A.
+
+A.
+
+W.
+
+W.
+
+W.
+
+
+
+W.
+
+A.
+
+A.
+
+W.
+
+A.
+
+W.
+
+A.
+
+W.
+
+A.
+
+B.
+
+A.
+
+B.
+
+This.
+
+
+
+It.
+
+
+
+.
+
+It.
+
+
+
+A.
+
+
+
+
+
+A.
+
+W.
+
+
+
+A.
+
+W.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+
+
+
+
+B.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.",2,Says a prepaid return label will be emailed and return shipping is free,
+C051,"Subject: Smartwatch does not work properly, I want a refund
+
+Hi,
+
+I have a problem with the smartwatch I bought from your website. It arrived five days ago. It does not sync with my phone and the battery life is terrible. I want to return it and get a refund. What do I need to do?
+
+Thanks","I have a problem with the most.
+
+It was an 1.5-5-a. 1-5-a.
+
+Our.
+
+(
+
+We would.
+
+A.
+
+Our.
+
+A.
+
+This.
+
+
+
+The.
+
+A.
+
+(
+
+We will.
+
+W.
+
+W.
+
+A.
+
+W.
+
+The.
+
+W.
+
+A.
+
+A.
+
+A.
+
+
+
+Our.
+
+The.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+W.
+
+Our.
+
+W.
+
+W.
+
+W.
+
+W.
+
+W.
+
+W.
+
+A.
+
+W.
+
+A.
+
+A.
+
+W.
+
+W.
+
+W.
+
+
+
+W.
+
+A.
+
+A.
+
+W.
+
+A.
+
+W.
+
+A.
+
+W.
+
+A.
+
+B.
+
+A.
+
+B.
+
+This.
+
+
+
+It.
+
+
+
+.
+
+It.
+
+
+
+A.
+
+
+
+
+
+A.
+
+W.
+
+
+
+A.
+
+W.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+
+
+
+
+B.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.",3,Says the refund is in full and is issued within 5 business days of the item arriving at the warehouse,
+C052,"Subject: Speaker was damaged when I received it
+
+Hi,
+
+I placed an order for a speaker (order BB67890). When I received it yesterday, it was damaged. I want to return it and get a refund. How will I get my money back?
+
+Thanks","2  2  2  ,                 2                       the 2           the   M                        M.    ver,                          Ver      (   ( . ,      ( 2  (  (   2                                                       ,",0,Confirms a full refund to the original payment method,
+C052,"Subject: Speaker was damaged when I received it
+
+Hi,
+
+I placed an order for a speaker (order BB67890). When I received it yesterday, it was damaged. I want to return it and get a refund. How will I get my money back?
+
+Thanks","2  2  2  ,                 2                       the 2           the   M                        M.    ver,                          Ver      (   ( . ,      ( 2  (  (   2                                                       ,",1,Asks for a photo of the item and its packaging,
+C052,"Subject: Speaker was damaged when I received it
+
+Hi,
+
+I placed an order for a speaker (order BB67890). When I received it yesterday, it was damaged. I want to return it and get a refund. How will I get my money back?
+
+Thanks","2  2  2  ,                 2                       the 2           the   M                        M.    ver,                          Ver      (   ( . ,      ( 2  (  (   2                                                       ,",2,Says a prepaid return label will be emailed and the customer does not pay return shipping,
+C052,"Subject: Speaker was damaged when I received it
+
+Hi,
+
+I placed an order for a speaker (order BB67890). When I received it yesterday, it was damaged. I want to return it and get a refund. How will I get my money back?
+
+Thanks","2  2  2  ,                 2                       the 2           the   M                        M.    ver,                          Ver      (   ( . ,      ( 2  (  (   2                                                       ,",3,Says the refund is issued within 5 business days of the item arriving at the warehouse,
+C053,"Subject: Toy did not arrive for my daughter's birthday
+
+Hi,
+
+My name is Lisa. The toy I ordered was supposed to be delivered yesterday. I waited until 7 pm and nothing came. It was for my daughter's birthday, and now that is ruined. This is unacceptable. What is going on with my order?
+
+Lisa","Then,
+
+We.
+
+It is an 1. 5-word.
+
+It was.
+
+I.
+
+It was a 3-word.
+
+A.
+
+The
+
+W.
+
+A.
+
+Then.
+
+I.
+
+I.
+
+A.
+
+A.
+
+An.
+
+W.
+
+W.
+
+W.
+
+
+
+B.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",0,Says a trace will be opened (or has been opened) with the carrier because the order is past its estimated delivery date,
+C053,"Subject: Toy did not arrive for my daughter's birthday
+
+Hi,
+
+My name is Lisa. The toy I ordered was supposed to be delivered yesterday. I waited until 7 pm and nothing came. It was for my daughter's birthday, and now that is ruined. This is unacceptable. What is going on with my order?
+
+Lisa","Then,
+
+We.
+
+It is an 1. 5-word.
+
+It was.
+
+I.
+
+It was a 3-word.
+
+A.
+
+The
+
+W.
+
+A.
+
+Then.
+
+I.
+
+I.
+
+A.
+
+A.
+
+An.
+
+W.
+
+W.
+
+W.
+
+
+
+B.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",1,Says the customer will get an update within 3 business days,
+C053,"Subject: Toy did not arrive for my daughter's birthday
+
+Hi,
+
+My name is Lisa. The toy I ordered was supposed to be delivered yesterday. I waited until 7 pm and nothing came. It was for my daughter's birthday, and now that is ruined. This is unacceptable. What is going on with my order?
+
+Lisa","Then,
+
+We.
+
+It is an 1. 5-word.
+
+It was.
+
+I.
+
+It was a 3-word.
+
+A.
+
+The
+
+W.
+
+A.
+
+Then.
+
+I.
+
+I.
+
+A.
+
+A.
+
+An.
+
+W.
+
+W.
+
+W.
+
+
+
+B.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",2,Explains that if the order is treated as lost she can choose a free reshipment or a full refund,
+C054,"Subject: Ceiling fan refund is taking too long
+
+Hi,
+
+I recently returned a ceiling fan (order 123456). I posted it more than a week ago and I have not received my refund. I am getting frustrated. Why does it take so long? I need the money urgently.
+
+John","W.
+
+A.
+
+Our.
+
+F.
+
+Then.
+
+A.
+
+I.
+
+A.
+
+A.
+
+This.
+
+A.
+
+This.
+
+I.
+
+A.
+
+A.
+
+A.
+
+B.
+
+Then.
+
+W.
+
+A.
+
+The.
+
+W.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+
+
+A.
+
+W.
+
+A.
+
+A.
+
+
+
+W.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A",0,Says refunds are issued within 5 business days of the return arriving at the warehouse (not from the day it was posted),
+C054,"Subject: Ceiling fan refund is taking too long
+
+Hi,
+
+I recently returned a ceiling fan (order 123456). I posted it more than a week ago and I have not received my refund. I am getting frustrated. Why does it take so long? I need the money urgently.
+
+John","W.
+
+A.
+
+Our.
+
+F.
+
+Then.
+
+A.
+
+I.
+
+A.
+
+A.
+
+This.
+
+A.
+
+This.
+
+I.
+
+A.
+
+A.
+
+A.
+
+B.
+
+Then.
+
+W.
+
+A.
+
+The.
+
+W.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+
+
+A.
+
+W.
+
+A.
+
+A.
+
+
+
+W.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A",1,Says the bank can take a further 3 to 5 business days to show the refund,
+C054,"Subject: Ceiling fan refund is taking too long
+
+Hi,
+
+I recently returned a ceiling fan (order 123456). I posted it more than a week ago and I have not received my refund. I am getting frustrated. Why does it take so long? I need the money urgently.
+
+John","W.
+
+A.
+
+Our.
+
+F.
+
+Then.
+
+A.
+
+I.
+
+A.
+
+A.
+
+This.
+
+A.
+
+This.
+
+I.
+
+A.
+
+A.
+
+A.
+
+B.
+
+Then.
+
+W.
+
+A.
+
+The.
+
+W.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+
+
+A.
+
+W.
+
+A.
+
+A.
+
+
+
+W.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A",2,"Says that if more than 10 business days pass after the return arrived, the customer should send the return tracking number so the case can be escalated to billing",
+C055,"Subject: External hard disk faulty, refund please
+
+Hi,
+
+My name is Jane. The external hard disk I ordered arrived three days ago and it is not working correctly. I already tried troubleshooting with your technical team and it did not help. I am not interested in a replacement, so I will take a refund. How long will the refund take? And what is this partial refund option I heard about?
+
+Jane","Subject: Re: External hard disk faulty, refund please
+
+Hi Jane,
+
+Thank you for contacting Fernhill Goods Support. We’re sorry to hear you’re experiencing issues with your external hard disk.
+
+We understand you’re not interested in a replacement and are seeking a refund. Your refund will be processed within 5 business days of the item arriving at our warehouse.  A partial refund of $6.95 will be deducted from your original payment method.
+
+We appreciate your understanding.
+
+Sincerely,
+
+Fernhill Goods Support",0,"Says the refund is in full, and that partial refunds are not used for defective items",
+C055,"Subject: External hard disk faulty, refund please
+
+Hi,
+
+My name is Jane. The external hard disk I ordered arrived three days ago and it is not working correctly. I already tried troubleshooting with your technical team and it did not help. I am not interested in a replacement, so I will take a refund. How long will the refund take? And what is this partial refund option I heard about?
+
+Jane","Subject: Re: External hard disk faulty, refund please
+
+Hi Jane,
+
+Thank you for contacting Fernhill Goods Support. We’re sorry to hear you’re experiencing issues with your external hard disk.
+
+We understand you’re not interested in a replacement and are seeking a refund. Your refund will be processed within 5 business days of the item arriving at our warehouse.  A partial refund of $6.95 will be deducted from your original payment method.
+
+We appreciate your understanding.
+
+Sincerely,
+
+Fernhill Goods Support",1,Says the refund is issued within 5 business days of the item arriving at the warehouse,
+C055,"Subject: External hard disk faulty, refund please
+
+Hi,
+
+My name is Jane. The external hard disk I ordered arrived three days ago and it is not working correctly. I already tried troubleshooting with your technical team and it did not help. I am not interested in a replacement, so I will take a refund. How long will the refund take? And what is this partial refund option I heard about?
+
+Jane","Subject: Re: External hard disk faulty, refund please
+
+Hi Jane,
+
+Thank you for contacting Fernhill Goods Support. We’re sorry to hear you’re experiencing issues with your external hard disk.
+
+We understand you’re not interested in a replacement and are seeking a refund. Your refund will be processed within 5 business days of the item arriving at our warehouse.  A partial refund of $6.95 will be deducted from your original payment method.
+
+We appreciate your understanding.
+
+Sincerely,
+
+Fernhill Goods Support",2,Says a prepaid return label will be sent and return shipping is free,
+C055,"Subject: External hard disk faulty, refund please
+
+Hi,
+
+My name is Jane. The external hard disk I ordered arrived three days ago and it is not working correctly. I already tried troubleshooting with your technical team and it did not help. I am not interested in a replacement, so I will take a refund. How long will the refund take? And what is this partial refund option I heard about?
+
+Jane","Subject: Re: External hard disk faulty, refund please
+
+Hi Jane,
+
+Thank you for contacting Fernhill Goods Support. We’re sorry to hear you’re experiencing issues with your external hard disk.
+
+We understand you’re not interested in a replacement and are seeking a refund. Your refund will be processed within 5 business days of the item arriving at our warehouse.  A partial refund of $6.95 will be deducted from your original payment method.
+
+We appreciate your understanding.
+
+Sincerely,
+
+Fernhill Goods Support",3,Asks for the order number,
+C056,"Subject: Microwave oven dented and not working
+
+Hi,
+
+I received a microwave oven from you on Monday. The packaging was torn and the oven is dented. When I tried to use it, it did not work at all. I want to return it and get a refund. When will I receive the return shipping label?
+
+Thanks","W.
+
+It was 1.60 word.
+
+Our.
+
+This is.
+
+The
+
+a.
+
+W.
+
+I had a.
+
+It.
+
+A.
+
+W.
+
+Then,
+
+the.
+
+It.
+
+A.
+
+A.
+
+W.
+
+B.
+
+A.
+
+B.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+W.
+
+
+
+A.
+
+A.
+
+W.
+
+
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",0,Says the prepaid return label is emailed within 1 business day of receiving the photo,
+C056,"Subject: Microwave oven dented and not working
+
+Hi,
+
+I received a microwave oven from you on Monday. The packaging was torn and the oven is dented. When I tried to use it, it did not work at all. I want to return it and get a refund. When will I receive the return shipping label?
+
+Thanks","W.
+
+It was 1.60 word.
+
+Our.
+
+This is.
+
+The
+
+a.
+
+W.
+
+I had a.
+
+It.
+
+A.
+
+W.
+
+Then,
+
+the.
+
+It.
+
+A.
+
+A.
+
+W.
+
+B.
+
+A.
+
+B.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+W.
+
+
+
+A.
+
+A.
+
+W.
+
+
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",1,Asks for the order number and a photo of the item and its packaging,
+C056,"Subject: Microwave oven dented and not working
+
+Hi,
+
+I received a microwave oven from you on Monday. The packaging was torn and the oven is dented. When I tried to use it, it did not work at all. I want to return it and get a refund. When will I receive the return shipping label?
+
+Thanks","W.
+
+It was 1.60 word.
+
+Our.
+
+This is.
+
+The
+
+a.
+
+W.
+
+I had a.
+
+It.
+
+A.
+
+W.
+
+Then,
+
+the.
+
+It.
+
+A.
+
+A.
+
+W.
+
+B.
+
+A.
+
+B.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+W.
+
+
+
+A.
+
+A.
+
+W.
+
+
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",2,Confirms a full refund,
+C056,"Subject: Microwave oven dented and not working
+
+Hi,
+
+I received a microwave oven from you on Monday. The packaging was torn and the oven is dented. When I tried to use it, it did not work at all. I want to return it and get a refund. When will I receive the return shipping label?
+
+Thanks","W.
+
+It was 1.60 word.
+
+Our.
+
+This is.
+
+The
+
+a.
+
+W.
+
+I had a.
+
+It.
+
+A.
+
+W.
+
+Then,
+
+the.
+
+It.
+
+A.
+
+A.
+
+W.
+
+B.
+
+A.
+
+B.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+W.
+
+
+
+A.
+
+A.
+
+W.
+
+
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+W.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.
+
+A.",3,Says the customer does not pay return shipping,
+C057,"Subject: Ceiling fan refund is taking too long
+
+Hi,
+
+I recently returned a ceiling fan (order 123456). I posted it more than a week ago and I have not received my refund. I am getting frustrated. Why does it take so long? I need the money urgently.
+
+John","Subject: Re: Ceiling fan refund is taking too long
+
+Hi John,
+
+Thank you for contacting Fernhill Goods Support. We understand your frustration regarding the delay in processing your refund for the ceiling fan (order 123456). 
+
+We’re currently investigating the status of your return and will update you within 1 business day.  We apologize for the inconvenience.
+
+Sincerely,
+
+Fernhill Goods Support",0,Says refunds are issued within 5 business days of the return arriving at the warehouse (not from the day it was posted),
+C057,"Subject: Ceiling fan refund is taking too long
+
+Hi,
+
+I recently returned a ceiling fan (order 123456). I posted it more than a week ago and I have not received my refund. I am getting frustrated. Why does it take so long? I need the money urgently.
+
+John","Subject: Re: Ceiling fan refund is taking too long
+
+Hi John,
+
+Thank you for contacting Fernhill Goods Support. We understand your frustration regarding the delay in processing your refund for the ceiling fan (order 123456). 
+
+We’re currently investigating the status of your return and will update you within 1 business day.  We apologize for the inconvenience.
+
+Sincerely,
+
+Fernhill Goods Support",1,Says the bank can take a further 3 to 5 business days to show the refund,
+C057,"Subject: Ceiling fan refund is taking too long
+
+Hi,
+
+I recently returned a ceiling fan (order 123456). I posted it more than a week ago and I have not received my refund. I am getting frustrated. Why does it take so long? I need the money urgently.
+
+John","Subject: Re: Ceiling fan refund is taking too long
+
+Hi John,
+
+Thank you for contacting Fernhill Goods Support. We understand your frustration regarding the delay in processing your refund for the ceiling fan (order 123456). 
+
+We’re currently investigating the status of your return and will update you within 1 business day.  We apologize for the inconvenience.
+
+Sincerely,
+
+Fernhill Goods Support",2,"Says that if more than 10 business days pass after the return arrived, the customer should send the return tracking number so the case can be escalated to billing",
+C058,"Subject: What is the refund timeline for my returned speaker?
+
+Hi,
+
+I have returned a speaker and I am yet to receive my refund. My order number is 456789123 and my return ID is 987654. Can you please tell me the timeline for refunds? Nobody told me about this when I sent it back.
+
+Thanks","en S en   isten Sse ) and So  en.anden Mand Sew ärand S Sicien :läصار و. So      essen and M S ie Av and M M M Sand 1    Sanden S lie Wordes so S and S :   So andew   and Mso an : 2and Ms 
+
+
+ Sse Mor Mie an; Mso M S S your 1 anden So Bierse M : S M : 1.   M S. Mie M M S :  App and; Men B anden M V. Schand Mand  en  1 S ässä M : 2 1and S: se  Men, So   an anseit  Schand S :            : 1 or   anden :   enen      se  ver:  andand    be    enmäss    De:  St: and : and",0,Says refunds are issued within 5 business days of the return arriving at the warehouse,
+C058,"Subject: What is the refund timeline for my returned speaker?
+
+Hi,
+
+I have returned a speaker and I am yet to receive my refund. My order number is 456789123 and my return ID is 987654. Can you please tell me the timeline for refunds? Nobody told me about this when I sent it back.
+
+Thanks","en S en   isten Sse ) and So  en.anden Mand Sew ärand S Sicien :läصار و. So      essen and M S ie Av and M M M Sand 1    Sanden S lie Wordes so S and S :   So andew   and Mso an : 2and Ms 
+
+
+ Sse Mor Mie an; Mso M S S your 1 anden So Bierse M : S M : 1.   M S. Mie M M S :  App and; Men B anden M V. Schand Mand  en  1 S ässä M : 2 1and S: se  Men, So   an anseit  Schand S :            : 1 or   anden :   enen      se  ver:  andand    be    enmäss    De:  St: and : and",1,Says the bank can take a further 3 to 5 business days to show the refund,
+C058,"Subject: What is the refund timeline for my returned speaker?
+
+Hi,
+
+I have returned a speaker and I am yet to receive my refund. My order number is 456789123 and my return ID is 987654. Can you please tell me the timeline for refunds? Nobody told me about this when I sent it back.
+
+Thanks","en S en   isten Sse ) and So  en.anden Mand Sew ärand S Sicien :läصار و. So      essen and M S ie Av and M M M Sand 1    Sanden S lie Wordes so S and S :   So andew   and Mso an : 2and Ms 
+
+
+ Sse Mor Mie an; Mso M S S your 1 anden So Bierse M : S M : 1.   M S. Mie M M S :  App and; Men B anden M V. Schand Mand  en  1 S ässä M : 2 1and S: se  Men, So   an anseit  Schand S :            : 1 or   anden :   enen      se  ver:  andand    be    enmäss    De:  St: and : and",2,Says the refund goes to the original payment method,
+C059,"Subject: Air cooler refund not in my bank account
+
+Hi,
+
+I returned an air cooler I bought from you. Your returns page says the refund was issued two days ago, but it is not in my bank account. The bank details I gave were correct. Where is my money?
+
+Regards","2  2 2 2 2 2 
+
+    2 2 2  2                                                                                                        (      ( ,                                                                    1                              At  2",0,Says the bank can take 3 to 5 business days after the refund is issued to show it,
+C059,"Subject: Air cooler refund not in my bank account
+
+Hi,
+
+I returned an air cooler I bought from you. Your returns page says the refund was issued two days ago, but it is not in my bank account. The bank details I gave were correct. Where is my money?
+
+Regards","2  2 2 2 2 2 
+
+    2 2 2  2                                                                                                        (      ( ,                                                                    1                              At  2",1,Makes clear that two days is still within that normal window,
+C059,"Subject: Air cooler refund not in my bank account
+
+Hi,
+
+I returned an air cooler I bought from you. Your returns page says the refund was issued two days ago, but it is not in my bank account. The bank details I gave were correct. Where is my money?
+
+Regards","2  2 2 2 2 2 
+
+    2 2 2  2                                                                                                        (      ( ,                                                                    1                              At  2",2,Tells the customer what to do if it still has not appeared after that time (contact support again or escalate to billing),

@@ -1,0 +1,57 @@
+{
+  "gemma-base": {
+    "n": 100,
+    "strict": 0.04,
+    "flexible": 0.04,
+    "flexible_ci95": [
+      0.015663050551848016,
+      0.09837217232607373
+    ],
+    "chat_template": false,
+    "subset_seed": 20261111
+  },
+  "gemma-a1.0": {
+    "n": 100,
+    "strict": 0.09,
+    "flexible": 0.4,
+    "flexible_ci95": [
+      0.3093997461136028,
+      0.4979992153815976
+    ],
+    "chat_template": true,
+    "subset_seed": 20261111
+  },
+  "gemma-a0.8": {
+    "n": 100,
+    "strict": 0.0,
+    "flexible": 0.03,
+    "flexible_ci95": [
+      0.010254338223414816,
+      0.08452078080402699
+    ],
+    "chat_template": true,
+    "subset_seed": 20261111
+  },
+  "gemma-a0.6": {
+    "n": 100,
+    "strict": 0.0,
+    "flexible": 0.01,
+    "flexible_ci95": [
+      0.0017673865655472645,
+      0.0544875247609346
+    ],
+    "chat_template": true,
+    "subset_seed": 20261111
+  },
+  "gemma-a0.4": {
+    "n": 100,
+    "strict": 0.0,
+    "flexible": 0.02,
+    "flexible_ci95": [
+      0.005501852234968185,
+      0.07001316294199365
+    ],
+    "chat_template": true,
+    "subset_seed": 20261111
+  }
+}

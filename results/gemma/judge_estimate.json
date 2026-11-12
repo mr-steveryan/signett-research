@@ -1,13 +1,13 @@
 {
   "model": "claude-sonnet-5-5",
-  "n_calls": 600,
-  "mean_input_tokens": 2230,
-  "sampled_calls": 12,
+  "n_calls": 5,
+  "mean_input_tokens": 2140,
+  "sampled_calls": 5,
   "assumed_output_tokens_per_call": 450,
   "batch_discount": 0.5,
-  "estimated_cost_usd": 2.69,
+  "estimated_cost_usd": 0.02,
   "note": "Estimate, not a bound. Input tokens are counted on a sample; output tokens per call are assumed.",
-  "spent_so_far_usd": 0.0,
+  "spent_so_far_usd": 0.67,
   "cap_usd": 5.0,
-  "projected_total_usd": 2.69
+  "projected_total_usd": 0.69
 }

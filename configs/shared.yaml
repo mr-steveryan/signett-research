@@ -17,7 +17,7 @@ judge:
   max_tokens: 4000
   max_cost_usd: 5.00
   use_batch: true               # Batches API: 50% of standard prices
-  est_output_tokens_per_call: 450   # JSON verdict plus thinking. Replaced by measured usage after a run
+  est_output_tokens_per_call: 150   # measured mean on the Gemma run was 93 output tokens per call
   # USD per million tokens (input, output). Source: Anthropic price list as cached on 2026-11-03.
   prices:
     claude-opus-5-5: [4.00, 20.00]
