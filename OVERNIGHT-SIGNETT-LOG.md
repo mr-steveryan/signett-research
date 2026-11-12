@@ -23,7 +23,7 @@ Core is the Gemma 3 1B full pipeline. Stretch is the OLMo cloud script with a qu
 | W3 | Human rating tooling | done (tested with DUMMY raters only; real raters needed) | this commit |
 | W4 | Full Gemma run and results | done | this commit |
 | W5 | Cloud script for OLMo (stretch) | done (written and import-checked, not executed) | d42157a |
-| W6 | Llama download (stretch) | running in background since 00:32, about 5.6 of 32 GB at 01:29, expected to finish around 06:00 | |
+| W6 | Llama download (stretch) | done 06:05. Both repos on disk (15 GB each). Shape and lineage check passed. No merge or generation run. | see git log |
 
 ## Status updates
 
@@ -108,3 +108,5 @@ Gemma 3 1B cannot answer the research question. Its instruct model is not a fine
 - The connection ran at 1 to 2 MB/s all night. Large downloads belong in the cloud.
 - An independent review before the first run paid off: two of its findings would have broken the OLMo merges.
 - Background jobs under nohup buffer their output. Check result files, not logs.
+
+- 06:06 W6 done: Llama download finished at 06:05 (Instruct at 03:05, base at 06:05). `merge.py --family llama --check-only` passed: 291 tensors on each side, no shape mismatches, median cosine 1.001, median relative change 0.049, same_lineage true. Nothing else was run on Llama; it waits on the OLMo result for its two extra alphas.

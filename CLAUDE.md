@@ -15,7 +15,8 @@ Success: an alpha that raters prefer over OLMo final (alpha 1.0) in at least 60%
 
 - Done: project scaffold, data (policy plus 40 adapted emails with checklists), all pipeline scripts, and a full end-to-end run on Gemma 3 1B.
 - Finding: Gemma 3 1B's instruct weights are not a fine-tune of its base weights, so its blends output gibberish. Gemma validates the pipeline only. See Project_Log.md.
-- Not started: OLMo (main experiment, to run on Modal, needs Vj's approval and Modal account) and Llama (replication; weights downloading to the Mac).
+- Not started: OLMo (main experiment, to run on Modal, needs Vj's approval and Modal account).
+- Llama (replication): weights are on the Mac and the shape and lineage checks pass (median cosine 1.00). Merges and generation wait on the OLMo result, which picks its two extra alphas.
 - Waiting on humans: the 10% judge hand-check, and at least 3 raters for the blind rating page.
 
 ## Models

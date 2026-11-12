@@ -115,3 +115,14 @@ Every pipeline step ran end to end on the Mac (M4 Pro, MPS). These numbers valid
 - GSM8K: headline score is "flexible" (last number in the output). Strict format matching gave 9% for the instruct model, because it answers in prose.
 - Human steps not done: no real ratings, and the 10% judge hand-check sheet (outputs/gemma/human_check.csv, 60 replies, 206 checklist items) is waiting for Vj. analyze.py was exercised with 4 DUMMY raters only.
 - Merged Gemma checkpoints (5.7 GB) were deleted after evaluation. `merge.py --family gemma` rebuilds them in under a minute.
+
+## 2026-11-12: Llama weights downloaded, shape and lineage check passed
+
+- Both Llama 3.1 8B repos are in the local Hugging Face cache (about 15 GB each, safetensors only). The download took about 5.5 hours at 1 to 2 MB/s with `HF_HUB_DISABLE_XET=1`.
+- `uv run python scripts/merge.py --family llama --check-only` result (results/llama/shape_check.json):
+  - Shape check: 291 tensors in base, 291 in instruct, no missing names, no shape mismatches.
+  - Alpha 1.0 check: max absolute difference from instruct 1.5e-10.
+  - Lineage check: median cosine 1.001, minimum 0.998, median relative change 0.049 (46 tensors sampled). same_lineage is true.
+- Meaning: unlike Gemma 3 1B (median cosine 0.01), Llama's instruct weights are a small move away from its base weights, so blends between them are meaningful. This is the first pair in the project where the method can work as designed.
+- The cosine reads slightly above 1.0 because of floating point rounding on bfloat16 weights. It is not an error.
+- Nothing else was run on Llama. Per the brief it gets alpha 1.0 plus the best two OLMo alphas, so it waits on the OLMo run.

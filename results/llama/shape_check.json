@@ -1,0 +1,19 @@
+{
+  "n_tensors_base": 291,
+  "n_tensors_instruct": 291,
+  "only_in_base": [],
+  "only_in_instruct": [],
+  "shape_mismatches": [],
+  "ok": true,
+  "base": "meta-llama/Llama-3.1-8B",
+  "instruct": "meta-llama/Llama-3.1-8B-Instruct",
+  "alpha_1.0_max_abs_diff_vs_instruct": 1.4551915228366852e-10,
+  "lineage": {
+    "tensors_sampled": 46,
+    "median_cosine": 1.00071120262146,
+    "min_cosine": 0.9983149766921997,
+    "median_relative_change": 0.04850270226597786,
+    "same_lineage": true
+  },
+  "merges": []
+}
