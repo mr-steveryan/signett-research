@@ -84,3 +84,14 @@ Parameter counts match within each base and instruct pair.
 ### Method note: base model output
 
 - The base model has no end-of-turn signal. With the plain-text prompt it writes one reply and then keeps inventing new customer emails up to the 300 token cap. For the base model only, `text` is cut at the first `---` line or new "Customer email:" header, and the untrimmed output is kept in `raw_text`. Chat models are not trimmed.
+
+## 2026-11-12: Cloud script and cost quote for OLMo (written, not run)
+
+- Script: `scripts/modal_run.py` (Modal). One command runs merge, generation and GSM8K for a family on one L40S GPU (48 GB) and saves everything to a persistent volume, so a failed run resumes. A second command pulls the small result files back. Status: it builds against modal 1.6.4 but has NOT been executed, because it needs Vj's Modal account.
+- Why Modal over RunPod: no SSH or pod to manage, billing stops by itself when the job ends, and a hard timeout bounds the cost. RunPod prices were not checked.
+- Prices read from modal.com/pricing on 2026-11-12: L40S $0.000542 per second ($1.95 per hour), physical CPU core $0.0000131 per second, memory $0.00000222 per GiB per second. The Starter plan is $0 per month and includes $30 of compute per month.
+- Rate for this job (1 L40S, 8 cores, 48 GiB): about $2.71 per hour.
+- Expected runtime: 3 to 4 hours. This is an estimate, not a measurement: about 60 GB of downloads, 3 merges, 840 generations and 700 GSM8K problems. The only measured speed so far is Gemma 1B on the Mac, which does not transfer.
+- Expected cost: about $8 to $11. Hard ceiling from the 6 hour timeout: about $16. If Vj's Modal account is new, the $30 monthly credit should cover it, so the out-of-pocket cost may be $0.
+- The judge for OLMo is separate: 840 replies. The cap in configs/shared.yaml is cumulative at $5 and will need raising with Vj's approval.
+- Needs explicit approval from Vj before it is run.

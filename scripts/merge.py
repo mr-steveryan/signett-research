@@ -202,6 +202,7 @@ def main() -> None:
     ap.add_argument("--method", choices=["auto", "mergekit", "torch"], default="auto")
     ap.add_argument("--alphas", type=float, nargs="*", help="override the config alphas")
     ap.add_argument("--check-only", action="store_true")
+    ap.add_argument("--require-lineage", action="store_true", help="stop if instruct does not look like a fine-tune of base")
     ap.add_argument("--force", action="store_true", help="rebuild existing merged checkpoints")
     args = ap.parse_args()
 
@@ -235,6 +236,9 @@ def main() -> None:
     if not lin["same_lineage"]:
         print("WARNING: instruct does not look like a fine-tune of base (cosine well below 1). "
               "Blends of these two models are not meaningful and will likely produce broken text.")
+        if args.require_lineage:
+            (rdir / "shape_check.json").write_text(json.dumps(report, indent=2))
+            sys.exit("Stopping because --require-lineage is set.")
 
     report["merges"] = []
     if not args.check_only:

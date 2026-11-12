@@ -34,9 +34,30 @@ results/    summary.md, charts, per-family metrics
 
 ## How to run each step
 
-All commands run from the project root. `FAMILY` is `gemma`, `olmo` or `llama`.
+All commands run from the project root. Replace `FAMILY` with `gemma`, `olmo` or `llama`. Settings live in `configs/FAMILY.yaml` and `configs/shared.yaml`. Every step is resumable: run it again and it continues.
 
-Steps are added here as each script lands. See Project_Log.md for status.
+| Step | Command | Output |
+|---|---|---|
+| 1. Merge | `uv run python scripts/merge.py --family FAMILY` | `outputs/merged/`, `results/FAMILY/shape_check.json` |
+| 2. Generate | `uv run python scripts/generate.py --family FAMILY` | `outputs/FAMILY/generations.jsonl` |
+| 3. Auto metrics | `uv run python scripts/auto_metrics.py --family FAMILY` | `results/FAMILY/auto_metrics.json` |
+| 4a. Judge cost | `uv run python scripts/judge.py --family FAMILY estimate` | prints the cost, spends nothing |
+| 4b. Judge | `uv run python scripts/judge.py --family FAMILY run` | `outputs/FAMILY/judge.jsonl`, `results/FAMILY/judge.json` |
+| 4c. Hand-check sheet | `uv run python scripts/judge.py --family FAMILY human-sheet` | `outputs/FAMILY/human_check.csv` (fill the last column) |
+| 4d. Agreement | `uv run python scripts/judge.py --family FAMILY agreement` | `results/FAMILY/judge_agreement.json` |
+| 5. GSM8K | `uv run python scripts/gsm8k.py --family FAMILY` | `results/FAMILY/gsm8k.json` |
+| 6. Rating page | `uv run python scripts/make_rating.py --family FAMILY` | `outputs/FAMILY/rating/index.html`, key in `outputs/FAMILY/rating_key/` |
+| 7. Human analysis | `uv run python scripts/analyze.py --family FAMILY` | `results/FAMILY/human.json` |
+| 8. Summary | `uv run python scripts/summarize.py` | `results/summary.md`, charts in `results/FAMILY/` |
+
+Notes:
+
+- Step 1 runs a shape check and a lineage check first. If the lineage check warns, the blends are not meaningful (this happened with Gemma 3 1B, see Project_Log.md).
+- Steps 1, 2 and 5 need the model weights and a GPU or Apple Silicon. Set `HF_HUB_DISABLE_XET=1` for downloads; the xet backend stalled on this machine.
+- Step 4 needs `ANTHROPIC_API_KEY` in `.env`. It refuses to run if total judge spend would pass `judge.max_cost_usd`.
+- Step 6: send raters only the `rating/` folder. Put returned CSVs in `outputs/FAMILY/ratings/`.
+- Steps 1, 2 and 5 on a rented GPU, in one command: `uv run --with modal modal run --detach scripts/modal_run.py --family olmo`, then `uv run --with modal modal run scripts/modal_run.py::fetch --family olmo`. One-time setup: `uv run --with modal modal setup`.
+- `results/answers.md` holds the hand-written plain-English answers and is included at the top of the summary.
 
 ## Conventions
 
