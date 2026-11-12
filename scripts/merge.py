@@ -72,6 +72,26 @@ def check_shapes(base_idx: dict, inst_idx: dict) -> dict:
     }
 
 
+def lineage(base_idx: dict, inst_idx: dict, n: int = 40) -> dict:
+    """How close are the two models? A real fine-tune stays close to its base.
+
+    Weight blending only makes sense when instruct was trained FROM base, in which
+    case the weights are nearly parallel (cosine close to 1). If the cosine is near
+    0, the two models were trained separately and every blend will be broken.
+    """
+    names = [k for k in sorted(inst_idx) if len(inst_idx[k][1]) >= 2]
+    cos, rel = [], []
+    for name in names[:: max(1, len(names) // n)]:
+        with safe_open(base_idx[name][0], framework="pt") as fb, safe_open(inst_idx[name][0], framework="pt") as fi:
+            x, y = fb.get_tensor(name).float().flatten(), fi.get_tensor(name).float().flatten()
+        cos.append(torch.nn.functional.cosine_similarity(x, y, dim=0).item())
+        rel.append(((y - x).norm() / (x.norm() + 1e-9)).item())
+    cos.sort()
+    rel.sort()
+    med_cos, med_rel = cos[len(cos) // 2], rel[len(rel) // 2]
+    return {"tensors_sampled": len(cos), "median_cosine": med_cos, "min_cosine": cos[0], "median_relative_change": med_rel, "same_lineage": med_cos > 0.9}
+
+
 def blend(b: torch.Tensor, i: torch.Tensor, alpha: float) -> torch.Tensor:
     """The formula, computed in float32 and cast back to the stored dtype."""
     if not b.dtype.is_floating_point:
@@ -92,7 +112,17 @@ def copy_instruct_side_files(inst_dir: Path, out: Path, keep_weight_index: bool)
             continue
         if f.name.endswith(".safetensors.index.json") and not keep_weight_index:
             continue
+        # mergekit can leave read-only copies of its own tokenizer files. Replace them.
+        (out / f.name).unlink(missing_ok=True)
         shutil.copy(f, out / f.name)
+
+
+def check_side_files(inst_dir: Path, out: Path) -> None:
+    """Tokenizer, chat template and config in the merged folder must be byte-identical to instruct."""
+    for f in inst_dir.iterdir():
+        if f.is_file() and f.suffix != ".safetensors" and not f.name.endswith(".safetensors.index.json"):
+            if not (out / f.name).exists() or (out / f.name).read_bytes() != f.read_bytes():
+                raise RuntimeError(f"{f.name} in the merged folder is not the instruct model's file")
 
 
 def merge_torch(base_idx: dict, inst_dir: Path, alpha: float, out: Path) -> None:
@@ -150,6 +180,7 @@ def verify(base_idx: dict, inst_idx: dict, out: Path, alpha: float, n: int = 24)
     if bad_shape:
         k = bad_shape[0]
         raise RuntimeError(f"{len(bad_shape)} merged tensors have the wrong shape, e.g. {k}: {out_idx[k][1]} vs {inst_idx[k][1]}")
+    check_side_files(next(iter(inst_idx.values()))[0].parent, out)
     names = sorted(inst_idx)
     largest = max(names, key=lambda k: math.prod(inst_idx[k][1]))
     sample = sorted(set(names[:: max(1, len(names) // n)]) | {largest})
@@ -197,6 +228,13 @@ def main() -> None:
             worst = max(worst, (blend(fb.get_tensor(name), i, 1.0).float() - i.float()).abs().max().item())
     report["alpha_1.0_max_abs_diff_vs_instruct"] = worst
     print(f"Alpha 1.0 check: max abs difference from instruct = {worst:.3g}")
+
+    lin = lineage(base_idx, inst_idx)
+    report["lineage"] = lin
+    print(f"Lineage check: median cosine(base, instruct) = {lin['median_cosine']:.3f}, median relative change = {lin['median_relative_change']:.3f}")
+    if not lin["same_lineage"]:
+        print("WARNING: instruct does not look like a fine-tune of base (cosine well below 1). "
+              "Blends of these two models are not meaningful and will likely produce broken text.")
 
     report["merges"] = []
     if not args.check_only:

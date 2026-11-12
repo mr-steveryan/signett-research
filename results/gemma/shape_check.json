@@ -1,0 +1,38 @@
+{
+  "n_tensors_base": 340,
+  "n_tensors_instruct": 340,
+  "only_in_base": [],
+  "only_in_instruct": [],
+  "shape_mismatches": [],
+  "ok": true,
+  "base": "google/gemma-3-1b-pt",
+  "instruct": "google/gemma-3-1b-it",
+  "alpha_1.0_max_abs_diff_vs_instruct": 3.725290298461914e-09,
+  "lineage": {
+    "tensors_sampled": 46,
+    "median_cosine": 0.012102136388421059,
+    "min_cosine": -0.001778038451448083,
+    "median_relative_change": 1.4548652172088623,
+    "same_lineage": false
+  },
+  "merges": [
+    {
+      "alpha": 0.8,
+      "method": "existing",
+      "max_rel_diff_vs_formula": 0.004237287951738014,
+      "path": "outputs/merged/gemma-a0.8"
+    },
+    {
+      "alpha": 0.6,
+      "method": "existing",
+      "max_rel_diff_vs_formula": 0.0040485828281073355,
+      "path": "outputs/merged/gemma-a0.6"
+    },
+    {
+      "alpha": 0.4,
+      "method": "existing",
+      "max_rel_diff_vs_formula": 0.004545454439669424,
+      "path": "outputs/merged/gemma-a0.4"
+    }
+  ]
+}

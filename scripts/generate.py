@@ -49,6 +49,17 @@ def email_text(e: dict) -> str:
     return f"Subject: {e['subject']}\n\n{e['email']}"
 
 
+def trim_base_output(text: str) -> str:
+    """The base model has no end-of-turn signal and keeps writing new emails after its
+    reply. Keep only the first reply: cut at the first separator line or new email header."""
+    kept = []
+    for line in text.splitlines():
+        if line.strip() == "---" or line.strip().lower().startswith(("customer email:", "reply from fernhill")):
+            break
+        kept.append(line)
+    return "\n".join(kept).strip()
+
+
 def build_inputs(tok, run: Run, policy: str, e: dict, suffix: str, device: str):
     user = f"{email_text(e)}\n\n{suffix}"
     if run.chat:
@@ -114,11 +125,14 @@ def main() -> None:
                 )
             new = out[0, inputs["input_ids"].shape[1]:]
             n_tokens += len(new)
+            raw = tok.decode(new, skip_special_tokens=True).strip()
+            text = raw if run.chat else trim_base_output(raw)
             append_jsonl(out_path, {
                 "model": run.model, "stage": run.stage, "alpha": run.alpha,
                 "email_id": e["id"], "sample_id": s, "seed": seed, "cfg_hash": cfg_hash,
                 "n_new_tokens": len(new),
-                "text": tok.decode(new, skip_special_tokens=True).strip(),
+                "text": text,
+                **({} if run.chat else {"raw_text": raw}),
             })
             if n % 20 == 0 or n == len(todo):
                 el = time.time() - t0

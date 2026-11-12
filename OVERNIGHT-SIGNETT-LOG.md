@@ -18,7 +18,7 @@ Core is the Gemma 3 1B full pipeline. Stretch is the OLMo cloud script with a qu
 | Wave | Scope | Status | Commit |
 |---|---|---|---|
 | W0 | Pre-flight | done | (this commit) |
-| W1 | Merge and generation on Gemma | in progress: scripts written, blocked on Gemma download | |
+| W1 | Merge and generation on Gemma | done (blends are gibberish: Gemma pair has no shared lineage, see log) | this commit |
 | W2 | Automatic evaluation scripts | not started | |
 | W3 | Human rating tooling | not started | |
 | W4 | Full Gemma run and results | not started | |
@@ -57,3 +57,7 @@ Core is the Gemma 3 1B full pipeline. Stretch is the OLMo cloud script with a qu
   11. generate.py and judge.py: resume ignored changed settings or changed reply text. Generation rows carry a settings fingerprint and refuse to mix; verdicts carry a text hash.
   12. auto_metrics.py: pooled distinct-2 was confounded by reply length. Now computed on the same number of bigrams for every model, with a per-reply figure alongside.
 - 00:10 Gemma base weights (2.0 GB) finished at 00:03. Instruct weights downloading, about 0.4 of 2.0 GB.
+- 00:23 Gemma fully downloaded (the check-only run took 39 minutes, almost all of it download).
+- 00:30 W1 gate passed: shape check ok, 3 mergekit blends verified, 2-email smoke generation ran for all 5 runs at about 60 tokens per second on MPS.
+- 00:35 FINDING (see Project_Log.md): Gemma 1B base and instruct are unrelated in weight space (median cosine 0.01), so all Gemma blends output gibberish. Not a bug. Pipeline test continues as specified; blend numbers for Gemma are not evidence about the research question. Lineage check added to merge.py.
+- 00:36 Starting W4 generation early (600 samples, about 45 minutes) in the background. W2 and W3 scripts will be exercised on its output.

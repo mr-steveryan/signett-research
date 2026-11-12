@@ -57,3 +57,30 @@ Parameter counts match within each base and instruct pair.
   - Personal details (email addresses, street addresses, bank numbers) were removed. The source store name was removed. A few product names were made generic.
   - One case (E39) was set outside the 30-day window on purpose, to test whether models refuse correctly.
 - Checklists were written by Claude from the policy. They have not yet been reviewed by a human. Vj should skim them before the main runs.
+
+## 2026-11-12: Gemma merge milestone, and an important finding
+
+### What ran
+
+- Shape check on google/gemma-3-1b-pt vs google/gemma-3-1b-it: 340 tensors each, every name and shape matches.
+- Alpha 1.0 check: the formula reproduces the instruct weights (max abs difference 3.7e-09).
+- Blends at alpha 0.8, 0.6 and 0.4 were built with mergekit 0.1.5 (linear, weights 1 - alpha and alpha, normalize off, computed in float32, saved as bfloat16). All three match the formula within 0.5% of each tensor's largest value, which is bfloat16 rounding. Tokenizer, chat template and config are byte-identical to the instruct model.
+
+### Fixes
+
+- mergekit `tokenizer_source` removed: it would have resized the embedding matrix by one row. The instruct tokenizer files are copied instead.
+- mergekit left a read-only tokenizer.json in one output folder, which made the copy fail and silently switched that one alpha to the PyTorch fallback. The copy now replaces existing files, and the alpha 0.4 blend was rebuilt with mergekit so all three alphas use one method.
+- Hugging Face's xet download backend stalled twice at about 67 MB. Downloads now run with HF_HUB_DISABLE_XET=1.
+- The Codex review gate could not run (CLI too old for its configured model). An independent review agent found 12 defects in the untested scripts. All 12 were fixed before any result was produced. The list is in OVERNIGHT-SIGNETT-LOG.md.
+
+### FINDING: the Gemma 3 1B pair cannot be blended
+
+- The Gemma blends produce gibberish at every alpha below 1.0, including 0.8.
+- This is not a merge bug. The cause: gemma-3-1b-it is not a fine-tune of gemma-3-1b-pt in weight space. Median cosine similarity between matching weight tensors is 0.01 (a real fine-tune is close to 1.0), and the typical tensor differs from its base counterpart by more than its own size (median relative change 1.46). The two models share an architecture but sit in unrelated regions of weight space, so points on the line between them are not working models.
+- Consequence: Gemma 3 1B still tests every pipeline step (merge mechanics, generation, metrics, judge, rating page, analysis, summary), but its blend results say nothing about the research question. They must not be read as "blending destroys the model".
+- merge.py now runs a lineage check on every pair and warns when the median cosine is below 0.9. This check must pass for OLMo and Llama before any GPU time is spent on their blends. Both are documented as fine-tunes of their base, so they are expected to pass, but that is not verified yet.
+- Open question for Vj: for a pipeline test whose blends are meaningful, a small pair with true lineage would be needed in place of Gemma 3 1B. Not changed without approval.
+
+### Method note: base model output
+
+- The base model has no end-of-turn signal. With the plain-text prompt it writes one reply and then keeps inventing new customer emails up to the 300 token cap. For the base model only, `text` is cut at the first `---` line or new "Customer email:" header, and the untrimmed output is kept in `raw_text`. Chat models are not trimmed.

@@ -83,7 +83,7 @@ def main() -> None:
             "greeting": has_greeting(t),
             "stock": sum(low.count(p) for p in phrases),
             "bigrams": list(zip(w, w[1:])),
-            "hit_token_cap": g.get("n_new_tokens", 0) >= cfg["generation"]["max_new_tokens"],
+            "hit_token_cap": g.get("n_new_tokens", 0) >= cfg["generation"]["max_new_tokens"] and g.get("raw_text", g["text"]) == g["text"],
         }
         row["signoff"] = has_signoff(t, truncated=row["hit_token_cap"])
         row["all_three"] = row["under_150"] and row["greeting"] and row["signoff"]
