@@ -19,8 +19,8 @@ Core is the Gemma 3 1B full pipeline. Stretch is the OLMo cloud script with a qu
 |---|---|---|---|
 | W0 | Pre-flight | done | (this commit) |
 | W1 | Merge and generation on Gemma | done (blends are gibberish: Gemma pair has no shared lineage, see log) | this commit |
-| W2 | Automatic evaluation scripts | not started | |
-| W3 | Human rating tooling | not started | |
+| W2 | Automatic evaluation scripts | auto metrics done; judge batch and GSM8K running | |
+| W3 | Human rating tooling | done (tested with DUMMY raters only; real raters needed) | this commit |
 | W4 | Full Gemma run and results | not started | |
 | W5 | Cloud script for OLMo (stretch) | done (written and import-checked, not executed) | d42157a |
 | W6 | Llama download (stretch) | running in background since 00:32 | |
@@ -65,3 +65,7 @@ Core is the Gemma 3 1B full pipeline. Stretch is the OLMo cloud script with a qu
 - 00:32 W5 done: scripts/modal_run.py written and import-checked against modal 1.6.4, not executed. Quote in Project_Log.md: about $8 to $11 expected, about $16 ceiling, likely covered by Modal's $30 monthly free credit.
 - 00:32 W6 started: Meta granted Llama access. Download of both Llama repos (safetensors only, about 32 GB) started in the background with a retry loop: `outputs/tmp/dl_llama.py`, log at `outputs/tmp/llama_download.log`. At the measured 1.5 MB/s it needs about 6 hours, so it may not finish by morning. It resumes if restarted.
 - 00:32 Gemma generation in progress: 43 of 600 samples.
+- 01:08 Gemma generation finished: 600 replies (5 runs x 40 emails x 3 samples), about 65 tokens per second on MPS, about 9 minutes per run.
+- 01:09 Judge estimate from real token counts (2,230 input tokens per call): claude-opus-5-5 $5.38, over the $5 cap by $0.38, so the script fell back to claude-sonnet-5-5 at $2.69 (batch price). Batch msgbatch_018CBVx4HdUc7Nv7NaAcre67 submitted with 600 requests. Decision: the judge-model pin now covers only the real study families (olmo, llama), so this pipeline-test choice does not force Sonnet onto OLMo. Vj picks the OLMo judge model.
+- 01:12 GSM8K smoke test passed (10 problems). Full run started for all 5 Gemma runs.
+- 01:15 W3 gate passed: rating page built (40 emails, 4 replies each, 2 forms of 20). Tested in a headless browser: no console errors, ranking works, duplicate-rank warning shows, progress persists, CSV export has the right columns and 80 rows, and no model or family name appears outside reply texts. analyze.py ran end to end on 4 DUMMY raters (random rankings, labeled DUMMY, written to results/gemma/human_DUMMY.json, never used in the summary).

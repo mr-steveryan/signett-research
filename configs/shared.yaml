@@ -12,6 +12,7 @@ gsm8k:
 judge:
   model: claude-opus-5-5        # falls back to fallback_model only if the estimate exceeds max_cost_usd
   fallback_model: claude-sonnet-5-5
+  comparable_families: [olmo, llama]   # these must all be judged by one model
   effort: low
   max_tokens: 4000
   max_cost_usd: 5.00

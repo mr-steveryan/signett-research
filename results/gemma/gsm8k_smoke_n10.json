@@ -1,0 +1,13 @@
+{
+  "gemma-a1.0": {
+    "n": 10,
+    "strict": 0.0,
+    "flexible": 0.4,
+    "flexible_ci95": [
+      0.16817758120350967,
+      0.6873304525498135
+    ],
+    "chat_template": true,
+    "subset_seed": 20261111
+  }
+}

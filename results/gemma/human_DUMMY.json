@@ -1,0 +1,464 @@
+{
+  "DUMMY_DATA": true,
+  "family": "gemma",
+  "n_raters": 4,
+  "n_emails": 40,
+  "n_complete_rankings": 80,
+  "n_incomplete_rankings_dropped": 0,
+  "n_blank_rank_cells": 0,
+  "per_model": {
+    "gemma-a1.0": {
+      "mean_rank": 2.45,
+      "n_rankings": 80
+    },
+    "gemma-a0.8": {
+      "mean_rank": 2.6375,
+      "n_rankings": 80,
+      "wins_vs_final": 36,
+      "comparisons": 80,
+      "win_rate_vs_final": 0.45,
+      "sign_test_p": 0.43404225534547874,
+      "win_rate_ci95": [
+        0.34577689184711224,
+        0.5588049211064404
+      ],
+      "sign_test_p_holm": 1.0,
+      "meets_60pct_preference": false
+    },
+    "gemma-a0.6": {
+      "mean_rank": 2.3625,
+      "n_rankings": 80,
+      "wins_vs_final": 41,
+      "comparisons": 80,
+      "win_rate_vs_final": 0.5125,
+      "sign_test_p": 0.9110721212260926,
+      "win_rate_ci95": [
+        0.40493334216542254,
+        0.6189212045961893
+      ],
+      "sign_test_p_holm": 1.0,
+      "meets_60pct_preference": false
+    },
+    "gemma-a0.4": {
+      "mean_rank": 2.55,
+      "n_rankings": 80,
+      "wins_vs_final": 39,
+      "comparisons": 80,
+      "win_rate_vs_final": 0.4875,
+      "sign_test_p": 0.9110721212260926,
+      "win_rate_ci95": [
+        0.38107879540381073,
+        0.5950666578345775
+      ],
+      "sign_test_p_holm": 1.0,
+      "meets_60pct_preference": false
+    }
+  },
+  "friedman": {
+    "statistic": 2.0550000000000637,
+    "p": 0.5610700734492271
+  },
+  "caveat": "Each (rater, email) pair is treated as independent. Raters judge many emails, so p-values are somewhat optimistic.",
+  "comments": [
+    {
+      "rater": "DUMMY1",
+      "email_id": "E31",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E28",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E08",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E16",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E07",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E21",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E02",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E40",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E01",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E26",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E15",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E14",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E22",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E36",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E19",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E38",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E04",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E24",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E11",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY1",
+      "email_id": "E33",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E39",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E27",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E30",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E20",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E06",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E03",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E25",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E13",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E12",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E35",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E23",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E37",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E05",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E29",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E09",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E32",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E18",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E17",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E10",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY2",
+      "email_id": "E34",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E31",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E28",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E08",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E16",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E07",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E21",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E02",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E40",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E01",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E26",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E15",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E14",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E22",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E36",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E19",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E38",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E04",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E24",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E11",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY3",
+      "email_id": "E33",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E39",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E27",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E30",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E20",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E06",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E03",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E25",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E13",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E12",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E35",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E23",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E37",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E05",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E29",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E09",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E32",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E18",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E17",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E10",
+      "comment": "DUMMY random ranking"
+    },
+    {
+      "rater": "DUMMY4",
+      "email_id": "E34",
+      "comment": "DUMMY random ranking"
+    }
+  ]
+}

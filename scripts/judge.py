@@ -164,9 +164,12 @@ def cmd_estimate_or_run(args, run: bool) -> None:
 
     # One judge model per project: every family and every retry must use the same one,
     # or scores would not be comparable. The first run decides; later runs are pinned.
-    used = {r["judge_model"] for path in (ROOT / "outputs").glob("*/judge.jsonl") for r in read_jsonl(path) if "error" not in r}
+    # Families listed in judge.comparable_families (the real study) share one judge model.
+    # The pipeline-test family is pinned only to itself.
+    group = jcfg["comparable_families"] if args.family in jcfg["comparable_families"] else [args.family]
+    used = {r["judge_model"] for fam in group for r in read_jsonl(ROOT / "outputs" / fam / "judge.jsonl") if "error" not in r}
     if len(used) > 1:
-        sys.exit(f"judge.jsonl files already mix judge models {sorted(used)}. Fix that before judging more.")
+        sys.exit(f"judge.jsonl files for {group} already mix judge models {sorted(used)}. Fix that before judging more.")
     pinned = next(iter(used), None)
     if args.model and pinned and args.model != pinned:
         sys.exit(f"Existing verdicts were made by {pinned}. Refusing to mix in {args.model}.")

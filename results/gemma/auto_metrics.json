@@ -1,0 +1,72 @@
+{
+  "gemma-base": {
+    "n": 120,
+    "instruction_following": 0.7333333333333333,
+    "under_150_words": 0.925,
+    "has_greeting": 0.95,
+    "has_signoff": 0.7916666666666666,
+    "mean_words": 65.125,
+    "hit_token_cap_rate": 0.06666666666666667,
+    "proxy_distinct_2": 0.5189075630252101,
+    "proxy_distinct_2_bigram_budget": 1428,
+    "proxy_distinct_2_mean_per_reply_first_100": 0.9358005074347614,
+    "proxy_stock_phrases_per_100_replies": 70.83333333333333,
+    "proxy_replies_with_stock_phrase": 0.5666666666666667
+  },
+  "gemma-a1.0": {
+    "n": 120,
+    "instruction_following": 0.9666666666666667,
+    "under_150_words": 1.0,
+    "has_greeting": 0.9666666666666667,
+    "has_signoff": 1.0,
+    "mean_words": 87.475,
+    "hit_token_cap_rate": 0.0,
+    "proxy_distinct_2": 0.3585434173669468,
+    "proxy_distinct_2_bigram_budget": 1428,
+    "proxy_distinct_2_mean_per_reply_first_100": 0.9589614123074383,
+    "proxy_stock_phrases_per_100_replies": 99.16666666666667,
+    "proxy_replies_with_stock_phrase": 0.875
+  },
+  "gemma-a0.8": {
+    "n": 120,
+    "instruction_following": 0.0,
+    "under_150_words": 0.975,
+    "has_greeting": 0.0,
+    "has_signoff": 0.0,
+    "mean_words": 104.75833333333334,
+    "hit_token_cap_rate": 1.0,
+    "proxy_distinct_2": 0.16736694677871147,
+    "proxy_distinct_2_bigram_budget": 1428,
+    "proxy_distinct_2_mean_per_reply_first_100": 0.3628001947912743,
+    "proxy_stock_phrases_per_100_replies": 0.0,
+    "proxy_replies_with_stock_phrase": 0.0
+  },
+  "gemma-a0.6": {
+    "n": 120,
+    "instruction_following": 0.0,
+    "under_150_words": 1.0,
+    "has_greeting": 0.0,
+    "has_signoff": 0.0,
+    "mean_words": 117.53333333333333,
+    "hit_token_cap_rate": 1.0,
+    "proxy_distinct_2": 0.6568627450980392,
+    "proxy_distinct_2_bigram_budget": 1428,
+    "proxy_distinct_2_mean_per_reply_first_100": 0.8848462858999182,
+    "proxy_stock_phrases_per_100_replies": 0.0,
+    "proxy_replies_with_stock_phrase": 0.0
+  },
+  "gemma-a0.4": {
+    "n": 120,
+    "instruction_following": 0.0,
+    "under_150_words": 1.0,
+    "has_greeting": 0.0,
+    "has_signoff": 0.0,
+    "mean_words": 18.916666666666668,
+    "hit_token_cap_rate": 1.0,
+    "proxy_distinct_2": 0.211484593837535,
+    "proxy_distinct_2_bigram_budget": 1428,
+    "proxy_distinct_2_mean_per_reply_first_100": 0.5449411006878113,
+    "proxy_stock_phrases_per_100_replies": 0.0,
+    "proxy_replies_with_stock_phrase": 0.0
+  }
+}
