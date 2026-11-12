@@ -22,8 +22,8 @@ Core is the Gemma 3 1B full pipeline. Stretch is the OLMo cloud script with a qu
 | W2 | Automatic evaluation scripts | not started | |
 | W3 | Human rating tooling | not started | |
 | W4 | Full Gemma run and results | not started | |
-| W5 | Cloud script for OLMo (stretch) | not started | |
-| W6 | Llama download (stretch) | not started | |
+| W5 | Cloud script for OLMo (stretch) | done (written and import-checked, not executed) | d42157a |
+| W6 | Llama download (stretch) | running in background since 00:32 | |
 
 ## Status updates
 
@@ -61,3 +61,7 @@ Core is the Gemma 3 1B full pipeline. Stretch is the OLMo cloud script with a qu
 - 00:30 W1 gate passed: shape check ok, 3 mergekit blends verified, 2-email smoke generation ran for all 5 runs at about 60 tokens per second on MPS.
 - 00:35 FINDING (see Project_Log.md): Gemma 1B base and instruct are unrelated in weight space (median cosine 0.01), so all Gemma blends output gibberish. Not a bug. Pipeline test continues as specified; blend numbers for Gemma are not evidence about the research question. Lineage check added to merge.py.
 - 00:36 Starting W4 generation early (600 samples, about 45 minutes) in the background. W2 and W3 scripts will be exercised on its output.
+- 00:32 (clock note: the two entries above stamped 00:35 and 00:36 were written at about 00:27. Times from here on are read from the system clock.)
+- 00:32 W5 done: scripts/modal_run.py written and import-checked against modal 1.6.4, not executed. Quote in Project_Log.md: about $8 to $11 expected, about $16 ceiling, likely covered by Modal's $30 monthly free credit.
+- 00:32 W6 started: Meta granted Llama access. Download of both Llama repos (safetensors only, about 32 GB) started in the background with a retry loop: `outputs/tmp/dl_llama.py`, log at `outputs/tmp/llama_download.log`. At the measured 1.5 MB/s it needs about 6 hours, so it may not finish by morning. It resumes if restarted.
+- 00:32 Gemma generation in progress: 43 of 600 samples.
