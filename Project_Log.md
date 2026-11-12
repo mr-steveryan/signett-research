@@ -45,3 +45,15 @@ Parameter counts match within each base and instruct pair.
 - Planned source `Tobi-Bueck/customer-support-tickets` (CC BY-NC 4.0) was rejected after inspection: about 23,700 unique English tickets, but mostly IT and software support. Only 1 damaged-item email and almost no real order delays.
 - Other candidates checked and rejected: Bitext chatbot set (one-line utterances, no damaged-item intent), rtweera/customer_care_emails (software company), PaulGichuki/customer-emails (18 rows, one product).
 - Chosen (approved by Vj): `rjac/e-commerce-customer-support-qa`, MIT license, 1,000 online-store support conversations. These are call transcripts, so each selected customer's side is rewritten into a single email that keeps the facts. The emails are **adapted, not verbatim**, and each one records its source row. This is a deviation from "emails from a public dataset" and must be stated in the write-up.
+
+## 2026-11-11: Data milestone
+
+- `data/policy.md`: one-page policy for the fictional store Fernhill Goods (30-day refund window, shipping times, lost-order rule, damaged-item process, return steps).
+- `data/emails.jsonl`: 40 emails, 10 each for delay, refund, damaged and return. 139 checklist items in total (3 or 4 per email).
+- Source: `rjac/e-commerce-customer-support-qa` (MIT license), train split, row index stored in `source_row`. Rows were sampled with a fixed seed from the matching issue sub-categories, then chosen by hand for topic coverage.
+- How the emails were adapted (written by Claude, not verbatim):
+  - The customer's turns in each call transcript were rewritten as one short email. Product, problem and tone were kept.
+  - Timing details (for example "delivered five days ago" or "reached your warehouse three weeks ago") were added where the source had none, so that the store policy gives a definite answer. This is the main invented element.
+  - Personal details (email addresses, street addresses, bank numbers) were removed. The source store name was removed. A few product names were made generic.
+  - One case (E39) was set outside the 30-day window on purpose, to test whether models refuse correctly.
+- Checklists were written by Claude from the policy. They have not yet been reviewed by a human. Vj should skim them before the main runs.
