@@ -126,3 +126,12 @@ Every pipeline step ran end to end on the Mac (M4 Pro, MPS). These numbers valid
 - Meaning: unlike Gemma 3 1B (median cosine 0.01), Llama's instruct weights are a small move away from its base weights, so blends between them are meaningful. This is the first pair in the project where the method can work as designed.
 - The cosine reads slightly above 1.0 because of floating point rounding on bfloat16 weights. It is not an error.
 - Nothing else was run on Llama. Per the brief it gets alpha 1.0 plus the best two OLMo alphas, so it waits on the OLMo run.
+
+## 2026-12-05: Method change, Llama runs all four alphas on Modal
+
+- Change: `configs/llama.yaml` now has alphas 1.0, 0.8, 0.6 and 0.4 (same as Gemma and OLMo), and all four are on the rating page. The old plan was alpha 1.0 plus the best two OLMo alphas.
+- Why: OLMo is blocked on Vj's approval and Modal account. Running all four alphas lets Llama go ahead without the OLMo result. It costs one extra model (4 instead of 3): about 120 more replies to generate and judge, 100 more GSM8K problems, and one more merge.
+- Consequence for the analysis: Llama is no longer only a check of the best OLMo alphas. It becomes a full alpha sweep on its own, so the replication compares the two alpha curves instead of two points.
+- Where: Llama runs on Modal (CUDA), not on the Mac. This Mac is an M5 Pro with 24 GB RAM, and the 16 GB of bfloat16 Llama weights do not fit safely in the default GPU memory limit. The Llama weights from the 2026-11-12 download are also not on this Mac. Per the one-device rule, every later Llama rerun must also use Modal.
+- Still unchanged: `include_base` stays false for Llama, and no stage checkpoints exist for Llama.
+- Status: config changed only. Nothing has run yet. The Modal run needs Vj's approval because it spends money (estimate about $5 to $8, ceiling about $16 from the 6 hour timeout).

@@ -1,9 +1,9 @@
-# Replication. Alphas: 1.0 plus the best two from OLMo.
-# The two placeholders below MUST be replaced after the OLMo results are in.
+# Replication. Plan was 1.0 plus the best two OLMo alphas; changed on 2026-12-05
+# to all four alphas so Llama can run before OLMo (see Project_Log.md).
 family: llama
 base: meta-llama/Llama-3.1-8B
 instruct: meta-llama/Llama-3.1-8B-Instruct
-alphas: [1.0]         # TODO after OLMo: add the best two OLMo alphas
+alphas: [1.0, 0.8, 0.6, 0.4]
 stages: {}
 include_base: false
-rating_models: [a1.0]
+rating_models: [a1.0, a0.8, a0.6, a0.4]
