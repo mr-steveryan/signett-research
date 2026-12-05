@@ -135,3 +135,10 @@ Every pipeline step ran end to end on the Mac (M4 Pro, MPS). These numbers valid
 - Where: Llama runs on Modal (CUDA), not on the Mac. This Mac is an M5 Pro with 24 GB RAM, and the 16 GB of bfloat16 Llama weights do not fit safely in the default GPU memory limit. The Llama weights from the 2026-11-12 download are also not on this Mac. Per the one-device rule, every later Llama rerun must also use Modal.
 - Still unchanged: `include_base` stays false for Llama, and no stage checkpoints exist for Llama.
 - Status: config changed only. Nothing has run yet. The Modal run needs Vj's approval because it spends money (estimate about $5 to $8, ceiling about $16 from the 6 hour timeout).
+
+## 2026-12-05: First Modal runs (Llama): two script fixes, then an HF access failure
+
+- Fix 1: `modal run scripts/modal_run.py --family llama` fails because the file has several entrypoints. The command is now `modal_run.py::main --family FAMILY` in the script docstring and CLAUDE.md.
+- Fix 2: every container crash-looped at startup with `FileNotFoundError: /pyproject.toml`. Modal re-imports the script inside the container, where pyproject.toml does not exist. The dependency list is now read only on the local side (`modal.is_local()`). Checked with the CPU-only `::fetch` entrypoint, which started a container and returned "Nothing on the volume yet."
+- Third attempt reached merge.py and stopped at the first download: `GatedRepoError: 401` for meta-llama/Llama-3.1-8B. The Modal secret `huggingface` exists and was read, so Hugging Face rejected the token itself. Waiting for a valid token. No weights were downloaded and nothing was written to the volume.
+- Cost so far: only container startup and failure time, no completed GPU work.

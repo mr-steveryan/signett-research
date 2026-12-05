@@ -1,6 +1,6 @@
 """Run a model family's GPU steps on Modal with one command.
 
-    uv run --with modal modal run --detach scripts/modal_run.py --family olmo
+    uv run --with modal modal run --detach scripts/modal_run.py::main --family olmo
 
 What it does on a rented L40S GPU (48 GB):
   1. merge.py   shape check, lineage check (stops if instruct is not a fine-tune of base), blends
@@ -36,7 +36,9 @@ ROOT = Path(__file__).resolve().parent.parent
 REMOTE = "/root/signett"
 VOL = "/vol"
 SKIP = ("anthropic", "matplotlib", "python-dotenv")  # not needed on the GPU box
-deps = [d for d in tomllib.loads((ROOT / "pyproject.toml").read_text())["project"]["dependencies"] if not d.startswith(SKIP)]
+# Modal re-imports this file inside the container, where pyproject.toml does not exist.
+# The image is built from the local side only, so the container needs no deps list.
+deps = [d for d in tomllib.loads((ROOT / "pyproject.toml").read_text())["project"]["dependencies"] if not d.startswith(SKIP)] if modal.is_local() else []
 
 image = (
     modal.Image.debian_slim(python_version="3.11")

@@ -64,7 +64,7 @@ Notes:
 - Steps 1, 2 and 5 need the model weights and a GPU or Apple Silicon. Set `HF_HUB_DISABLE_XET=1` for downloads; the xet backend stalled on this machine.
 - Step 4 needs `ANTHROPIC_API_KEY` in `.env`. It refuses to run if total judge spend would pass `judge.max_cost_usd`.
 - Step 6: send raters only the `rating/` folder. Put returned CSVs in `outputs/FAMILY/ratings/`.
-- Steps 1, 2 and 5 on a rented GPU, in one command: `uv run --with modal modal run --detach scripts/modal_run.py --family olmo`, then `uv run --with modal modal run scripts/modal_run.py::fetch --family olmo`. One-time setup: `uv run --with modal modal setup`.
+- Steps 1, 2 and 5 on a rented GPU, in one command: `uv run --with modal modal run --detach scripts/modal_run.py::main --family olmo`, then `uv run --with modal modal run scripts/modal_run.py::fetch --family olmo`. One-time setup: `uv run --with modal modal setup`.
 - `results/answers.md` holds the hand-written plain-English answers and is included at the top of the summary.
 
 ## Conventions
