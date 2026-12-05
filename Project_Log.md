@@ -142,3 +142,21 @@ Every pipeline step ran end to end on the Mac (M4 Pro, MPS). These numbers valid
 - Fix 2: every container crash-looped at startup with `FileNotFoundError: /pyproject.toml`. Modal re-imports the script inside the container, where pyproject.toml does not exist. The dependency list is now read only on the local side (`modal.is_local()`). Checked with the CPU-only `::fetch` entrypoint, which started a container and returned "Nothing on the volume yet."
 - Third attempt reached merge.py and stopped at the first download: `GatedRepoError: 401` for meta-llama/Llama-3.1-8B. The Modal secret `huggingface` exists and was read, so Hugging Face rejected the token itself. Waiting for a valid token. No weights were downloaded and nothing was written to the volume.
 - Cost so far: only container startup and failure time, no completed GPU work.
+
+## 2026-12-05: Llama GPU steps complete on Modal (merge, generation, GSM8K)
+
+- Run: Modal app ap-aXgToydF4u7M61yR6ko0lz, one L40S, 07:33 to 08:22 IST (about 50 minutes). At about $2.71 per hour that is roughly $2.30, inside the $30 monthly credit. This is an estimate from the rate, not the billed amount.
+- The fourth attempt worked after the HF token in the Modal secret was replaced.
+- Merge checks: alpha 1.0 max abs difference 1.46e-10, lineage median cosine 1.001, median relative change 0.049. Blends used mergekit; worst relative difference from the formula on sampled tensors: 4.25e-05 (0.8), 0.00017 (0.6 and 0.4).
+- Generation: 480 replies (4 models, 40 emails, 3 samples) at about 40 tokens per second on CUDA.
+
+| Model | Instruction-following | Words | GSM8K flexible (100) | GSM8K strict | PROXY distinct-2 | PROXY stock phrases per 100 |
+|---|---|---|---|---|---|---|
+| llama-a1.0 | 100% | 112 | 81% (CI 0.72 to 0.87) | 78% | 0.231 | 138 |
+| llama-a0.8 | 100% | 103 | 77% (CI 0.68 to 0.84) | 76% | 0.243 | 114 |
+| llama-a0.6 | 69% | 126 | 76% (CI 0.67 to 0.83) | 75% | 0.270 | 85 |
+| llama-a0.4 | 22% | 209 | 71% (CI 0.61 to 0.79) | 72% | 0.317 | 121 |
+
+- Early reading (no judge or human data yet): alpha 0.8 keeps instruction-following at 100% and loses 4 GSM8K points, inside the 5 point limit. Alpha 0.6 and 0.4 fail the 5 point limit on instruction-following, mainly because replies run past the sign-off and over 150 words. Spot check: the 0.4 replies are fluent but keep writing after the sign-off (for example, notes about escalation), which looks like base-model continuation.
+- Harmless warnings in the GSM8K step: an old kernel warning from the container, and "fatal: not a git repository" from lm-evaluation-harness.
+- Not done: judge (no ANTHROPIC_API_KEY in .env on this Mac), rating page, human ratings.

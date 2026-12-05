@@ -1,0 +1,58 @@
+{
+  "llama-a1.0": {
+    "n": 120,
+    "instruction_following": 1.0,
+    "under_150_words": 1.0,
+    "has_greeting": 1.0,
+    "has_signoff": 1.0,
+    "mean_words": 111.93333333333334,
+    "hit_token_cap_rate": 0.0,
+    "proxy_distinct_2": 0.23070687418936447,
+    "proxy_distinct_2_bigram_budget": 12336,
+    "proxy_distinct_2_mean_per_reply_first_100": 0.954805378006056,
+    "proxy_stock_phrases_per_100_replies": 137.5,
+    "proxy_replies_with_stock_phrase": 0.8833333333333333
+  },
+  "llama-a0.8": {
+    "n": 120,
+    "instruction_following": 1.0,
+    "under_150_words": 1.0,
+    "has_greeting": 1.0,
+    "has_signoff": 1.0,
+    "mean_words": 102.95,
+    "hit_token_cap_rate": 0.0,
+    "proxy_distinct_2": 0.24310959792477302,
+    "proxy_distinct_2_bigram_budget": 12336,
+    "proxy_distinct_2_mean_per_reply_first_100": 0.9570283874702642,
+    "proxy_stock_phrases_per_100_replies": 114.16666666666667,
+    "proxy_replies_with_stock_phrase": 0.7333333333333333
+  },
+  "llama-a0.6": {
+    "n": 120,
+    "instruction_following": 0.6916666666666667,
+    "under_150_words": 0.8,
+    "has_greeting": 1.0,
+    "has_signoff": 0.7416666666666667,
+    "mean_words": 126.14166666666667,
+    "hit_token_cap_rate": 0.14166666666666666,
+    "proxy_distinct_2": 0.2696984435797665,
+    "proxy_distinct_2_bigram_budget": 12336,
+    "proxy_distinct_2_mean_per_reply_first_100": 0.9512594976797837,
+    "proxy_stock_phrases_per_100_replies": 85.0,
+    "proxy_replies_with_stock_phrase": 0.6
+  },
+  "llama-a0.4": {
+    "n": 120,
+    "instruction_following": 0.21666666666666667,
+    "under_150_words": 0.21666666666666667,
+    "has_greeting": 1.0,
+    "has_signoff": 0.2916666666666667,
+    "mean_words": 209.23333333333332,
+    "hit_token_cap_rate": 0.7,
+    "proxy_distinct_2": 0.31687743190661477,
+    "proxy_distinct_2_bigram_budget": 12336,
+    "proxy_distinct_2_mean_per_reply_first_100": 0.940562888189478,
+    "proxy_stock_phrases_per_100_replies": 120.83333333333333,
+    "proxy_replies_with_stock_phrase": 0.7333333333333333
+  }
+}

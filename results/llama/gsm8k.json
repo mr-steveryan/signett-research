@@ -1,0 +1,46 @@
+{
+  "llama-a1.0": {
+    "n": 100,
+    "strict": 0.78,
+    "flexible": 0.81,
+    "flexible_ci95": [
+      0.7222097592919214,
+      0.8748534600729574
+    ],
+    "chat_template": true,
+    "subset_seed": 20261111
+  },
+  "llama-a0.8": {
+    "n": 100,
+    "strict": 0.76,
+    "flexible": 0.77,
+    "flexible_ci95": [
+      0.6784543514317231,
+      0.841568452531236
+    ],
+    "chat_template": true,
+    "subset_seed": 20261111
+  },
+  "llama-a0.6": {
+    "n": 100,
+    "strict": 0.75,
+    "flexible": 0.76,
+    "flexible_ci95": [
+      0.6676748127670786,
+      0.8330878873454004
+    ],
+    "chat_template": true,
+    "subset_seed": 20261111
+  },
+  "llama-a0.4": {
+    "n": 100,
+    "strict": 0.72,
+    "flexible": 0.71,
+    "flexible_ci95": [
+      0.6146092505999207,
+      0.7898529302601586
+    ],
+    "chat_template": true,
+    "subset_seed": 20261111
+  }
+}

@@ -11,9 +11,28 @@
   "lineage": {
     "tensors_sampled": 46,
     "median_cosine": 1.00071120262146,
-    "min_cosine": 0.9983149766921997,
+    "min_cosine": 0.9983148574829102,
     "median_relative_change": 0.04850270226597786,
     "same_lineage": true
   },
-  "merges": []
+  "merges": [
+    {
+      "alpha": 0.8,
+      "method": "mergekit",
+      "max_rel_diff_vs_formula": 4.2459237948960335e-05,
+      "path": "outputs/merged/llama-a0.8"
+    },
+    {
+      "alpha": 0.6,
+      "method": "mergekit",
+      "max_rel_diff_vs_formula": 0.00016983695179584134,
+      "path": "outputs/merged/llama-a0.6"
+    },
+    {
+      "alpha": 0.4,
+      "method": "mergekit",
+      "max_rel_diff_vs_formula": 0.00016983695179584134,
+      "path": "outputs/merged/llama-a0.4"
+    }
+  ]
 }
