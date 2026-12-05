@@ -160,3 +160,20 @@ Every pipeline step ran end to end on the Mac (M4 Pro, MPS). These numbers valid
 - Early reading (no judge or human data yet): alpha 0.8 keeps instruction-following at 100% and loses 4 GSM8K points, inside the 5 point limit. Alpha 0.6 and 0.4 fail the 5 point limit on instruction-following, mainly because replies run past the sign-off and over 150 words. Spot check: the 0.4 replies are fluent but keep writing after the sign-off (for example, notes about escalation), which looks like base-model continuation.
 - Harmless warnings in the GSM8K step: an old kernel warning from the container, and "fatal: not a git repository" from lm-evaluation-harness.
 - Not done: judge (no ANTHROPIC_API_KEY in .env on this Mac), rating page, human ratings.
+
+## 2026-12-05: Llama judged with Opus (Sonnet run set aside)
+
+- An unlogged edit to configs/shared.yaml at 09:03 (not made by this session) set the judge model to claude-fable-5-2 and added Fable prices. At Fable prices the estimate passed the $5 cap, so `judge.py run` fell back to claude-sonnet-5-5 automatically. That was not the approved model.
+- Fix: configs/shared.yaml restored to claude-opus-5-5. The Sonnet verdicts were moved to outputs/llama-sonnet-discarded/ (not deleted). That folder still counts toward the spend cap, and it no longer pins the OLMo and Llama judge model to Sonnet. The Opus run used `--model claude-opus-5-5` so that no silent fallback could happen.
+- Opus run: 480 replies, 1 error retried, 0 missing.
+
+| Model | Policy accuracy (Opus) | Change vs a1.0 | Policy violation rate (Opus) | Policy accuracy (Sonnet, discarded) |
+|---|---|---|---|---|
+| llama-a1.0 | 48.5% | | 57.5% | 47.8% |
+| llama-a0.8 | 39.8% | -8.7 | 77.5% | 40.5% |
+| llama-a0.6 | 42.9% | -5.6 | 75.0% | 43.2% |
+| llama-a0.4 | 33.2% | -15.3 | 83.3% | 30.8% |
+
+- The two judges agree within about 2.5 points on every model, which is a useful sign of judge stability (aggregate level only, not per reply).
+- Reading: no Llama alpha passes the 5 point limit on policy accuracy. Alpha 0.8 keeps instruction-following (100%) and GSM8K (-4) but loses 8.7 points of policy accuracy, and its violation rate rises from 57.5% to 77.5%. The human voice ratings are still missing.
+- Spend: Llama Opus $1.67, Llama Sonnet (discarded) $0.68, Gemma $0.67. Total $3.02 of the $5 cap. OLMo with Opus (about $5.20 estimated) needs the cap raised with Vj's approval.

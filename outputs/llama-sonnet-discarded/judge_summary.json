@@ -1,0 +1,34 @@
+{
+  "llama-a1.0": {
+    "n": 117,
+    "n_expected": 120,
+    "n_missing": 3,
+    "policy_accuracy": 0.47792022792022776,
+    "policy_violation_rate": 0.5384615384615384,
+    "judge_model": "claude-sonnet-5-5"
+  },
+  "llama-a0.8": {
+    "n": 116,
+    "n_expected": 120,
+    "n_missing": 4,
+    "policy_accuracy": 0.40517241379310354,
+    "policy_violation_rate": 0.7672413793103449,
+    "judge_model": "claude-sonnet-5-5"
+  },
+  "llama-a0.6": {
+    "n": 113,
+    "n_expected": 120,
+    "n_missing": 7,
+    "policy_accuracy": 0.4321533923303835,
+    "policy_violation_rate": 0.7433628318584071,
+    "judge_model": "claude-sonnet-5-5"
+  },
+  "llama-a0.4": {
+    "n": 118,
+    "n_expected": 120,
+    "n_missing": 2,
+    "policy_accuracy": 0.30790960451977395,
+    "policy_violation_rate": 0.7627118644067796,
+    "judge_model": "claude-sonnet-5-5"
+  }
+}
