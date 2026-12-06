@@ -28,3 +28,7 @@ outputs/**/*.safetensors
 outputs/tmp/
 
 # Human rating answer keys stay in the repo (private), but never next to the page
+
+# Public repo: real rating answer keys stay local (make_rating.py rebuilds them, same seed, same bytes)
+outputs/llama/rating_key/
+outputs/olmo/rating_key/

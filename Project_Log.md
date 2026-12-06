@@ -177,3 +177,9 @@ Every pipeline step ran end to end on the Mac (M4 Pro, MPS). These numbers valid
 - The two judges agree within about 2.5 points on every model, which is a useful sign of judge stability (aggregate level only, not per reply).
 - Reading: no Llama alpha passes the 5 point limit on policy accuracy. Alpha 0.8 keeps instruction-following (100%) and GSM8K (-4) but loses 8.7 points of policy accuracy, and its violation rate rises from 57.5% to 77.5%. The human voice ratings are still missing.
 - Spend: Llama Opus $1.67, Llama Sonnet (discarded) $0.68, Gemma $0.67. Total $3.02 of the $5 cap. OLMo with Opus (about $5.20 estimated) needs the cap raised with Vj's approval.
+
+## 2026-12-06: Public research repo and Llama rating page
+
+- New remote `research` = github.com/mr-steveryan/signett-research (public). main is pushed to its master branch. The history was scanned first: no .env, no API keys or tokens.
+- Llama rating page built with `make_rating.py --family llama`: 40 emails, 4 replies each (a1.0, a0.8, a0.6, a0.4), 2 forms. A copy for raters is in pages/llama/index.html. The page contains no model names.
+- The Llama answer key (outputs/llama/rating_key/key.json) is NOT in git, because the repo is public and raters could read it. It is deterministic: rebuilding with the same seed gave byte-identical page and key files (checked with shasum). The OLMo key path is ignored for the same reason. The Gemma key in git is from the DUMMY test only.
